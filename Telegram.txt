@@ -1,3 +1,4 @@
+vless://364D2D52-E61E-4E52-80EC-2BC6BDF15349@172.67.139.189:443?path=%2F700gvl&security=tls&encryption=none&insecure=0&host=fr-free.fastestrelay.com&fp=qq&type=ws&allowInsecure=0&sni=fr-free.fastestrelay.com#%40Qara_atayi%20%7C%20%E2%9A%A1%202435ms
 vless://30e89d0a-b234-4ff7-987d-cc6c574daec1@armi.pesfifa.monster:16791?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=cloud.ir&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=armi.pesfifa.monster#%40Net2ray%201
 vless://f57a6084-d1f8-4c66-bee2-d845bf59f5a7@armi.pesfifa.monster:16791?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=cloud.ir&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=armi.pesfifa.monster#%40Net2ray%202
 vless://b4547a6f-0241-4ed6-bb8f-6ca4c5a8a7ea@armi.pesfifa.monster:16791?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=cloud.ir&headerType=http&fp=chrome&type=tcp&allowInsecure=0&sni=armi.pesfifa.monster#%40Net2ray%203
