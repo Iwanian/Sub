@@ -1,3 +1,4 @@
+tg://proxy?server=2.31.165.12&port=8443&secret=3RBEYoISSb16xRkTAiDCXQk== ⭐
 tg://proxy?server=51.20.193.167&port=443&secret=7v_h8JlsP-1c3adVMbcde3Vhd3MuYW1hem9uLmNvbQ ⭐
 tg://proxy?server=136.148.77.231&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=ir-landofgods.fourie.co.uk&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
