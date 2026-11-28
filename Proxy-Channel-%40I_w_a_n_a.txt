@@ -1,3 +1,5 @@
+tg://proxy?server=yoyoyo.ip.uo.germidoko.com.pl&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
+tg://proxy?server=167.233.55.153&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=64.49.12.100&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=91.99.125.64&port=443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=mogokoko.mazhol.info.&port=6600&secret=2I25nuNyHw_LQKT_Y7XNKA ⭐
