@@ -1,3 +1,4 @@
+tg://proxy?server=45.43.92.60&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=sabz.comt.agency&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
 tg://proxy?server=111.235.151.139&port=8043&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ⭐
 tg://proxy?server=yoyoyo.ip.uo.germidoko.com.pl&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
