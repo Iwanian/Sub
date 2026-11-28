@@ -1,3 +1,4 @@
+tg://proxy?server=reyhoon.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=bridge-internal-network.farx-renami.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=2.31.165.12&port=8443&secret=3RBEYoISSb16xRkTAiDCXQk== ⭐
 tg://proxy?server=51.20.193.167&port=443&secret=7v_h8JlsP-1c3adVMbcde3Vhd3MuYW1hem9uLmNvbQ ⭐
