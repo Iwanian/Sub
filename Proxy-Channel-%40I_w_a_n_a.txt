@@ -1,3 +1,7 @@
+tg://proxy?server=87.248.144.18&port=2096&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.144.40&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.144.81&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=api-documentation-portal.farx-renami.ir.&port=8443&secret=3RBEYoISSb16xRkTAiDCXQk%3D ⭐
 tg://proxy?server=media-content-server.farx-renami.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=backups.zangbezanbem.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ⭐
