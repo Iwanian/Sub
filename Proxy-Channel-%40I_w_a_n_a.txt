@@ -1,3 +1,4 @@
+tg://proxy?server=188.40.68.147&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=109.94.164.28&port=443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=7h9.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=7h8.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
