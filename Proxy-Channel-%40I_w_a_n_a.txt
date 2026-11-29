@@ -1,3 +1,5 @@
+tg://proxy?server=65.109.11.103&port=443&secret=dda67cd6add6276704167526bdea169979 ru
+tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=35yg.gj42.9p.a62h.dy52.ur7bx.738h.gErMIdoko.COm.pL.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
 tg://proxy?server=sarzamin.4allbest.shop&port=9988&secret=6HQighJPCNNYVRNB6tdkAg ⭐
 tg://proxy?server=88.198.192.0&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
