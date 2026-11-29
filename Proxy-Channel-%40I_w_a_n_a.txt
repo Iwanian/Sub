@@ -1,3 +1,4 @@
+tg://proxy?server=88.198.192.0&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=87.248.144.252&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=mizban-p.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
