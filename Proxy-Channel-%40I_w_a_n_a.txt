@@ -1,3 +1,8 @@
+tg://proxy?server=syntax.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=mizban-p.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=WOOD.kufrel.ir.&port=443&secret=3RBEYoISSb16xRkTAiDCXQk%3D ⭐
+tg://proxy?server=BOOM.zovqim.ir.&port=443&secret=3RBEYoISSb16xRkTAiDCXQk%3D ⭐
+tg://proxy?server=91.234.147.33&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=13.140.90.35&port=8443&secret=dd1e05c99d3fd97acd572d6f67ab490f02 ⭐
 tg://proxy?server=yoyoyo.ip.uo.geRmidOKo.CoM.PL.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
 tg://proxy?server=ttl.37u.y16.dt1.idzm.2h8syrn.jeki.2joq0.CoMt.aGeNcY.&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
