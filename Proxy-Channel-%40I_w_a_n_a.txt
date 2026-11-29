@@ -1,3 +1,4 @@
+tg://proxy?server=144.31.40.65&port=443&secret=f1d9d508b12a71a2cae3116e294dbf69 ⭐
 tg://proxy?server=109.70.74.138&port=443&secret=ee27983af42d04eb89900190515c7ed4167777772e676f6f676c652e636f6d ⭐
 tg://proxy?server=avataro.8keymond.site&port=9988&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=194.120.230.26&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ⭐
