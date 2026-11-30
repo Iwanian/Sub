@@ -1,3 +1,6 @@
+tg://proxy?server=shopify.appnormoor.online&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793 ⭐
+tg://proxy?server=176.65.151.77&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793 ⭐
+tg://proxy?server=px1.safeseller.ir&port=8443&secret=dd68bfa5e1f8a300faa2efb46183dc21ec ⭐
 tg://proxy?server=web-ir.4allbest.shop.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA== ⭐
 tg://proxy?server=web.pushinero.info&port=443&secret=7HQighJPBNMYVRNB6tdkVw ⭐
 tg://proxy?server=ff661g.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
