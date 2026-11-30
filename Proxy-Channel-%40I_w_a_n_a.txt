@@ -1,3 +1,5 @@
+tg://proxy?server=hex.telehelp.top&port=443&secret=eeac244c6bafa9d8cc1385ff1b816adb7964726976652e676f6f676c652e636f6d ru
+tg://proxy?server=199.246.127.144&port=443&secret=0b0205af4ea1511058c799a11f75287b ru
 tg://proxy?server=46.225.73.29&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA ⭐
 tg://proxy?server=144.31.40.65&port=443&secret=f1d9d508b12a71a2cae3116e294dbf69 ⭐
 tg://proxy?server=109.70.74.138&port=443&secret=ee27983af42d04eb89900190515c7ed4167777772e676f6f676c652e636f6d ⭐
