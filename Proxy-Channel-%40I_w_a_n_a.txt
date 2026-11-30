@@ -1,3 +1,4 @@
+tg://proxy?server=ff661g.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=px4.safeseller.ir&port=2083&secret=dd18b977360aa0a8a8dc11066b198d9005 ⭐
 tg://proxy?server=sipanor.assassinationpuma.co.uk&port=8443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60QAAAAAAAAAAATC0XO0FodFQ1yzE6OQQ1yzE60QAAAAAAAAAAAA ⭐
 tg://proxy?server=65.109.188.19&port=443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60QAAAAAAAAAAATC0XO0FodFQ1yzE6OQQ1yzE60QAAAAAAAAAAAA ⭐
