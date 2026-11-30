@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=91.239.211.176&port=443&secret=b927809c8b1fa78c35038b5daa8c31bc ⭐
 tg://proxy?server=107.181.112.211&port=443&secret=b96e549676c2af5ca516a28b95e1166e ⭐
 tg://proxy?server=game.drzibanam.ir&port=2087&secret=744789ac9706a1604a3ef9c05bc07f10 ⭐
