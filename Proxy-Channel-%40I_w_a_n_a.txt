@@ -1,3 +1,4 @@
+tg://proxy?server=00iii8km7p.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=shopify.appnormoor.online&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793 ⭐
 tg://proxy?server=176.65.151.77&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793 ⭐
 tg://proxy?server=px1.safeseller.ir&port=8443&secret=dd68bfa5e1f8a300faa2efb46183dc21ec ⭐
