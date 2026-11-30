@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.199.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=65.109.188.225&port=8443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60Q ⭐
 tg://proxy?server=fast.prxtg.top&port=443&secret=ee2c6cbde6f1e8947d8495ea1de476fc0b64726976652e676f6f676c652e636f6d ru
 tg://proxy?server=gram.prxtg.top&port=443&secret=eeabde1be2accd3413ec8e8a0fa256287f64726976652e676f6f676c652e636f6d ru
 tg://proxy?server=91.234.147.33&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
