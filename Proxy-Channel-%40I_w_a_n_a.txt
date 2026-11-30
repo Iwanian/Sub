@@ -1,3 +1,5 @@
+tg://proxy?server=tg8.lava-pro.ru&port=443&secret=eef03739c4c35cebd9fb87e4508b98d5f07467382e6c6176612d70726f2e7275 ru
+tg://proxy?server=cooo.goalir.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=irancell.ir.irancell.ir.irancell.ir.irancell.ir.irancell.ir.irancell.ir.4allbest.shop.&port=443&secret=EEABAzJJlbB8AwOG6Ibn8QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=85.133.199.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=65.109.188.225&port=8443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60Q ⭐
