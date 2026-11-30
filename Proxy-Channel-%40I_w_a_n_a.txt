@@ -1,3 +1,4 @@
+tg://proxy?server=cot.goalir.co.uk&port=8443&secret=6HQighJPCNNYVRNB6tdkAgAAAAAAAAAA ⭐
 tg://proxy?server=ir-ir.radio-zvez.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ⭐
 tg://proxy?server=ir.ir.goalir.co.uk&port=9988&secret=6HQighJPCNNYVRNB6tdkAgAAAAAAAAAA ⭐
 tg://proxy?server=85.133.200.44&port=8880&secret=dd1603010200010001fc030386e24c3add ⭐
