@@ -1,3 +1,4 @@
+tg://proxy?server=rain.mur-mur.cv.&port=6600&secret=1320PuNyHw_LQKT_Y7XNJw ⭐
 tg://proxy?server=178.105.81.44&port=55824&secret=5-_AMOZrokJO9KWrB_FeBA ⭐
 tg://proxy?server=ywxvb3fznp.mrgeost.ir&port=443&secret=ee4c2af8a3c9bacaec4c343d1e88d84e1b7777772e6d6963726f736f66742e636f6d ⭐
 tg://proxy?server=91.107.254.185&port=55824&secret=5-_AMOZrokJO9KWrB_FeBA ⭐
