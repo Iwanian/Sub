@@ -1,3 +1,4 @@
+vless://50414e45-4c5f-5a45-5553-e64814fe26c2@vhz1g2exuurs.n5z4sme6ujfs.workers.dev:443?path=%2Fstream%2FPANEL_ZEUS%2Fe64814fe26c2%2Floc-0&security=tls&encryption=none&insecure=0&host=vhz1g2exuurs.n5z4sme6ujfs.workers.dev&fp=unsafe&type=ws&allowInsecure=0&sni=vhz1g2exuurs.n5z4sme6ujfs.workers.dev#ZEUS%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20Test1
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@37.19.198.243:443#%DA%A9%D8%A7%D9%86%DA%A9%D8%AA
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&type=tcp&security=tls&headerType=none&sni=kuruish.org&fp=chrome#NewsDarya
 vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?type=grpc&security=tls&serviceName=Arma2ra&mode=gun&sni=arma2ra.ru&fp=firefox&encryption=none#%F0%9F%87%A8%F0%9F%87%B1%40Feobia
