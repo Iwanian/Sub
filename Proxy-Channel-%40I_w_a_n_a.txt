@@ -1,3 +1,4 @@
+tg://proxy?server=91.107.254.185&port=55824&secret=5-_AMOZrokJO9KWrB_FeBA ⭐
 tg://proxy?server=212.108.98.6&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
 tg://proxy?server=212.108.98.8&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
 tg://proxy?server=212.108.98.9&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
