@@ -1,3 +1,6 @@
+tg://proxy?server=show-match-streaming.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
+tg://proxy?server=football-live-tv.ir.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
+tg://proxy?server=204.168.163.54&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=freeconnect.lol&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275 ru
 tg://proxy?server=FaJan.goalir.co.uk&port=9443&secret=YyEEgYdJXfrFmgMCIMJdjjAB ⭐
 tg://proxy?server=109.70.74.196&port=443&secret=b27a2070ce8be3d40c6f7382d076d6a0 ⭐
