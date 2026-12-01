@@ -1,3 +1,4 @@
+tg://proxy?server=82.152.197.47&port=8585&secret=eecc8e274299e8f9fd3548ef0c993706437777772e636c6f7564666c6172652e636f6d ⭐
 tg://proxy?server=87.248.144.98&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=irimo.zendrip.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=148.251.77.183&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
