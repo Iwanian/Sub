@@ -81,9 +81,3 @@ vless://da1ee1ce-55e2-4c64-aa87-b7c07a02697b@cfg.topingr.ir:2096?security=realit
 vless://43597ea5-8b76-4292-988d-8a0463716c61@167.233.186.205:443?security=reality&encryption=none&pbk=qKhdMepeTll50KiIdMKTtwHyRk3zd3-tqNtYQWNthXU&headerType=none&fp=chrome&spx=%2F66297d7944c782d&type=tcp&sni=tgju.org&sid=dba1f8edd6af02b9#%40TEHRANARGO%F0%9F%8D%93-4
 vless://43597ea5-8b76-4292-988d-8a0463716c61@167.233.191.215:443?security=reality&encryption=none&pbk=qKhdMepeTll50KiIdMKTtwHyRk3zd3-tqNtYQWNthXU&headerType=none&fp=chrome&spx=%2F66297d7944c782d&type=tcp&sni=tgju.org&sid=dba1f8edd6af02b9#%40TEHRANARGO%F0%9F%8D%93-3
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@leviko-nl1751.shopingggg.ir:443#%40ITGVPN1%D8%A8%D8%A7%20%D8%B9%D8%B6%D9%88%20%D8%B4%D8%AF%D9%86%D8%AA%20%D9%85%D8%A7%D8%B1%D9%88%20%DB%B1%DB%B6%20%DA%A9%D8%A7%DB%8C%DB%8C%20%DA%A9%D9%86%F0%9F%87%B3%F0%9F%87%B1%20Netherlands
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.178:443#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@196.198.111.190:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.209.115.219:443#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.211.56.24:443#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
-vless://5f2ed397-c31b-47c0-bc99-6301526de308@45.131.184.173:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&security=reality&sid=7da3ba09a037e956&sni=de8.devtalks.pro&type=tcp#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
-trojan://9b6iyn3owYubP1aJTvBSHg@ipfast.kingmna.com:443?host=loosnsj5aboijji.global.ssl.fastly.net&path=%2FTELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER-TELEGRAM-%40NUFiLTER&security=tls&sni=cdn.akamai.steamstatic.com&type=ws#@𝙫𝙖𝙮𝙧𝙤𝙉𝙀𝙏
