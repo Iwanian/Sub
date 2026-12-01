@@ -1,3 +1,4 @@
+tg://proxy?server=109.70.74.196&port=443&secret=eeb27a2070ce8be3d40c6f7382d076d6a07777772e6d6963726f736f66742e636f6d ⭐
 tg://proxy?server=188.245.113.107&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=com.goalir.co.uk&port=8080&secret=1320PuNyHw_LQKT_Y7XNJw ⭐
 tg://proxy?server=77.42.31.179&port=8080&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
