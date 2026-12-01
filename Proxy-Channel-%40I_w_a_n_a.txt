@@ -1,3 +1,4 @@
+tg://proxy?server=aradan.pushinero.info&port=443&secret=7HQighJPBNMYVRNB6tdkVw ⭐
 tg://proxy?server=proxtstar.live&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275 ru
 tg://proxy?server=show-match-streaming.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=football-live-tv.ir.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
