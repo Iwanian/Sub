@@ -68,5 +68,3 @@ vless://48655fb4-bad9-4bc7-a82f-5e42a3720576@static1.berluno.ir:1155?type=tcp&se
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.128.109:443#‌🐢
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@23.166.88.189:19999#🐢
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.251:443#%40lazzzyturtle%F0%9F%90%A2
-trojan://mitivpn@199.232.78.160:443?type=ws&security=tls&host=blog----mitivpn.global.ssl.fastly.net&sni=cdn.akamai.steamstatic.com&fp=chrome&alpn=http%2F1.1#%40ir_IRANy%20%E2%9A%A1ONE
-trojan://mitivpn@167.82.64.7:443?type=ws&security=tls&path=%2F&host=blog----mitivpn.global.ssl.fastly.net&sni=cdn.akamai.steamstatic.com&fp=chrome&alpn=http%2F1.1#%40ir_IRANy%20%E2%9A%A1TWO
