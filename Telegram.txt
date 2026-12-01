@@ -1,3 +1,4 @@
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M%3D@37.19.198.243:443#%DA%A9%D8%A7%D9%86%DA%A9%D8%AA
 vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&type=tcp&security=tls&headerType=none&sni=kuruish.org&fp=chrome#NewsDarya
 vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?type=grpc&security=tls&serviceName=Arma2ra&mode=gun&sni=arma2ra.ru&fp=firefox&encryption=none#%F0%9F%87%A8%F0%9F%87%B1%40Feobia
 ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@156.146.38.170:443#%40npvfreeall%20%F0%9F%97%BD
