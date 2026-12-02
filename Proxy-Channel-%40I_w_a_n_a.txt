@@ -1,3 +1,4 @@
+tg://proxy?server=116.203.64.238&port=3333&secret=dd157d52baa01f287ea84b616782d1000e ⭐
 tg://proxy?server=exclusive-video-highlights.ir.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=5.222.63.48&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA= ⭐
 tg://proxy?server=45.135.194.215&port=443&secret=d608bd42c3d9792e2b981a0ee0af6e5c ⭐
