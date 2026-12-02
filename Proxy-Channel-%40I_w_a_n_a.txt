@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=091.107.190.246&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=turkish-kish-mish.tosenortejarat.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
