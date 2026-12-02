@@ -1,3 +1,5 @@
+tg://proxy?server=91.107.190.246&port=8543&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
+tg://proxy?server=38.107.237.105&port=443&secret=ee4eaca94ad2fb0adac3c5e586a8041cad7777772e676f6f676c652e636f6d ⭐
 tg://proxy?server=87.248.129.105&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ⭐
 tg://proxy?server=85.133.194.10&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=82.40.63.106&port=443&secret=e6d9c985413fe5fd4819de26a6d6d9ce ⭐
