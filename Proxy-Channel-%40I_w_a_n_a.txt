@@ -1,3 +1,4 @@
+tg://proxy?server=5.231.123.224&port=443&secret=ee4c4b28c4545b29c155ec063b96c2f4f07777772e6d6963726f736f66742e636f6d ⭐
 tg://proxy?server=official-mobile-application.ir.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=farstv.app.ir.premiersport.ir.&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=116.203.64.238&port=3333&secret=dd157d52baa01f287ea84b616782d1000e ⭐
