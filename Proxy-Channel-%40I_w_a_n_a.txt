@@ -1,3 +1,10 @@
+tg://proxy?server=87.248.144.81&port=2083&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=194.60.228.119&port=2096&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=194.60.228.63&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=194.60.228.88&port=2053&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=157.90.150.98&port=8443&secret=dd6321a38187495dfac59a030220c25d8e ⭐
+tg://proxy?server=212.108.98.10&port=443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=turbo.telehelp.top&port=443&secret=eec78d031111aa7b447ebde0120598a00664726976652e676f6f676c652e636f6d ru
 tg://proxy?server=redflag.yazaebalsyadelatproxy.cc&port=443&secret=ee69e899d89ec68e220ca177557322b27f726564666c61672e79617a616562616c73796164656c617470726f78792e6363 ru
 tg://proxy?server=167.233.8.105&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
