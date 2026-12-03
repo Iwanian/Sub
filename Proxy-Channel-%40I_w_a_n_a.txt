@@ -1,3 +1,6 @@
+tg://proxy?server=5.222.48.88&port=7443&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=87.248.144.252&port=2053&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=yahoo.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q== ⭐
 tg://proxy?server=89.251.9.189&port=443&secret=ee1a8d4c7b70e219e1dc5262c905dca665707833352e7361666573656c6c65722e6972 ⭐
 tg://proxy?server=46.224.235.175&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=62.238.103.29&port=443&secret=dd104462821249bd7ac519130220c8dd09 ru
