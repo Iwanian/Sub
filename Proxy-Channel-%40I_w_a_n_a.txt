@@ -1,3 +1,4 @@
+tg://proxy?server=62.238.103.29&port=443&secret=dd104462821249bd7ac519130220c8dd09 ru
 tg://proxy?server=microsoft.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q== ⭐
 tg://proxy?server=85.133.194.15&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=85.133.194.9&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
