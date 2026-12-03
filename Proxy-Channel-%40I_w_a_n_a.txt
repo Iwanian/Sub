@@ -1,3 +1,7 @@
+tg://proxy?server=176.117.107.190&port=2096&secret=dd3586bc4ed735a4fdd192f325e4a40d22 ⭐
+tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=85.133.219.13&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=85.133.219.14&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=ram7.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=speed-speed.co.uk&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d ⭐
 tg://proxy?server=cdnlagoon.com&port=443&secret=ee60ebbcabdb276d7f300c633af3ae2449686f66662e7275 ⭐
