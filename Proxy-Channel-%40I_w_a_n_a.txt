@@ -1,3 +1,7 @@
+tg://proxy?server=87.248.144.214&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
+tg://proxy?server=87.248.144.215&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
+tg://proxy?server=87.248.144.219&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
 tg://proxy?server=www.sql.pelnaro.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=www.api.pelnaro.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=176.117.107.65&port=8443&secret=5ee598b0257b10a5e9a0779813f3c4c0 ⭐
