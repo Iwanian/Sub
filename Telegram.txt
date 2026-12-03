@@ -88,4 +88,3 @@ ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@130.94.69.15:7001#YektaCloud%20%F0%9F%
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpncHczY2hiaTFicXVjZTBz@54.39.96.233:8080#YektaCloud%20%F0%9F%90%9B%20%E2%80%A2%208
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@leviko-de9126.shopingggg.ir:443#YektaCloud%20%F0%9F%90%9B%20%E2%80%A2%201
 vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.143.112.79:443?type=tcp&security=reality&sni=lesson10.schoolpizorbz.xyz&fp=chrome&pbk=IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA&sid=c9899c71959d69e4&encryption=none&flow=xtls-rprx-vision#YektaCloud%20%F0%9F%90%9B%20%E2%80%A2%207
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@data5.inboxlv.app:443?security=reality&encryption=none&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=data5.inboxlv.app#atayi%20%7C%20%E2%9A%A1%20%2F%20Netherlands
