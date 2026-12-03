@@ -1,3 +1,4 @@
+tg://proxy?server=176.117.107.65&port=8443&secret=5ee598b0257b10a5e9a0779813f3c4c0 ⭐
 tg://proxy?server=co.uk.ge.pd.nt.k.e.78.44-207-58.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=ws24.ir.sam-pars.ir.hamann-motorsports.ir.ip-market.ir.norden-co.com.misaghtalayieh.ir.tiwall.io.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ⭐
 tg://proxy?server=142.132.247.79&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
