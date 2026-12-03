@@ -1,3 +1,7 @@
+tg://proxy?server=www.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
+tg://proxy?server=web.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
+tg://proxy?server=www.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
+tg://proxy?server=dpi.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=www.porlsgwfwz.ir.&port=443&secret=3RBEYoISSb16%78Rk%54%41%69%44C%58Qk ⭐
 tg://proxy?server=5.78.219.179&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=178.105.159.182&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
