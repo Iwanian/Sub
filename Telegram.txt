@@ -1,3 +1,4 @@
+vless://f0bbe771-7d49-472b-80a7-6b9cd7bc02d3@bards.elzunio.ir:35792?security=none&encryption=none&headerType=none&type=tcp#%D8%AA%DA%A9%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%DA%AF%F0%9F%87%A9%F0%9F%87%AA%20Vip%20%D8%AB%D8%A7%D8%A8%D8%AA%20%F0%9F%91%88%F0%9F%91%88config_star1
 vless://fbd35388-c640-4240-a1d0-b8023a1c9884@91.107.252.230:22775?encryption=none&security=none&type=tcp#@llfreak
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0=@35.179.146.50:443#%40npv_vpn11
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@3.71.51.162:443#%40npv_vpn11
