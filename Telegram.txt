@@ -1,3 +1,4 @@
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:52856?security=none&encryption=none&headerType=none&type=tcp#%40Qara_atayi%20%7C%20Server4
 vless://5458970d-33cd-4064-b5d4-b7aa43afcb39@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=vjvtkmi1b5od.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%DA%86%D9%86%D9%84%20%3A%20JOFAVPN
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWWktY1dOeGZXOWloOG1NRjdEbFRR@5.222.34.17:23#%DA%86%D9%86%D9%84%20%3A%20JOFAVPN
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWWktY1dOeGZXOWloOG1NRjdEbFRR@188.245.235.148:23#%DA%86%D9%86%D9%84%20%3A%20JOFAVPN
