@@ -1,3 +1,4 @@
+tg://proxy?server=host.maheno.me.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.222.061.98&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
 tg://proxy?server=jet.godvp.xyz&port=9443&secret=eebe5fd9d80002604d22c46fe63c66eeab676f6f676c652e636f6d ⭐
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q== ⭐
