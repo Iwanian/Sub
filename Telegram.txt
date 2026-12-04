@@ -89,7 +89,3 @@ vless://ea2bd725-312e-43f3-9b23-4a1db3dcf437@login.arakphone.ir:5856?security=re
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#@llfreak
 ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206ZUNUWnN5dVc0d1p6MU11bFNreS9pdz09@31.56.7.237:9446#%F0%9F%87%A9%F0%9F%87%AA%40FreakConfig
 vless://a0b49379-5ab4-4ca4-a868-e38db34f3555@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws#@llfreak
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.179.146.50:443#%40npv_vpn11
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.71.51.162:443#%40npv_vpn11
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@35.178.171.91:443#%40npv_vpn11
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.67.180.22:443#%40npv_vpn11
