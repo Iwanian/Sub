@@ -1,3 +1,4 @@
+tg://proxy?server=91.98.82.5&port=2053&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=87.248.149.221&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
