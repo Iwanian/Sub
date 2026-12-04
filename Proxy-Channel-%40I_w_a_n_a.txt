@@ -1,3 +1,6 @@
+tg://proxy?server=194.60.228.251&port=2053&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=91.107.182.41&port=8443&secret=dd79e344818749bd7ac519130220c25d09 ru
+tg://proxy?server=91.107.172.243&port=8443&secret=dd79e344818749bd7ac519130220c25d09 ru
 tg://proxy?server=5.222.9.46&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=65.109.244.5&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=87.248.144.216&port=8880&secret=dd1603010200010001fc030386e24c3add ⭐
