@@ -1,3 +1,5 @@
+tg://proxy?server=tg.boursbato.ir&port=443&secret=ee47eed690e8a57000cd1c1a1655cc591974672e626f7572736261746f2e6972 ⭐
+tg://proxy?server=62.238.23.18&port=3&secret=dd872957ee3d6df2c3a6d5e211bdd066ed ⭐
 tg://proxy?server=room.fanzon.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=62.238.110.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.222.55.34&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
