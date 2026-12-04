@@ -1,3 +1,6 @@
+tg://proxy?server=62.238.110.185&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=5.222.55.34&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=cloudflare.com.you-you.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q%3D%3D ⭐
 tg://proxy?server=host.maheno.me.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.222.061.98&port=8443&secret=3TSAhEzkhBGDlAAAAAAAAAA%3D ⭐
