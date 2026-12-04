@@ -1,3 +1,4 @@
+tg://proxy?server=poo.fanzon.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=pk1.kobonatak.com&port=443&secret=7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ ru
 tg://proxy?server=104.253.175.100&port=443&secret=eecffd7768508955256cf38cf42e1cd38d7777772e636c6f7564666c6172652e636f6d ⭐
 tg://proxy?server=tstpok.goalir.co.uk&port=443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQD ⭐
