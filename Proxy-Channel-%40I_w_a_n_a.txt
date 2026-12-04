@@ -1,3 +1,4 @@
+tg://proxy?server=jet.godvp.xyz&port=9443&secret=eebe5fd9d80002604d22c46fe63c66eeab676f6f676c652e636f6d ⭐
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q== ⭐
 tg://proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f9860a2699de7374617469632e622d74656c6567612e73686f70 ru
 tg://proxy?server=fast.telehelp.top&port=443&secret=eea767a7821af88983492880c0752e434264726976652e676f6f676c652e636f6d ru
