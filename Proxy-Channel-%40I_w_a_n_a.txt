@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.55.34&port=7443&secret=79e344818749bd7ac519130220c25d09 ⭐
 tg://proxy?server=45.134.38.77&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=91.99.6.232&port=2053&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=web.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
