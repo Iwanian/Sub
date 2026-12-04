@@ -70,4 +70,3 @@ vless://ca5b8d4e-88c8-41df-a26d-08cb3e4a3084@static.223.253.109.65.clients.your-
 vless://193c06c0-152e-4653-974c-5b2bf02df754@204.11.2.50:4423?encryption=mlkem768x25519plus.native.0rtt.KlcoulekyxMmL2rjTgsD11-kuDIazvapIUX4Viaxi1E&flow=xtls-rprx-vision&type=ws&host=duny.com&path=/&security=none#%E2%9A%A1%EF%B8%8FHoneyPing
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToydXh3OGV5ZWtsbVNqQXFnR09kZzR6@5.45.69.160:41212#%E2%9A%A1%EF%B8%8F%20sogi%20%F0%9F%87%B3%F0%9F%87%B1
 vless://5f52a8e7-4978-4842-bf3e-c61c84a5d9aa@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#%E2%9A%A1%EF%B8%8F%20sogi%20%F0%9F%87%B8%F0%9F%87%AA
-vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#%E2%9A%A1%EF%B8%8F%20sogi%20%F0%9F%87%B8%F0%9F%87%AA
