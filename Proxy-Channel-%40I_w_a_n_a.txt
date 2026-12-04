@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.149.221&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
 tg://proxy?server=167.233.184.82&port=8585&secret=7gAAAAAAAAAAAAAAAAAAAAA= ru
 tg://proxy?server=poo.fanzon.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=pk1.kobonatak.com&port=443&secret=7ohDCesPcfxPjM3C-pzVFUtwazEua29ib25hdGFrLmNvbQ ru
