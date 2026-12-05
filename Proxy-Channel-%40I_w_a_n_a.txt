@@ -1,3 +1,4 @@
+tg://proxy?server=65.109.248.130&port=7980&secret=8O6wvZrcT9SpOZTuOyohaw ru
 tg://proxy?server=172.65.117.217&port=25565&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.222.53.52&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=5.222.54.82&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D ⭐
