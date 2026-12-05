@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.200.234&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=mogokoko.mazhol.info&port=6600&secret=d88db99ee3721f0fcb40a4ff63b5cd28 ⭐
 tg://proxy?server=api.google.com.shansibezanim-co.cfd.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D ⭐
 tg://proxy?server=48.mt.p6.fo.s.u.44-94-14-4.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
