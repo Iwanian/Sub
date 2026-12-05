@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=216.86.71.149&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=46.224.81.232&port=2087&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=85.133.200.238&port=443&secret=3RBEYoISSb16xRkTAiDCXQk ⭐
 tg://proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
