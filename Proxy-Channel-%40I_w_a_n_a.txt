@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
+tg://proxy?server=85.133.200.232&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
 tg://proxy?server=176.117.107.84&port=443&secret=aa62c2dfb8d8bb13a0935f31a2255914 ⭐
 tg://proxy?server=joje.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=www.cdn.pelnaro.ir.&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
