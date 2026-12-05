@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.61.98&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=176.117.107.112&port=443&secret=dd931ba05a1e15377fd9f9651273dbad93 ⭐
 tg://proxy?server=5.222.57.202&port=8443&secret=NICETOSEEYOUAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=5.222.55.34&port=7443&secret=79e344818749bd7ac519130220c25d09 ⭐
