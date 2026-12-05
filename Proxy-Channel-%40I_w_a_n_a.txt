@@ -1,3 +1,8 @@
+tg://proxy?server=unlimited.maxvpn.me&port=443&secret=eee613e5ad5a715b314a795b63ef63c0467777772e6d6963726f736f66742e636f6d ru
+tg://proxy?server=85.133.200.235&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=85.133.200.236&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=85.133.200.233&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=85.133.200.239&port=443&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
 tg://proxy?server=85.133.200.230&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
 tg://proxy?server=87.248.149.203&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQeWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
