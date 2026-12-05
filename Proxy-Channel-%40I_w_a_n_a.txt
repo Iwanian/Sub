@@ -1,3 +1,4 @@
+tg://proxy?server=48.mt.p6.fo.s.u.44-94-14-4.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.200.231&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
 tg://proxy?server=85.133.200.232&port=443&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
