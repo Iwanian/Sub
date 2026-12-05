@@ -1,3 +1,12 @@
+tg://proxy?server=samsung.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q%3D%3D ⭐
+tg://proxy?server=85.133.200.154&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.144.191&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.144.188&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.149.90&port=2096&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=87.248.144.80&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=2.29.191.177&port=443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=2.29.177.177&port=443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=2.29.184.4&port=443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.222.75.35&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=65.108.254.179&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=65.21.159.11&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
