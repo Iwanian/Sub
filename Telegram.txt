@@ -87,4 +87,3 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWWktY1dOeGZXOWloOG1NRjdEbFRR@5.222.34.17:23
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWWktY1dOeGZXOWloOG1NRjdEbFRR@188.245.235.148:23#%DA%86%D9%86%D9%84%20%3A%20JOFAVPN
 vless://5458970d-33cd-4064-b5d4-b7aa43afcb39@ipfast.kingmna.com:443?mode=auto&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&path=%2F&security=tls&encryption=none&insecure=0&host=yvbusakfiwah.global.ssl.fastly.net&type=xhttp&allowInsecure=0&sni=cdn.akamai.steamstatic.com#%DA%86%D9%86%D9%84%20%3A%20JOFAVPN
 vless://a98e0a8c-d1ea-44a7-9a51-75b412f3f633@arvan.shapina-demo.ir:1211?security=tls&encryption=none&insecure=0&host=play.google.com&headerType=http&type=tcp&allowInsecure=0&sni=arvan.shapina-demo.ir#%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%A9%20%F0%9F%87%AA%20%F0%9F%8E%AF%20ARVAN1
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@8.220.90.125:443#%F0%9F%87%A9%F0%9F%87%AA
