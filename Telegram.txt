@@ -94,7 +94,3 @@ vmess://ewogICJhZGQiOiAiOTEuMTA3LjI0Mi42IiwKICAiYWxwbiI6ICJoMixodHRwLzEuMSxoMyIs
 vless://db12bc0c-b318-4c33-9f39-10b00fb0edcd@91.107.242.6:8443?encryption=mlkem768x25519plus.native.0rtt.xPcg8VGcHe1lxfFQ3MFR8klkH5UW2rhhvu5vhHohzAE&flow=xtls-rprx-vision&headerType=http&host=play.google.com&path=%2F&security=none&type=tcp#2%E2%9A%A1%EF%B8%8F%40MXGRiD-join
 vless://db12bc0c-b318-4c33-9f39-10b00fb0edcd@91.107.242.6:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=xvhnlrxc0eb9.dop6.com&type=tcp#1%E2%9A%A1%EF%B8%8F%40MXGRiD-join
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozdHJoYXd4eXRleDZnajkz@57.129.138.142:8080#SIL3NTVPN
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.7.16:443#%40npv_vpn11%20-%204
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@107.151.141.5:443#%40npv_vpn11%20-%205
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@107.151.141.97:443#%40npv_vpn11%20-%206
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.48.219:443#%40npv_vpn11%20-%207
