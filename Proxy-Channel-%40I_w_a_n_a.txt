@@ -1,3 +1,4 @@
+tg://proxy?server=ir.macauley.info&port=8443&secret=104462821249bd7ac519130220c8dd09 ⭐
 tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=217.179.5.127&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=62.238.4.87&port=443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ⭐
