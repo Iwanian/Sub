@@ -1,3 +1,9 @@
+tg://proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=65.109.177.36&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAA ⭐
+tg://proxy?server=5.222.63.181&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=5.222.38.9&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=cloudflare.again_to_fight.everyone.i_am.the_internet.meyntbal.my&port=5777&secret=10400103324995b07c030386e886e7f1 ⭐
+tg://proxy?server=31.56.183.49&port=2087&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65 ru
 tg://proxy?server=pnj.ionox.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=cdn.turboass.live&port=443&secret=7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU ru
