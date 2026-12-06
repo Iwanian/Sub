@@ -1,3 +1,5 @@
+tg://proxy?server=se.ionox.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=permiiium.lavazemi2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ⭐
 tg://proxy?server=31.56.183.140&port=443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=1234d.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=5.222.20.186&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
