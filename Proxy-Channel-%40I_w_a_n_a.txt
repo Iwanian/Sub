@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.194.20&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
 tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d ru
 tg://proxy?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdC ⭐
 tg://proxy?server=65.109.98.213&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ⭐
