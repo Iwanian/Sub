@@ -1,3 +1,4 @@
+tg://proxy?server=tg.danvork.su&port=443&secret=ee91c2a0aabb2de7154e28b743607b92b074672e64616e766f726b2e7375 ru
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQhttps://t.me/proxy?server=85.133.200.149&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.219.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=31.56.235.249&port=2087&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
