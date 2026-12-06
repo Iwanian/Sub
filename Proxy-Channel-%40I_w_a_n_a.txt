@@ -1,3 +1,4 @@
+tg://proxy?server=95.182.95.94&port=443&secret=eecffd7768508955256cf38cf42e1cd38d7777772e636c6f7564666c6172652e636f6d ⭐
 tg://proxy?server=128.140.29.187&port=8443&secret=EERighJJvXrFGRMCIMJdCQ== ⭐
 tg://proxy?server=bia.nisti.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09 ⭐
 tg://proxy?server=87.248.144.222&port=8880&secret=dd1603010200010001fc030386e24c3add ⭐
