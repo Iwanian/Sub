@@ -1,3 +1,4 @@
+tg://proxy?server=tg38.safeseller.ir&port=8443&secret=ee3cd50dbf6f36aba8f2e8b05a4ef74e7a7570646174652e6d6963726f736f66742e636f6d ⭐
 tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=85.133.194.20&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ⭐
 tg://proxy?server=free-vpn-maxvpn.maxvpn.me&port=2053&secret=eee613e5ad5a715b314a795b63ef63c0467777772e676f6f676c652e636f6d ru
