@@ -1,3 +1,4 @@
+vless://0aee6f21-b9cc-47e4-a447-c83d0976d57c@foriran.captain-na.com:49448?security=reality&encryption=none&pbk=NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY&host=technolife.com&headerType=http&fp=chrome&spx=%2F&type=tcp&sni=www.cloudflare.com&sid=896ca4#NewsDarya
 vless://b538377e-c372-414d-bd02-becfed21852f@185.16.110.62:443?type=ws&security=tls&path=%2FusiHjIz&host=shazam.wbciran.com&sni=shazam.wbciran.com&fp=chrome&encryption=none#SIL3NTVPN%C2%B9%E2%81%B7
 vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@196.240.125.226:8443?type=tcp&security=tls&sni=api-v1-6b0f0c5e.vmagnum.win&fp=firefox&alpn=h2&encryption=none&flow=xtls-rprx-vision#SIL3NTVPN%C2%B9%E2%81%B8
 vless://4777d90d-265b-4927-a0d1-63f36ed1421c@94.241.172.107:443?type=xhttp&security=tls&path=%2Fassets%2Fnl02%2F&mode=packet-up&sni=94.241.172.107&fp=chrome&alpn=h2%2Chttp%2F1.1&encryption=none#SIL3NTVPN%E2%81%B7
