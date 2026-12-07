@@ -1,3 +1,4 @@
+tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275 ru
 tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=nb.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
