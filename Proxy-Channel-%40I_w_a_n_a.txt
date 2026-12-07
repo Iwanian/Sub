@@ -1,3 +1,5 @@
+tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665 ru
+tg://proxy?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ⭐
 tg://proxy?server=essien.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=85.133.219.21&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=ir.com.tst.goalir.co.uk&port=2087&secret=eeRighJJvXrFGRMCIMJdCQtY2RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
