@@ -1,3 +1,4 @@
+tg://proxy?server=95.135.125.216&port=6&secret=dd1dab187b807c92e27db40492e329403a ⭐
 tg://proxy?server=download.antenna-mzt.live&port=443&secret=ee1c6761642b274970692424d6ee5dc05e646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665 ru
 tg://proxy?server=www.top-top.co.uk&port=8443&secret=o8E3Ib1m5GQlFJu1jMRlDA ⭐
 tg://proxy?server=www.top.pelnaro.ir.&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D ⭐
