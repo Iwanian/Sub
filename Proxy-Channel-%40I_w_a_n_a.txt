@@ -1,3 +1,7 @@
+tg://proxy?server=1dkd45.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=87.248.144.222&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=87.248.144.221&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ⭐
+tg://proxy?server=87.248.144.220&port=8880&secret=3RBEYoISSb16xRkTAiDCXQk ⭐
 tg://proxy?server=87.248.149.223&port=8880&secret=3RBEYoISSb16xRkTAiDCXQk ⭐
 tg://proxy?server=po.lock1.app&port=443&secret=ee1c770940ea7b3d67be7ecd6e24b8ca54706574726f766963682e7275 ⭐
 tg://proxy?server=mo.lock1.app&port=8080&secret=eebe6d4f6c02e438a11fa22bf503491e90706574726f766963682e7275 ⭐
