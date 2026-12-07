@@ -1,3 +1,5 @@
+tg://proxy?server=essien.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=85.133.219.21&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=ir.com.tst.goalir.co.uk&port=2087&secret=eeRighJJvXrFGRMCIMJdCQtY2RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=176.117.107.173&port=8443&secret=d80d02fdc29a214082638a3b5eac1b84 ⭐
 tg://proxy?server=mt.add.vg&port=443&secret=94556c07f32d7b515d1340dc9abc394c ⭐
