@@ -1,3 +1,6 @@
+tg://proxy?server=ir.com.tst.goalir.co.uk&port=2087&secret=eeRighJJvXrFGRMCIMJdCQtY2RueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
+tg://proxy?server=176.117.107.173&port=8443&secret=d80d02fdc29a214082638a3b5eac1b84 ⭐
+tg://proxy?server=mt.add.vg&port=443&secret=94556c07f32d7b515d1340dc9abc394c ⭐
 tg://proxy?server=85.133.219.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=5.102.37.200&port=28443&secret=a13f5e518edd1c262fa7022cf559839c ⭐
 tg://proxy?server=85.133.219.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
