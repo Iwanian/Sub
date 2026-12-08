@@ -1,3 +1,5 @@
+tg://proxy?server=94.184.39.172&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=94.184.39.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=212.108.98.39&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ⭐
 tg://proxy?server=194.29.79.103&port=443&secret=82ef81bd45a9f220e4684b4ee01809e3 ⭐
 tg://proxy?server=212.108.98.208&port=443&secret=FgMBAgABAAH8AwOG4kw63QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
