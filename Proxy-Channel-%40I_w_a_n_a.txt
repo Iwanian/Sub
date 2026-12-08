@@ -1,3 +1,5 @@
+tg://proxy?server=95.217.193.223&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ⭐
+tg://proxy?server=65.108.123.76&port=443&secret=dd79e7010200010007f0030386e24c3add ⭐
 tg://proxy?server=www.top.pelnaro.ir.&port=8443&secret=7hBEYoISSb16xRkTAiDCXQl3d3cueWFob28uY29t ⭐
 tg://proxy?server=www.sub.pelnaro.ir.&port=8443&secret=7hBEYoISSb16xRkTAiDCXQl3d3cueWFob28uY29t ⭐
 tg://proxy?server=www.up.pelnaro.ir.&port=8443&secret=7hBEYoISSb16xRkTAiDCXQl3d3cueWFob28uY29t ⭐
