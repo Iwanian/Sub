@@ -1,3 +1,6 @@
+tg://proxy?server=9ir.9ui.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ⭐
+tg://proxy?server=FIlm.dorYxsHOp.Ir.&port=8443&secret=dd79e344818749bd7ac519130220c25d09 ⭐
+tg://proxy?server=152.237.230.90&port=443&secret=eec116caf7129f45c7f7785f9c610542c97570646174652e6d6963726f736f66742e636f6d ⭐
 tg://proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f ru
 tg://proxy?server=api.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
