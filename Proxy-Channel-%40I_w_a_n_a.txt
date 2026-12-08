@@ -1,3 +1,4 @@
+tg://proxy?server=unrestrict.online&port=8443&secret=4b6ff2f33b66b7f6e384bf77d9f9c030 ru
 tg://proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.194.9&port=2020&secret=00000000000000000000000000000000 ⭐
 tg://proxy?server=85.133.219.31&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
