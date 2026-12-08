@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.21.198&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA ⭐
 tg://proxy?server=hwhdh1.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=ir.com.goalir.co.uk&port=2087&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ⭐
 tg://proxy?server=7hdhjs.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
