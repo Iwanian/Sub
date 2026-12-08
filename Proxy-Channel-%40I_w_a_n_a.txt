@@ -1,3 +1,5 @@
+tg://proxy?server=torobchesho.co.uk.&port=443&secret=ee5f7ce28a2c4816c6c923dfd4d5630e01746f726f6263686573686f2e636f2e756b ⭐
+tg://proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.224.4&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=random.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=138.201.223.114&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
