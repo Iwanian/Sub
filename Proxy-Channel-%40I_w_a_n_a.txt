@@ -1,3 +1,9 @@
+tg://proxy?server=176.117.107.91&port=443&secret=dd27729feca8dbcd8008c3fa4f12d92793 ⭐
+tg://proxy?server=185.126.237.124&port=4455&secret=dd104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=185.126.237.143&port=4455&secret=dd104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=s8dja5.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=hs7s1as.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=85.133.219.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=unrestrict.online&port=8443&secret=4b6ff2f33b66b7f6e384bf77d9f9c030 ru
 tg://proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
