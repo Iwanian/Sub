@@ -1,3 +1,5 @@
+tg://proxy?server=217.60.252.225&port=443&secret=dddf3b8a760a51f2fd7c24f8a2fc26327f ru
+tg://proxy?server=api.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=62.238.29.178&port=8443&secret=7hBEYoISSb16xRkTAiDCXQl3d3cueWFob28uY29t ⭐
 tg://proxy?server=62.238.29.178&port=8443&secret=ee104462821249bd7ac519130220c25d097777772e7961686f6f2e636f6d ⭐
