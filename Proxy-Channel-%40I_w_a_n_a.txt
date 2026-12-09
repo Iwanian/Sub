@@ -1,3 +1,5 @@
+tg://proxy?server=dokhtara.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ⭐
+tg://proxy?server=85.133.200.243&port=1234&secret=7hYDAQIAAQAB_AMDhuJMOt1jZG4ueWVrdGFuZXQuY29t ⭐
 tg://proxy?server=172.65.123.188&port=22&secret=7tDW4RG62lUR_M6VhN6tvu9hY20ub3Jn ⭐
 tg://proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ⭐
 tg://proxy?server=212.100.171.145&port=2096&secret=dd57fc8a8ecb0e864aef343c6450aa23e5 ⭐
