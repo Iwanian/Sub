@@ -1,3 +1,7 @@
+tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7 ⭐
+tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250 ⭐
+tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872 ⭐
+tg://proxy?server=5.222.31.55&port=8443&secret=dd104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=167.233.165.45&port=8443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=87.248.144.110&port=7443&secret=104462821249bd7ac519130220c25d09 ⭐
 tg://proxy?server=REDFLAG.yaZAEBALSYAdelatproxy.co.uk&port=443&secret=ee69e899d89ec68e220ca177557322b27f724564466c41672e79417a416542614c73596144654c615470526f58792e6343 ru
