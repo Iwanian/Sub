@@ -1,3 +1,4 @@
+tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7 ⭐
 tg://proxy?server=pr.sincevidaokthen.co.uk&port=443&secret=ede6397df0e9f9e084513bc792cc4250 ⭐
 tg://proxy?server=iphone.sincevidaokthen.co.uk&port=443&secret=6fad7a2d1f258d09a776c9242ff16872 ⭐
