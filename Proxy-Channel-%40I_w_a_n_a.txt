@@ -1,3 +1,4 @@
+tg://proxy?server=status.munfa.ir.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=194.29.79.231&port=443&secret=dd19c5c2eadffe155cff778d6022b5713d ⭐
 tg://proxy?server=87.248.144.211&port=8880&secret=dd1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=62.238.17.107&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
