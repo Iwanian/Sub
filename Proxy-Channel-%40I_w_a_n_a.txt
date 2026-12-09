@@ -1,3 +1,9 @@
+tg://proxy?server=sanjesh.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1 ⭐
+tg://proxy?server=really.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=shahrieh.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=stepbystep.dablecheckz.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=ferdosi.ferdosisets.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
+tg://proxy?server=mizan.ricebr.ir&port=8443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=status.munfa.ir.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=194.29.79.231&port=443&secret=dd19c5c2eadffe155cff778d6022b5713d ⭐
 tg://proxy?server=87.248.144.211&port=8880&secret=dd1603010200010001fc030386e24c3add ⭐
