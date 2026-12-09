@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.200.211&port=9443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=85.133.200.210&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
+tg://proxy?server=87.248.144.110&port=7443&secret=EERighJJvXrFGRMCIMJdCQ ⭐
 tg://proxy?server=sanjesh.ir.rotinwest.com&port=8770&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=really.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
 tg://proxy?server=shahrieh.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ⭐
