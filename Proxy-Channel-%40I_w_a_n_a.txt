@@ -1,3 +1,4 @@
+tg://proxy?server=94.182.107.31&port=2096&secret=dd64757374696e74686577696e642e6972 ⭐
 tg://proxy?server=5.222.42.109&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA#000000000~%5E%2B%3D%7B%7D ⭐
 tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ⭐
 tg://proxy?server=roto.sincevidaokthen.co.uk&port=443&secret=fdd43249ee326ee78fc3d8e8fdb1f2e7 ⭐
