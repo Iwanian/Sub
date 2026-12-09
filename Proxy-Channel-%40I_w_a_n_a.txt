@@ -1,3 +1,5 @@
+tg://proxy?server=tg2.x6.homes&port=7443&secret=876b09f14db7c91c7db1989c38661f49 ru
+tg://proxy?server=193.5.250.153&port=443&secret=b5d512deda6557a38b03e22b921bf062 ru
 tg://proxy?server=89.45.68.153&port=80&secret=8466e6dbdd81e003fa023250f21b913b ⭐
 tg://proxy?server=94.182.107.31&port=2096&secret=dd64757374696e74686577696e642e6972 ⭐
 tg://proxy?server=5.222.42.109&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA#000000000~%5E%2B%3D%7B%7D ⭐
