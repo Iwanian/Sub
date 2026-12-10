@@ -1,3 +1,4 @@
+tg://proxy?server=95.135.125.28&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA== ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=65.109.215.212&port=443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60QE60Q ir
 tg://proxy?server=bia.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
