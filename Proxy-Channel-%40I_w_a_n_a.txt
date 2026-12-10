@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.21&port=5443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=167.233.165.45&port=8443&secret=1603010200010001fc030386opeqtie24c3add ir
 tg://proxy?port=8443&secret=eef6372614b7a38315c2120a3f33c40e1c7777772e636c6f7564666c6172652e636f6d&server=65.109.249.4 ir
 tg://proxy?server=37.27.144.158&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
