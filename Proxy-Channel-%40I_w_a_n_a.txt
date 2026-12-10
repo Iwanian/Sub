@@ -1,3 +1,5 @@
+tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
+tg://proxy?server=65.109.215.212&port=443&secret=ameuTC0XO0FodFQ1yzE6OQQ1yzE60QE60Q ir
 tg://proxy?server=bia.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=kakasangi.ahbpanel.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=veltruni.online&port=443&secret=eeb37be2ee4aa012e23635da8e66f86d0576656c7472756e692e6f6e6c696e65 ru
