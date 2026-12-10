@@ -1,20 +1,23 @@
 # هر ۱۵ دقیقه (GitHub Actions). هیچ فایلی تو ریپو نوشته نمی‌شه.
 # لیست کانال‌ها از Secret های CHANNELS_CFG / CHANNELS_IR / CHANNELS_RU میاد (هر خط یا هر فاصله یک کانال).
 #  cfg -> کانال‌های کانفیگ (متن + فایل قفل‌دار)  -> Telegram.txt
-#  ir  -> پروکسی ایرانی -> ته هر خط: فاصله + ⭐
+#  ir  -> پروکسی ایرانی -> ته هر خط: فاصله + ir
 #  ru  -> پروکسی روسی   -> ته هر خط: فاصله + ru
 # وضعیت (آخرین پیام خونده‌شده) تو KV کلادفلر می‌مونه و لاگ‌ها اسم کانال ندارن.
 import os, re, json, html, time, base64, asyncio, random, pathlib, sys, hashlib, datetime, urllib.request, urllib.error
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlsplit, urlencode, unquote
 from telethon import TelegramClient
 from telethon.sessions import StringSession
 from telethon.errors import FloodWaitError, ChannelInvalidError, PeerIdInvalidError
 from telethon.tl.types import Channel, InputPeerChannel, MessageEntityTextUrl
 
-from lib import api, describe, tag, accounts
+from lib import api, describe, tag, accounts, sub_urls, fetch_sub, links_from_body
 
 MAX_FILES = 15
-SUFFIX = {"ir": " ⭐", "ru": " ru"}
+MAX_SUB_FETCH = 25        # حداکثر تعداد لینک اشتراکِ دانلودشده در هر اجرا
+MAX_PER_SUB = 100         # حداکثر کانفیگی که از هر اشتراک برداشته می‌شود
+SUB_RECHECK = 6 * 3600    # یک لینک اشتراک تا ۶ ساعت دوباره دانلود نمی‌شود
+SUFFIX = {"ir": " ir", "ru": " ru"}      # ستاره حذف شد؛ ایرانی = ir، روسی = ru
 NAME_RE = re.compile(r"[A-Za-z][A-Za-z0-9_]{3,31}")
 
 SEEN_CAP = 25000          # تعداد اثرانگشت مواردِ دیده‌شده که تو KV نگه داشته می‌شه
@@ -25,8 +28,12 @@ PLACEHOLDER_HOSTS = {"example.com", "example.org", "domain.com", "yourdomain.com
                      "localhost", "0.0.0.0", "127.0.0.1", "::1"}
 
 CFG_RE = re.compile(r'(?:vless|vmess|trojan|ss|hysteria2|hy2|tuic)://[^\s<>"\'`]+', re.I)
+PROXY_KINDS = r"(?:proxy|socks5?|webproxy|web)"
 PROXY_RE = re.compile(
-    r'(?:https?://)?(?:t|telegram)\.(?:me|dog)/(proxy|socks)\?[^\s<>"\'`]+|tg://(proxy|socks)\?[^\s<>"\'`]+', re.I)
+    r'(?:https?://)?(?:t|telegram)\.(?:me|dog)/(' + PROXY_KINDS + r')\?[^\s<>"\'`]+'
+    r'|tg://(' + PROXY_KINDS + r')\?[^\s<>"\'`]+', re.I)
+# socks5://user:pass@host:port (یا بدون کاربر) -> tg://socks
+SOCKS_URI_RE = re.compile(r'\bsocks5h?://(?:([^\s:@/<>"\'`]+):([^\s@/<>"\'`]*)@)?([A-Za-z0-9.\-]+|\[[0-9a-fA-F:]+\]):(\d{1,5})\b', re.I)
 LOCKED = {".npvt", ".npvs", ".hat", ".nm", ".dark", ".slip", ".tls", ".bpf", ".happ"}
 TEXT = {".txt", ".json", ".yaml", ".yml"}
 
@@ -40,17 +47,35 @@ def extract_configs(text):
 
 
 def norm_proxies(text):
-    """هر شکلی از لینک پروکسی رو به tg:// تبدیل می‌کنه."""
+    """هر شکلی از لینک پروکسی (متن، لینک‌دار، دکمه، نقل‌قول) را به شکل استاندارد درمی‌آورد:
+       proxy -> tg://proxy?server&port&secret        socks / socks5 -> tg://socks?server&port[&user&pass]
+       web / webproxy -> https://t.me/webproxy?server&secret[&port]        socks5://u:p@host:port -> tg://socks"""
     out = []
     for m in PROXY_RE.finditer(text):
         kind = (m.group(1) or m.group(2)).lower()
         q = clean(html.unescape(m.group(0).split("?", 1)[1]))
         qs = parse_qs(q)
-        if not qs.get("server") or not qs.get("port") or not qs["port"][0].isdigit():
+        if not qs.get("server"):
+            continue
+        port_ok = bool(qs.get("port")) and qs["port"][0].isdigit()
+        if kind in ("web", "webproxy"):
+            if not qs.get("secret") or (qs.get("port") and not port_ok):
+                continue
+            out.append(f"https://t.me/webproxy?{q}")
+            continue
+        if not port_ok:
             continue
         if kind == "proxy" and not qs.get("secret"):
             continue
-        out.append(f"tg://{kind}?{q}")
+        out.append(f"tg://{'socks' if kind.startswith('socks') else kind}?{q}")
+    for m in SOCKS_URI_RE.finditer(text):
+        user, pw, host, port = m.groups()
+        if not (0 < int(port) < 65536):
+            continue
+        qs = {"server": host.strip("[]"), "port": port}
+        if user:
+            qs["user"], qs["pass"] = unquote(user), unquote(pw or "")
+        out.append("tg://socks?" + urlencode(qs))
     return out
 
 
@@ -91,7 +116,7 @@ def canon_config(link):
 
 
 def canon_proxy(base):
-    kind = base.split("://", 1)[1].split("?", 1)[0].lower()
+    kind = base.split("?", 1)[0].rsplit("/", 1)[-1].lower()      # proxy | socks | webproxy (مستقل از شکل لینک)
     qs = parse_qs(base.split("?", 1)[1])
     g = lambda k: (qs.get(k) or [""])[0]
     return f"{kind}|{g('server').lower()}|{g('port')}|{g('secret').lower()}|{g('user')}|{g('pass')}"
@@ -104,14 +129,21 @@ def fp_of(key):
 def gather(msg):
     """متن پیام + لینک کلمه‌های لینک‌دار + لینک دکمه‌های شیشه‌ای."""
     parts = [msg.raw_text or ""]
+    rt = getattr(msg, "reply_to", None)            # نقل‌قولِ ریپلای (reply quote)
+    qt = getattr(rt, "quote_text", None)
+    if qt:
+        parts.append(qt)
     for e in (msg.entities or []):
         if isinstance(e, MessageEntityTextUrl):
             parts.append(e.url)
-    for row in (msg.buttons or []):
-        for b in row:
-            u = getattr(b, "url", None)
-            if u:
-                parts.append(u)
+    try:
+        for row in (msg.buttons or []):           # دکمه‌های شیشه‌ای
+            for b in row:
+                u = getattr(b, "url", None)
+                if u:
+                    parts.append(u)
+    except Exception:
+        pass
     return "\n".join(parts)
 
 
@@ -159,7 +191,7 @@ async def main():
         print(f"خوندن وضعیت از Worker شکست خورد: {describe(e)}")
         sys.exit(1)
     state.setdefault("last", {}); state.setdefault("peers", {})
-    state.setdefault("seen", []); state.setdefault("stats", {}); state.setdefault("roles", {})
+    state.setdefault("seen", []); state.setdefault("stats", {}); state.setdefault("roles", {}); state.setdefault("subs", {})
     # شناسه‌ی کانال‌ها به سشن وابسته‌ست؛ اگه TG_SESSION عوض شده باشه کش باطل می‌شه
     accs = accounts()
     if not accs:
@@ -172,6 +204,7 @@ async def main():
         state["fp"] = fp
 
     records, msgs_by_src = [], {}      # records: (نوع، کانال، خط، کلید، اسپم؟، زمان پیام)
+    pending_subs = []                  # (کانال، لینک اشتراک، زمان پیام) — بعد از خواندن کانال‌ها دانلود می‌شوند
     new_last, n_files = {}, 0
     stats = {"ok": 0, "msgs": 0, "healed": 0}
     errs = []
@@ -212,6 +245,8 @@ async def main():
                                 continue
                             for l in extract_configs(blob):
                                 add_cfg(src, l, ts)
+                            for u in sub_urls(blob):                 # کانال لینک اشتراک گذاشته؛ بعداً دانلود و کانفیگ‌ها استخراج می‌شود
+                                pending_subs.append((src, u, ts))
 
                             f = msg.file
                             if not (f and f.name and (f.size or 0) < 1_000_000):
@@ -256,6 +291,36 @@ async def main():
                 errs.append(type(e).__name__)
             await asyncio.sleep(random.uniform(2, 5))
 
+    # لینک‌های اشتراکی که کانال‌ها گذاشته‌اند: دانلود، کانفیگ‌ها استخراج می‌شوند (بیشتر ۲۵ لینک در هر اجرا؛ هر لینک تا ۶ ساعت یک بار)
+    sub_marks, sub_n, sub_cfg, sub_fail = {}, 0, 0, 0
+    if pending_subs:
+        now_ts, seen_u, todo = time.time(), set(), []
+        for src, u, ts in pending_subs:
+            k = fp_of(u)
+            if src not in new_last or u in seen_u or now_ts - state["subs"].get(k, 0) < SUB_RECHECK:
+                continue
+            seen_u.add(u)
+            todo.append((src, u, ts, k))
+        sem = asyncio.Semaphore(5)
+
+        async def one(item):
+            async with sem:
+                try:
+                    body = await asyncio.to_thread(fetch_sub, item[1])
+                    return item, [clean(x) for x in links_from_body(body)][:MAX_PER_SUB], None
+                except Exception as e:
+                    return item, [], type(e).__name__
+
+        for (src, _u, ts, k), got, err in await asyncio.gather(*(one(i) for i in todo[:MAX_SUB_FETCH])):
+            sub_marks[k] = now_ts
+            sub_n += 1
+            if err:
+                sub_fail += 1
+                continue
+            for l in got:
+                add_cfg(src, l, ts)
+            sub_cfg += len(got)
+
     # فقط کانال‌هایی که کامل خونده شدن حساب می‌شن (بقیه دفعه‌ی بعد دوباره خونده می‌شن)
     records = [r for r in records if r[1] in new_last]
     records.sort(key=lambda r: r[5])             # قدیمی‌ترین پیام اول: اعتبار «یکتا» می‌ره به منبع اصلی
@@ -264,6 +329,7 @@ async def main():
     new_hashes, new_cfg, new_prox = [], [], []
     day = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
     delta = {src: [msgs_by_src.get(src, 0), 0, 0, 0, 0] for src in new_last}   # پیام، مورد، یکتا، اسپم، تکراری
+    run_prox, refreshed = set(), 0
     for kind, src, line, key, spam, _ts in records:
         d = delta[src]
         d[1] += 1
@@ -271,6 +337,21 @@ async def main():
             d[3] += 1
             continue
         h = fp_of(key)
+        if kind == "prox":
+            # پروکسی همیشه به Worker می‌رود: دوباره‌گذاشتنِ یک پروکسی عمرش را (تا ۱۰ روز) تمدید می‌کند؛ تکراری را خود Worker حذف می‌کند
+            if key in run_prox:
+                d[4] += 1
+                continue
+            run_prox.add(key)
+            if h in seen:
+                d[4] += 1
+                refreshed += 1
+            else:
+                seen.add(h)
+                new_hashes.append(h)
+                d[2] += 1
+            new_prox.append(line)
+            continue
         if h in seen:
             d[4] += 1
             continue
@@ -282,7 +363,8 @@ async def main():
 
     tot = [sum(v[i] for v in delta.values()) for i in range(5)]
     print(f"خلاصه: کانال موفق {stats['ok']}/{len(roles)}، پیام جدید {stats['msgs']}، "
-          f"کانفیگ یکتا {len(new_cfg)}، پروکسی یکتا {len(new_prox)} (تکراری {tot[4]}، اسپم {tot[3]})، فایل قفل‌دار {n_files}"
+          f"کانفیگ یکتا {len(new_cfg)}، پروکسی {len(new_prox)} (تمدید {refreshed}) (تکراری {tot[4]}، اسپم {tot[3]})، فایل قفل‌دار {n_files}"
+          + (f"، اشتراک {sub_n} (کانفیگ {sub_cfg}، خطا {sub_fail})" if sub_n else "")
           + (f"، کش بازسازی‌شده {stats['healed']}" if stats["healed"] else "")
           + (f"، خطاها: {sorted(set(errs))}" if errs else ""))
     ok = True
@@ -301,6 +383,8 @@ async def main():
                 print(f"تشخیص ممکن نشد: {describe(e2)} (Worker رو به نسخه‌ی جدید آپدیت کن)")
     if ok:                                       # فقط بعد از نوشتن موفق، وضعیت و آمار ثبت می‌شه
         state["last"].update(new_last)
+        state["subs"].update(sub_marks)                        # فقط بعد از نوشتن موفق؛ وگرنه دفعهٔ بعد دوباره دانلود می‌شود
+        state["subs"] = dict(sorted(state["subs"].items(), key=lambda kv: kv[1])[-3000:])
         state["seen"] = (state["seen"] + new_hashes)[-SEEN_CAP:]
         cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=STATS_DAYS)).strftime("%Y-%m-%d")
         for src, d in delta.items():

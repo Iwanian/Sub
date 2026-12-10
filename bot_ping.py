@@ -1,8 +1,12 @@
 # هر ~۶۵ دقیقه، هر حساب تلگرام (TG_SESSION، TG_SESSION_2 ...) یه پیام برای ربات می‌فرسته، منتظر پیام حاوی
 # لینک اشتراک (یا کانفیگ) می‌مونه، کانفیگ‌ها رو درمیاره، اسمشون رو عوض می‌کنه و تو Iwana.txt می‌ذاره.
 # تنظیمات از Secret ها: BOT_USERNAME, BOT_TEXT (اختیاری: BOT_INTERVAL, NEW_NAME, OUTPUT_FILE, BOT_WAIT).
+# BOT_PAUSE        : مقدار true/1/yes => روند گرفتن کانفیگ از ربات متوقف می‌شود (پاک‌سازی و پایش حذف ادامه دارد).
+# BOT_DELETE_TEXT  : هر خط یک متن؛ اگر تا BOT_DELETE_MINUTES (پیش‌فرض ۳۰) دقیقه بعد از پیامِ درخواست، پیامی از ربات
+#                    شامل یکی از این متن‌ها برسد، کانفیگ‌های همان درخواست از Iwana.txt حذف می‌شوند.
+# هر کانفیگ Iwana.txt ۲۳ ساعت بعد از اضافه‌شدن پاک می‌شود.
 # زمان‌بندی هر حساب جدا تو KV کلادفلر می‌مونه.
-import os, re, sys, json, time, base64, asyncio, random, pathlib, ipaddress, urllib.request, urllib.error
+import os, re, sys, json, time, base64, asyncio, random, pathlib, ipaddress, hashlib, urllib.request, urllib.error
 from urllib.parse import quote, urlsplit
 
 from lib import api, describe, env, accounts
@@ -26,6 +30,34 @@ if not re.fullmatch(r"[A-Za-z0-9_.-]{1,64}\.txt", _of):
 OUTFILE = ROOT / _of
 FORCE = env("FORCE") == "true"      # اجرای دستی با تیک force: بدون چک زمان
 CAP = 500
+IWANA_TTL = 23 * 3600                 # هر کانفیگی که از ربات می‌گیریم ۲۳ ساعت می‌ماند
+
+
+def truthy(v):
+    return str(v).strip().lower() in {"1", "true", "yes", "y", "on", "pause", "paused", "stop", "stopped"}
+
+
+PAUSED = truthy(env("BOT_PAUSE"))      # Secret: BOT_PAUSE=true => گرفتن کانفیگ از ربات متوقف
+
+
+def norm_text(x):
+    return re.sub(r"\s+", " ", x or "").strip().casefold()
+
+
+DELETE_PHRASES = [norm_text(x) for x in env("BOT_DELETE_TEXT").splitlines() if x.strip()]   # Secret: BOT_DELETE_TEXT
+try:
+    DELETE_WINDOW = max(1, int(env("BOT_DELETE_MINUTES", "30"))) * 60
+except ValueError:
+    DELETE_WINDOW = 30 * 60
+
+
+def revoke_match(text):
+    n = norm_text(text)
+    return bool(DELETE_PHRASES) and any(p in n for p in DELETE_PHRASES)
+
+
+def lh(line):
+    return hashlib.sha1(line.encode("utf-8")).hexdigest()[:12]
 
 CFG_RE = re.compile(r'(?:vless|vmess|trojan|ss|hysteria2|hy2|tuic)://[^\s<>"\'`]+', re.I)
 URL_RE = re.compile(r'https?://[^\s<>"\'`]+', re.I)
@@ -110,6 +142,24 @@ def due(acc):
     return (now - acc.get("last_ok", 0) >= INTERVAL - 90) and (now - acc.get("last_try", 0) >= 900)
 
 
+def msg_blob(m, text_url_type, labels=False):
+    """متن پیام + آدرس لینک‌های متنی + آدرس دکمه‌ها (و با labels=True متن دکمه‌ها)."""
+    t = m.raw_text or ""
+    for e in (m.entities or []):
+        if isinstance(e, text_url_type):
+            t += "\n" + e.url
+    try:
+        for row in (m.buttons or []):
+            for b in row:
+                if getattr(b, "url", None):
+                    t += "\n" + b.url
+                if labels and getattr(b, "text", None):
+                    t += "\n" + b.text
+    except Exception:
+        pass
+    return t
+
+
 async def run_account(idx, session, delay):
     """یک حساب: پیام می‌فرسته و تا کانفیگ واقعی نیومده صبر می‌کنه. خطا فقط همین حساب رو متوقف می‌کنه."""
     from telethon import TelegramClient
@@ -118,10 +168,12 @@ async def run_account(idx, session, delay):
 
     await asyncio.sleep(delay)             # فاصله بین حساب‌ها تا همه با هم به ربات فشار نیارن
     found, seen, fetched = [], {}, {}      # fetched: لینک اشتراک -> نتیجه (آدرس هیچ‌جا چاپ نمی‌شه)
+    revoked, sent_ts = False, time.time()
     try:
         async with TelegramClient(StringSession(session), int(env("TG_API_ID")), env("TG_API_HASH")) as c:
             peer = await c.get_input_entity(BOT)      # هر بار پیدا می‌شه؛ چیزی از ربات ذخیره نمی‌شه
             sent = await c.send_message(peer, TEXT)
+            sent_ts = sent.date.timestamp()
             # پیام اول ممکنه فقط «صبر کن» باشه و لینک تو پیام دوم بیاد؛ پس تا کانفیگ واقعی نیومده صبر می‌کنیم
             for _ in range(max(1, WAIT // 3)):
                 await asyncio.sleep(3)
@@ -129,17 +181,9 @@ async def run_account(idx, session, delay):
                 async for m in c.iter_messages(peer, min_id=sent.id, limit=10):
                     if m.out:
                         continue
-                    t = m.raw_text or ""
-                    for e in (m.entities or []):
-                        if isinstance(e, MessageEntityTextUrl):
-                            t += "\n" + e.url
-                    try:
-                        for row in (m.buttons or []):
-                            for b in row:
-                                if getattr(b, "url", None):
-                                    t += "\n" + b.url
-                    except Exception:
-                        pass
+                    t = msg_blob(m, MessageEntityTextUrl)
+                    if revoke_match(msg_blob(m, MessageEntityTextUrl, True)):
+                        revoked = True                      # ربات خودش اعلام کرده این کانفیگ‌ها معتبر نیستند
                     found += CFG_RE.findall(t)
                     urls += sub_urls(t)
                     seen[m.id] = {"btn": m.reply_markup is not None, "media": m.media is not None,
@@ -159,12 +203,115 @@ async def run_account(idx, session, delay):
                     break
     except Exception as e:
         return {"idx": idx, "error": type(e).__name__}
-    return {"idx": idx, "found": list(dict.fromkeys(found)), "seen": seen, "fetched": list(fetched.values())}
+    return {"idx": idx, "found": [] if revoked else list(dict.fromkeys(found)), "seen": seen, "fetched": list(fetched.values()),
+            "revoked": revoked, "sent_ts": sent_ts, "mid": max([sent.id, *seen]) if seen else sent.id}
 
 
 async def run_all(todo):
     jobs = [run_account(i, s, k * random.uniform(5, 15)) for k, (i, s) in enumerate(todo)]
     return await asyncio.gather(*jobs)
+
+
+def read_out():
+    return [l for l in (OUTFILE.read_text(encoding="utf-8").splitlines() if OUTFILE.exists() else []) if l.strip()]
+
+
+def prune_iwana(state, now=None):
+    """کانفیگی که ۲۳ ساعت از اضافه‌شدنش گذشته پاک می‌شود. ساعت هر خط اولین باری که دیده می‌شود شروع می‌شود."""
+    now = now or time.time()
+    added = state.get("added") or {}
+    lines, keep, fresh, removed = read_out(), [], {}, 0
+    for l in lines:
+        k = lh(l)
+        t = added.get(k, now)
+        if now - t >= IWANA_TTL:
+            removed += 1
+            continue
+        keep.append(l)
+        fresh[k] = t
+    changed = removed > 0 or fresh != added
+    state["added"] = fresh
+    if removed:
+        OUTFILE.write_text(("\n".join(keep) + "\n") if keep else "", encoding="utf-8")
+        print(f"{removed} کانفیگ قدیمی‌تر از ۲۳ ساعت پاک شد")
+    return changed
+
+
+def remove_hashes(state, hs):
+    keep = [l for l in read_out() if lh(l) not in hs]
+    n = len(read_out()) - len(keep)
+    if n:
+        OUTFILE.write_text(("\n".join(keep) + "\n") if keep else "", encoding="utf-8")
+    for h in hs:
+        (state.get("added") or {}).pop(h, None)
+    return n
+
+
+async def check_account(idx, session, pend, delay):
+    """پیام‌های تازهٔ ربات بعد از درخواست ما را می‌خواند؛ اگر متنِ حذف (BOT_DELETE_TEXT) در بازهٔ مجاز آمده باشد hit=True."""
+    from telethon import TelegramClient
+    from telethon.sessions import StringSession
+    from telethon.tl.types import MessageEntityTextUrl
+
+    await asyncio.sleep(delay)
+    try:
+        async with TelegramClient(StringSession(session), int(env("TG_API_ID")), env("TG_API_HASH")) as c:
+            peer = await c.get_input_entity(BOT)
+            hit, mid, deadline = False, int(pend.get("mid", 0)), pend["t"] + DELETE_WINDOW
+            async for m in c.iter_messages(peer, min_id=mid, limit=50):
+                if m.out:
+                    continue
+                mid = max(mid, m.id)
+                if m.date.timestamp() > deadline:                       # بعد از ۳۰ دقیقه: دیگر شامل حذف نیست
+                    continue
+                if revoke_match(msg_blob(m, MessageEntityTextUrl, True)):
+                    hit = True
+            return {"idx": idx, "hit": hit, "mid": mid}
+    except Exception as e:
+        return {"idx": idx, "error": type(e).__name__}
+
+
+async def check_all(items):
+    return await asyncio.gather(*[check_account(i, s, p, k * random.uniform(3, 8)) for k, (i, s, p) in enumerate(items)])
+
+
+def check_pending(state, accs):
+    """درخواست‌هایی که هنوز در پنجرهٔ ۳۰ دقیقه‌اند پایش می‌شوند؛ پیام حذف رسید => کانفیگ‌های همان درخواست پاک می‌شوند."""
+    now, changed, sess, items = time.time(), False, dict(accs), []
+    pend = state.setdefault("pending", {})
+    for k, p in list(pend.items()):
+        if now > p["t"] + DELETE_WINDOW + 600:                          # پنجره + ۱۰ دقیقه مهلت cron تمام شد
+            pend.pop(k)
+            changed = True
+        elif DELETE_PHRASES and int(k) in sess:
+            items.append((int(k), sess[int(k)], p))
+    if not items:
+        return changed
+    for res in asyncio.run(check_all(items)):
+        k = str(res["idx"])
+        p = pend.get(k)
+        if p is None:
+            continue
+        if "error" in res:
+            print(f"حساب {res['idx']}: پایش پیام حذف خطا داد ({res['error']})")
+        elif res["hit"]:
+            n = remove_hashes(state, set(p.get("h", [])))
+            pend.pop(k)
+            changed = True
+            print(f"حساب {res['idx']}: پیام حذف از ربات رسید؛ {n} کانفیگ همان درخواست حذف شد")
+        elif res["mid"] != p.get("mid"):
+            p["mid"] = res["mid"]
+            changed = True
+    return changed
+
+
+def save_state(state):
+    try:
+        api("/state", {"name": "bot", "data": state}, 60)
+        return True
+    except Exception as e:
+        print(f"ذخیره‌ی وضعیت شکست خورد: {describe(e)}")
+        return False
 
 
 def main():
@@ -183,10 +330,22 @@ def main():
     if "acc" not in state:                        # مهاجرت از نسخه‌ی تک‌حسابه
         state = {"acc": {"1": {k: state[k] for k in ("last_ok", "last_try") if k in state}}}
     state["acc"] = {k: v for k, v in state["acc"].items() if k in {str(i) for i, _ in accs}}
+    state.setdefault("added", {})
+    state.setdefault("pending", {})
+
+    changed = prune_iwana(state)                  # ۲۳ ساعت
+    changed |= check_pending(state, accs)         # پیام حذف ربات (تا ۳۰ دقیقه بعد از درخواست)
+    if PAUSED:
+        print("گرفتن کانفیگ از ربات متوقف است (Secret: BOT_PAUSE)؛ فقط پاک‌سازی و پایش حذف انجام شد")
+        if changed:
+            save_state(state)
+        return
 
     todo = [(i, s) for i, s in accs if FORCE or due(state["acc"].get(str(i), {}))]
     if not todo:
         print(f"هنوز وقت هیچ‌کدوم از {len(accs)} حساب نشده")
+        if changed:
+            save_state(state)
         return
     now = time.time()
     for i, _ in todo:
@@ -198,13 +357,15 @@ def main():
         return
     print(f"{len(todo)} حساب از {len(accs)} حساب فعال")
 
-    all_found, got_any = [], set()
+    all_found, got_any, acc_found, acc_meta = [], set(), {}, {}
     for res in asyncio.run(run_all(todo)):
         n = res["idx"]
         if "error" in res:
             print(f"حساب {n}: خطا ({res['error']}) — سشن یا دسترسی رو چک کن")
             continue
         seen = res["seen"]
+        if res.get("revoked"):
+            print(f"حساب {n}: ربات پیام «حذف» فرستاد؛ کانفیگ‌های این درخواست ذخیره نشد")
         # گزارش بدون افشای محتوا: فقط شمارش و نوع لینک‌ها
         if not seen:
             print(f"حساب {n}: ربات تا {WAIT} ثانیه جواب نداد (ربات رو با این حساب Start کردی؟)")
@@ -220,24 +381,33 @@ def main():
         if good:
             got_any.add(str(n))
             all_found += good
+            acc_found[str(n)] = good
+            acc_meta[str(n)] = (res["sent_ts"], res["mid"])
 
     new = [r for r in (rename(x) for x in dict.fromkeys(all_found)) if r]
     if not new:
         print("کانفیگی از هیچ حسابی پیدا نشد")
+        if changed:
+            save_state(state)
         return
-    old = OUTFILE.read_text(encoding="utf-8").splitlines() if OUTFILE.exists() else []
+    old = read_out()
+    old_set = set(old)
     merged = []
     for l in new + old:                           # تازه‌ترین‌ها بالا
         if l and l not in merged:
             merged.append(l)
-    OUTFILE.write_text("\n".join(merged[:CAP]) + "\n", encoding="utf-8")
+    merged = merged[:CAP]
+    OUTFILE.write_text("\n".join(merged) + "\n", encoding="utf-8")
     now = time.time()
+    for l in merged:                              # ساعت ۲۳ساعته از اولین باری که اضافه می‌شود؛ تکراری‌ها ساعت قبلی‌شان را نگه می‌دارند
+        if l not in old_set:
+            state["added"][lh(l)] = now
+    for k, good in acc_found.items():             # پایش پیام «حذف» ربات تا ۳۰ دقیقه بعد از درخواست
+        hs = [lh(r) for r in (rename(x) for x in dict.fromkeys(good)) if r]
+        state["pending"][k] = {"t": acc_meta[k][0], "mid": acc_meta[k][1], "h": hs}
     for k in got_any:                             # حساب‌هایی که چیزی نگرفتن، بعد از ۱۵ دقیقه دوباره امتحان می‌شن
         state["acc"][k]["last_ok"] = now
-    try:
-        api("/state", {"name": "bot", "data": state}, 60)
-    except Exception as e:
-        print(f"ذخیره‌ی وضعیت شکست خورد: {describe(e)}")
+    save_state(state)
     print(f"{len(new)} کانفیگ ذخیره شد (از {len(got_any)} حساب)")
 
 
