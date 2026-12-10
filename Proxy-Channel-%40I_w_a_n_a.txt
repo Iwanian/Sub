@@ -1,3 +1,4 @@
+tg://proxy?server=veltruni.online&port=443&secret=eeb37be2ee4aa012e23635da8e66f86d0576656c7472756e692e6f6e6c696e65 ru
 https://t.me/webproxy?server=compat.hajhossein.esq&secret=ddb0427d247a7c7bbe86dd75d0a19755bf ir
 tg://proxy?server=glademoon.kelpmoor.xyz&port=443&secret=eefc98fa5e7b3ea64e5a098c9563a80eed676c6164656d6f6f6e2e6b656c706d6f6f722e78797a ru
 tg://proxy?server=otter.sorrelbay.xyz&port=8443&secret=eefc98fa5e7b3ea64e5a098c9563a80eed6f747465722e736f7272656c6261792e78797a ru
