@@ -46,6 +46,9 @@ jobs:
           NEW_NAME: ${{ secrets.NEW_NAME }}
           OUTPUT_FILE: ${{ secrets.OUTPUT_FILE }}
           BOT_WAIT: ${{ secrets.BOT_WAIT }}
+          BOT_PAUSE: ${{ secrets.BOT_PAUSE }}
+          BOT_DELETE_TEXT: ${{ secrets.BOT_DELETE_TEXT }}
+          BOT_DELETE_MINUTES: ${{ secrets.BOT_DELETE_MINUTES }}
       - run: |
           git config user.name "iwana-bot"
           git config user.email "bot@users.noreply.github.com"
