@@ -1,3 +1,2 @@
 https://raw.githubusercontent.com/paranoideveloper/CoreForge-Collector6/refs/heads/main/subscription_raw.txt - CoreForge
-https://raw.githubusercontent.com/miladtahanian/Config-Collector/main/mixed_iran.txt - filembad
 https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/SS - Free2Config
