@@ -1,3 +1,4 @@
+tg://proxy?port=8443&secret=eef6372614b7a38315c2120a3f33c40e1c7777772e636c6f7564666c6172652e636f6d&server=65.109.249.4 ir
 tg://proxy?server=37.27.144.158&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=lastochka.love&port=443&secret=eecb0a02b1b5ce0e27138307ccf416856e686f66662e7275 ru
 tg://proxy?server=176.117.107.190&port=8443&secret=dd5f43837a1c525de5e37d0f88fdde93ef ir
