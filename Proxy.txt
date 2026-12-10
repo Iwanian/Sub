@@ -1,3 +1,5 @@
+tg://proxy?server=176.117.107.190&port=8443&secret=dd5f43837a1c525de5e37d0f88fdde93ef ir
+tg://proxy?server=109.70.73.163&port=443&secret=dde89ca75f454fe469592e3d9ad578e493 ir
 tg://proxy?server=ivorydelta.baysolar.click&port=443&secret=eeb9478930caeb94cf2d4cc1841cc587bf69766f727964656c74612e626179736f6c61722e636c69636b ru
 tg://proxy?server=212.108.98.208&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=ir.closcloud.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
