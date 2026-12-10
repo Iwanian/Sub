@@ -1,3 +1,4 @@
+tg://proxy?server=bia.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=kakasangi.ahbpanel.ir&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=veltruni.online&port=443&secret=eeb37be2ee4aa012e23635da8e66f86d0576656c7472756e692e6f6e6c696e65 ru
 https://t.me/webproxy?server=compat.hajhossein.esq&secret=ddb0427d247a7c7bbe86dd75d0a19755bf ir
