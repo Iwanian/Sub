@@ -1,3 +1,5 @@
+https://t.me/webproxy?server=w1.dustinthestorm.ir&secret=64757374696e74686577696e642e6972 ir
+https://t.me/webproxy?server=w2.dustinthestorm.ir&secret=64757374696e74686577696e642e6972 ir
 tg://proxy?server=62.60.184.100&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.120&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=167.233.165.45&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
