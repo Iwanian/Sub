@@ -1,3 +1,6 @@
+tg://proxy?server=87.248.129.101&port=8443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=iran.protocolsix.info&port=25565&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=sv5.hajhossein.observer&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
 https://t.me/webproxy?server=w1.dustinthestorm.ir&secret=64757374696e74686577696e642e6972 ir
 https://t.me/webproxy?server=w2.dustinthestorm.ir&secret=64757374696e74686577696e642e6972 ir
 tg://proxy?server=62.60.184.100&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
