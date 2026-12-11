@@ -1,3 +1,4 @@
+tg://proxy?server=lastochka.cloud&port=443&secret=eedc90f69e2749ebd0d019a5c8e6dfec2b686f66662e7275 ru
 tg://proxy?server=192.109.10.208&port=443&secret=eecf23d1fcf928bfbfcd72dfcf8c770cc17570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=hadaf.golgoli2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=178.105.164.0&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
