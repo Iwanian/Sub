@@ -1,3 +1,8 @@
+tg://proxy?server=62.60.184.120&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.100&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=pro1.drwrdoh.org&port=443&secret=ddad333910a60e450934d8a3fbf23b4626 ir
+tg://proxy?server=165.245.161.252&port=443&secret=ee8e2967cbb062e33bbcf5f9ff0af093bb7777772e636c6f7564666c6172652e636f6d ir
+tg://proxy?server=5.222.118.138&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
