@@ -1,3 +1,4 @@
+tg://proxy?server=tulip.kelpmoor.xyz&port=8443&secret=ee06300ec097115ce916c4bb9a148a3955706574726f766963682e7275 ru
 tg://proxy?server=85.133.200.121&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.21&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
