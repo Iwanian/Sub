@@ -1,3 +1,4 @@
+tg://proxy?server=rknfuck.xyz&port=443&secret=ee161db580ef865fff4353fa3716a88fce726b6e6675636b2e78797a ru
 tg://proxy?server=176.117.107.250&port=8443&secret=ee42738471d20f090bd2a90126653cee427777772e6d6963726f736f66742e636f6d ir
 tg://proxy?server=82.148.226.155&port=10517&secret=ee80fe59dbc71bdb040d57b13e4d2bb59d7777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=46.225.234.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
