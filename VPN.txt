@@ -1,2 +1,3 @@
+https://raw.githubusercontent.com/Iwanian/VeePN/subscriptions/veepn-v2box.txt - Iwana2
 https://raw.githubusercontent.com/paranoideveloper/CoreForge-Collector6/refs/heads/main/subscription_raw.txt - CoreForge
 https://raw.githubusercontent.com/Mosifree/-FREE2CONFIG/refs/heads/main/SS - Free2Config
