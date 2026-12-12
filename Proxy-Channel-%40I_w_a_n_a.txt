@@ -1,3 +1,4 @@
+tg://proxy?server=178.105.83.137&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 https://t.me/webproxy?server=thebestde.regxanet.lol&secret=ddd0e2f5a33cdfa21dfadc21a7384c0d69 ir
 tg://proxy?server=46.225.234.135&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.35&port=8443&secret=104462821249bd7ac519130220c25d09 ir
