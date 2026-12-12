@@ -1,3 +1,4 @@
+tg://proxy?server=mkima.davay.click&port=443&secret=ee39300be14c4d54704c92416d555fa7026d6b696d612e64617661792e636c69636b ru
 tg://proxy?server=194.116.236.21&port=443&secret=eeacb8abbd56341b3d16bf6707e3b2aa95646c2e676f6f676c652e636f6d ir
 tg://proxy?server=155.103.68.221&port=443&secret=ee3386ca37078f2383c1a0df25fb404d1a646c2e676f6f676c652e636f6d ir
 tg://proxy?server=194.116.236.15&port=2083&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d ir
