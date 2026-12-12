@@ -1,3 +1,5 @@
+tg://proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.65&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=AZADI.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
