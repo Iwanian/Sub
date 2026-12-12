@@ -1,3 +1,7 @@
+tg://proxy?server=194.116.236.21&port=443&secret=eeacb8abbd56341b3d16bf6707e3b2aa95646c2e676f6f676c652e636f6d ir
+tg://proxy?server=155.103.68.221&port=443&secret=ee3386ca37078f2383c1a0df25fb404d1a646c2e676f6f676c652e636f6d ir
+tg://proxy?server=194.116.236.15&port=2083&secret=ee6549097e4478b3b2605c68d146e2dea0646c2e676f6f676c652e636f6d ir
+tg://proxy?server=157.90.163.0&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=86.54.42.121&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=77.238.224.235&port=144&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
 tg://proxy?server=79.175.136.227&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
