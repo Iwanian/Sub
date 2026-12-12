@@ -1,3 +1,4 @@
+tg://proxy?server=boro.poolaki.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=176.117.107.168&port=443&secret=ee231748d6b9c521384b0d8f1a143005e17777772e636c6f7564666c6172652e636f6d ir
 https://t.me/webproxy?server=jrl.firemedia.digital&secret=ccee2a2fe4ec40f3cd4b2c1eeb063d53 ru
 tg://proxy?server=178.105.83.137&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
