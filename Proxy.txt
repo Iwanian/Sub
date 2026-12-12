@@ -1,3 +1,4 @@
+https://t.me/webproxy?server=thebestde.regxanet.lol&secret=ddd0e2f5a33cdfa21dfadc21a7384c0d69 ir
 tg://proxy?server=46.225.234.135&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.35&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=rknfuck.xyz&port=443&secret=ee161db580ef865fff4353fa3716a88fce726b6e6675636b2e78797a ru
