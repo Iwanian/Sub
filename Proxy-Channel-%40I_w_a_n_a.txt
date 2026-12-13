@@ -1,3 +1,10 @@
+tg://proxy?server=144.124.230.97&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
+tg://proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=fofo.rafkado-co.cyou.&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA== ir
+tg://proxy?server=178.104.150.128&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
+tg://proxy?server=178.104.38.221&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=book.web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
