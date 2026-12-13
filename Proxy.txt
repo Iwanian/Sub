@@ -1,3 +1,6 @@
+tg://proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
+tg://proxy?server=65.109.147.39&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
+tg://proxy?server=91.107.160.196&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70 ru
 tg://proxy?server=116.203.75.193&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=91.98.73.145&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
