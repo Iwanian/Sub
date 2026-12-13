@@ -1,3 +1,5 @@
+tg://proxy?server=broxy.saatchi.space&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
+tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=144.124.230.97&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
