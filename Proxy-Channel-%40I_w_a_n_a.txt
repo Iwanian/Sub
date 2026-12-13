@@ -1,3 +1,4 @@
+tg://proxy?server=89.38.98.25&port=443&secret=ddced2208ce52ba1345a02de78709105ee ir
 tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=PQRSTW.XYZ&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA ir
