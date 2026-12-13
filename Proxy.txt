@@ -1,3 +1,5 @@
+tg://proxy?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
+tg://proxy?server=85.133.200.121&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.24&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=webka.zone51.beer&secret=ce4778ac33615ffb83d7326779dd3795 ru
 tg://proxy?server=5.222.51.84&port=7443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
