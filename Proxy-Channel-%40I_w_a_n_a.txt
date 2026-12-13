@@ -1,3 +1,4 @@
+tg://proxy?server=Tide.kelpmoor.xyz&port=443&secret=ee5af56d14a5e30c77bcf240e6bb6975b6706574726f766963682e7275 ru
 tg://proxy?server=82.152.132.91&port=8443&secret=ee5be7f6ee3785a92a8c5e697b964338bb7570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=hash.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
