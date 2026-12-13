@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.196.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=85.133.196.25&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=orChid.kelpmoor.xyz&port=8443&secret=ee1bcb773581c1dda3ea34dea0705ac20b62726f777365722e79616e6465782e7275 ru
 tg://proxy?server=opalhorizOn.sorrelbay.xyz&port=443&secret=ee1bcb773581c1dda3ea34dea0705ac20b6f7a6f6e2e7275 ru
 tg://proxy?server=ir.simpleelegance-us.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ir
