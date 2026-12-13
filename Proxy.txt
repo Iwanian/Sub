@@ -1,3 +1,5 @@
+tg://proxy?server=82.152.132.91&port=8443&secret=ee5be7f6ee3785a92a8c5e697b964338bb7570646174652e6d6963726f736f66742e636f6d ir
+tg://proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=hash.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65 ru
 tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b ru
