@@ -1,1 +1,1570 @@
-
+[
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇫🇷-Paris-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "camembert-7-fr.nexorcdn.com",
+          "port": 31116,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "camembert-7-fr.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇫🇷-Paris-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "parisian-1-fr.nexorcdn.com",
+          "port": 30070,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "parisian-1-fr.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇳🇱-Amsterdam-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "maasdam-1-nl.nexorcdn.com",
+          "port": 21324,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "maasdam-1-nl.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇳🇱-Amsterdam-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "maasdam-7-nl.nexorcdn.com",
+          "port": 57902,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "maasdam-7-nl.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇷🇺-Saint-Petersburg-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "brolen-ru.nexorcdn.com",
+          "port": 12946,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "brolen-ru.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇷🇺-Saint-Petersburg-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "chalo-ru.nexorcdn.com",
+          "port": 30997,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "chalo-ru.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇸🇬-Singapore-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "singha-sg.nexorcdn.com",
+          "port": 26200,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "singha-sg.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇸🇬-Singapore-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "octopus-5-sg.nexorcdn.com",
+          "port": 49844,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "octopus-5-sg.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇬🇧-London-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "erith-5-uk.nexorcdn.com",
+          "port": 38890,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "erith-5-uk.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇬🇧-London-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "erith-2-uk.nexorcdn.com",
+          "port": 48484,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "erith-2-uk.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇺🇸-Virginia-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "trout-east-6-us.nexorcdn.com",
+          "port": 34884,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "trout-east-6-us.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇺🇸-Virginia-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "mackerel-7-us.nexorcdn.com",
+          "port": 48218,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "mackerel-7-us.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇺🇸-Oregon-01",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "trout-west-6-us.nexorcdn.com",
+          "port": 47466,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "trout-west-6-us.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "@I_w_a_n_a-VeePN-🇺🇸-Oregon-02",
+    "iwanaSubscription": {
+      "description": "این سرویس رایگان برای شما عزیزان تهیه شده است!",
+      "supportUrl": "https://t.me/I_w_a_n_a",
+      "trafficLabel": "نامحدود (نمایشی؛ سهمیه واقعی را تغییر نمی‌دهد)"
+    },
+    "log": {
+      "loglevel": "warning"
+    },
+    "dns": {
+      "servers": [
+        "https://1.1.1.1/dns-query",
+        "https://8.8.8.8/dns-query"
+      ],
+      "queryStrategy": "UseIPv4",
+      "tag": "dns-upstream",
+      "disableFallback": false
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "veepn-out",
+        "protocol": "http",
+        "settings": {
+          "address": "trout-west-7-us.nexorcdn.com",
+          "port": 57518,
+          "user": "33e93877ceb4262cd5e28726024d1423",
+          "pass": "qa_Y8hRiMTaoNNjm"
+        },
+        "streamSettings": {
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "trout-west-7-us.nexorcdn.com",
+            "alpn": [
+              "http/1.1"
+            ],
+            "allowInsecure": false
+          }
+        }
+      },
+      {
+        "tag": "dns-out",
+        "protocol": "dns"
+      },
+      {
+        "tag": "udp-block",
+        "protocol": "blackhole"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "AsIs",
+      "rules": [
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "port": "53",
+          "outboundTag": "dns-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "dns-upstream"
+          ],
+          "outboundTag": "veepn-out"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "udp",
+          "outboundTag": "udp-block"
+        },
+        {
+          "type": "field",
+          "inboundTag": [
+            "socks"
+          ],
+          "network": "tcp",
+          "outboundTag": "veepn-out"
+        }
+      ]
+    }
+  }
+]
