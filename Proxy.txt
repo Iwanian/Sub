@@ -1,3 +1,11 @@
+tg://proxy?server=2.27.12.116&port=443&secret=7hkTDGlc9pnZP1ox7POA1EJtdC5za290b2Jhei5ydQ ir
+tg://proxy?server=you.mf.7f.li.6.5nb.ir.&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=webo-cloud.reglator-co.space.&port=1919&secret=ec742282124f04d318551341ead76457 ir
+tg://proxy?server=85.133.219.11&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.24&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=159.69.186.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.217&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?port=433&secret=ee47f0308b86b26b2538c80c2a0c149342616a61782e676f6f676c65617069732e636f6d&server=65.109.245.242 ir
 tg://proxy?server=159.69.187.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=cotton.brenktech.com&port=8443&secret=ee5f9acd8b0cc448c42829dff982efd49c636f74746f6e2e6272656e6b746563682e636f6d ru
