@@ -1,3 +1,4 @@
+tg://proxy?server=65.108.218.196&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=85.133.211.5&port=443&secret=79e7010200010007f0030386e24c3a00 ir
 tg://proxy?server=khob.nisti.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=937632736368677.ir.fulle7.info&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D ir
