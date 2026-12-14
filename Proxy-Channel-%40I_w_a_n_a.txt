@@ -1,3 +1,5 @@
+tg://proxy?server=216.86.71.154&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
+tg://proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D ir
 tg://proxy?server=91.107.155.20&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=roy.gamerha.co.uk&port=23&secret=7tDW4RG62lUR_M6VhN6tvu9hY20ub3Jn ir
