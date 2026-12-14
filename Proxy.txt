@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.33&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=138.201.174.184&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=cloveR.silkgalaxy.click&port=443&secret=ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b ru
 tg://proxy?server=thiSTle.paperteapot.com&port=8443&secret=ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d ru
