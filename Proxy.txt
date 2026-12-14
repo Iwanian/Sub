@@ -1,3 +1,4 @@
+tg://proxy?server=2.31.248.237&port=8443&secret=eebe343251f799b33c4d71ae678ba580337777772e6170706c652e636f6d ir
 tg://proxy?server=ir.mauicreativos.com&port=443&secret=dd44c689c12753c82ecc1c772b80890638 ir
 tg://proxy?server=pnj.ionox.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=5.222.240.106&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
