@@ -1,3 +1,4 @@
+tg://proxy?server=159.69.184.184&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=2.27.12.116&port=443&secret=7hkTDGlc9pnZP1ox7POA1EJtdC5za290b2Jhei5ydQ ir
 tg://proxy?server=you.mf.7f.li.6.5nb.ir.&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=webo-cloud.reglator-co.space.&port=1919&secret=ec742282124f04d318551341ead76457 ir
