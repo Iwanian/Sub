@@ -1,3 +1,4 @@
+tg://proxy?server=204.168.163.227&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=musicdaryaei.ir&port=443&secret=ee79e7010200010007f0030386e24c3add6d75736963646172796165692e6972 ru
 tg://proxy?server=85.133.219.30&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=2.31.248.237&port=8443&secret=eebe343251f799b33c4d71ae678ba580337777772e6170706c652e636f6d ir
