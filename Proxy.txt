@@ -1,3 +1,4 @@
+tg://proxy?server=89.167.41.128&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.158&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=master.master.bookmarksman.ir.&port=44300&secret=iORid5lJ237IiBMGYMQMdw== ir
