@@ -1,3 +1,17 @@
+tg://proxy?server=167.233.133.162&port=47381&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
+tg://proxy?server=51.254.130.47&port=8443&secret=a84102e409230c3b69dd4f68cef86baf ir
+tg://proxy?server=172.65.172.190&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
+tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.167&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
+tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.254&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.18&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.219.13&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.157&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
+tg://proxy?server=172.65.102.86&port=25565&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=194.60.228.44&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.129.221&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
 tg://proxy?server=87.248.144.253&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
