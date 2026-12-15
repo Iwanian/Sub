@@ -1,3 +1,4 @@
+tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65 ru
 tg://proxy?server=okala.mrdatac.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=www.bookmarksman.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D ir
 tg://proxy?server=87.248.144.222&port=8880&secret=dd1603010200010001fc030386e24c3add ir
