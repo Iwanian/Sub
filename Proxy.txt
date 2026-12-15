@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.253&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=web.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA== ir
 tg://proxy?server=176.117.107.190&port=8443&secret=dd5f43837a1c525de5e37d0f88fdde93ef ir
 tg://proxy?server=159.69.183.126&port=47381&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
