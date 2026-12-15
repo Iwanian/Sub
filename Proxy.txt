@@ -1,3 +1,4 @@
+tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275 ru
 tg://proxy?server=89.167.41.128&port=8080&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.158&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
