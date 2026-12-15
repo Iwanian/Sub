@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.11&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=178.104.181.144&port=47381&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.224.6&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=146.103.123.62&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
