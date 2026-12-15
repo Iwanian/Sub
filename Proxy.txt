@@ -1,3 +1,5 @@
+tg://proxy?server=87.248.144.50&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.158&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=master.master.bookmarksman.ir.&port=44300&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=85.133.199.23&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.199.22&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
