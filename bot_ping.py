@@ -4,7 +4,7 @@
 # BOT_PAUSE        : مقدار true/1/yes => روند گرفتن کانفیگ از ربات متوقف می‌شود (پاک‌سازی و پایش حذف ادامه دارد).
 # BOT_DELETE_TEXT  : هر خط یک متن؛ اگر تا BOT_DELETE_MINUTES (پیش‌فرض ۳۰) دقیقه بعد از پیامِ درخواست، پیامی از ربات
 #                    شامل یکی از این متن‌ها برسد، کانفیگ‌های همان درخواست از Iwana.txt حذف می‌شوند.
-# هر کانفیگ Iwana.txt ۲۳ ساعت بعد از اضافه‌شدن پاک می‌شود.
+# هر کانفیگ Iwana.txt ۱۸ ساعت بعد از اضافه‌شدن پاک می‌شود.
 # زمان‌بندی هر حساب جدا تو KV کلادفلر می‌مونه.
 import os, re, sys, json, time, base64, asyncio, random, pathlib, ipaddress, hashlib, urllib.request, urllib.error
 from urllib.parse import quote, urlsplit
@@ -30,11 +30,28 @@ if not re.fullmatch(r"[A-Za-z0-9_.-]{1,64}\.txt", _of):
 OUTFILE = ROOT / _of
 FORCE = env("FORCE") == "true"      # اجرای دستی با تیک force: بدون چک زمان
 CAP = 500
-IWANA_TTL = 23 * 3600                 # هر کانفیگی که از ربات می‌گیریم ۲۳ ساعت می‌ماند
+IWANA_TTL = 18 * 3600                 # هر کانفیگی که از ربات می‌گیریم ۱۸ ساعت می‌ماند
 
 
 def truthy(v):
     return str(v).strip().lower() in {"1", "true", "yes", "y", "on", "pause", "paused", "stop", "stopped"}
+
+
+MAX_JOINS = 5            # حداکثر تعداد جوین خودکار تو هر اجرا برای هر حساب
+TME_RE = re.compile(r'(?:https?://)?(?:t|telegram)\.me/(\+[\w-]+|joinchat/[\w-]+|[A-Za-z][\w]{3,31})(?![\w/])', re.I)
+NOT_CHANNELS = {"proxy", "socks", "addstickers", "addemoji", "share", "setlanguage", "boost", "iv"}
+CHECK_RE = re.compile(r"عضو|بررسی|چک|تایید|تأیید|ادامه|دریافت|join|check|verify|confirm|done|continue|✅|✔", re.I)
+
+
+def join_targets(text):
+    """کانال/گروه‌هایی که ربات برای جوین خواسته (لینک دعوت خصوصی یا یوزرنیم عمومی، تو متن یا دکمه‌ی شیشه‌ای). ربات‌ها رد می‌شن."""
+    out = []
+    for m in TME_RE.findall(text):
+        low = m.lower()
+        if low in NOT_CHANNELS or low.endswith("bot") or low == BOT.lower():
+            continue
+        out.append(m)
+    return list(dict.fromkeys(out))
 
 
 PAUSED = truthy(env("BOT_PAUSE"))      # Secret: BOT_PAUSE=true => گرفتن کانفیگ از ربات متوقف
@@ -165,9 +182,13 @@ async def run_account(idx, session, delay):
     from telethon import TelegramClient
     from telethon.sessions import StringSession
     from telethon.tl.types import MessageEntityTextUrl
+    from telethon.tl.functions.channels import JoinChannelRequest
+    from telethon.tl.functions.messages import ImportChatInviteRequest
+    from telethon.errors import UserAlreadyParticipantError, FloodWaitError
 
     await asyncio.sleep(delay)             # فاصله بین حساب‌ها تا همه با هم به ربات فشار نیارن
     found, seen, fetched = [], {}, {}      # fetched: لینک اشتراک -> نتیجه (آدرس هیچ‌جا چاپ نمی‌شه)
+    joined, joins_done, clicked = set(), 0, set()   # joined: کانال‌های جوین‌شده؛ clicked: پیام‌هایی که دکمه‌ی «بررسی» شون زده شده
     revoked, sent_ts = False, time.time()
     try:
         async with TelegramClient(StringSession(session), int(env("TG_API_ID")), env("TG_API_HASH")) as c:
@@ -177,7 +198,7 @@ async def run_account(idx, session, delay):
             # پیام اول ممکنه فقط «صبر کن» باشه و لینک تو پیام دوم بیاد؛ پس تا کانفیگ واقعی نیومده صبر می‌کنیم
             for _ in range(max(1, WAIT // 3)):
                 await asyncio.sleep(3)
-                urls = []
+                urls, want, btn_msgs = [], [], []
                 async for m in c.iter_messages(peer, min_id=sent.id, limit=10):
                     if m.out:
                         continue
@@ -186,6 +207,9 @@ async def run_account(idx, session, delay):
                         revoked = True                      # ربات خودش اعلام کرده این کانفیگ‌ها معتبر نیستند
                     found += CFG_RE.findall(t)
                     urls += sub_urls(t)
+                    want += join_targets(t)
+                    if m.buttons:
+                        btn_msgs.append(m)
                     seen[m.id] = {"btn": m.reply_markup is not None, "media": m.media is not None,
                                   "schemes": set(s.lower() for s in re.findall(r"([A-Za-z][A-Za-z0-9+.-]{1,12})://", t))}
                 for u in list(dict.fromkeys(urls))[:MAX_SUB_URLS]:
@@ -201,10 +225,59 @@ async def run_account(idx, session, delay):
                         fetched[u] = f"خطا ({type(e).__name__})"
                 if found:
                     break
+                todo_join = [w for w in dict.fromkeys(want) if w not in joined][:max(0, MAX_JOINS - joins_done)]
+                for w in todo_join:                # ربات جوین کانال خواسته (لینک تو متن یا دکمه‌ی شیشه‌ای)
+                    joined.add(w)
+                    try:
+                        if w.startswith("+") or w.lower().startswith("joinchat/"):
+                            await c(ImportChatInviteRequest(w.split("/")[-1].lstrip("+")))
+                        else:
+                            await c(JoinChannelRequest(await c.get_input_entity(w)))
+                        joins_done += 1
+                    except UserAlreadyParticipantError:
+                        pass
+                    except FloodWaitError as e:
+                        if e.seconds > 60:
+                            break
+                        await asyncio.sleep(e.seconds + 1)
+                    except Exception:
+                        pass
+                    await asyncio.sleep(random.uniform(2, 5))
+                if todo_join:
+                    clicked.clear()                # بعد از جوین، دکمه‌ی «بررسی» باید دوباره زده بشه
+                    await asyncio.sleep(3)
+                # دکمه‌ی شیشه‌ای callback مثل «✅ عضو شدم»: بعد از جوین (یا اگه از قبل عضو بوده) بزن
+                pressed = False
+                for bm in btn_msgs:
+                    if bm.id in clicked:
+                        continue
+                    try:
+                        rows = bm.buttons or []
+                    except Exception:
+                        rows = []
+                    for row in rows:
+                        for b in row:
+                            if getattr(b, "data", None) and CHECK_RE.search(getattr(b, "text", "") or ""):
+                                clicked.add(bm.id)
+                                pressed = True
+                                try:
+                                    await b.click()
+                                except Exception:
+                                    pass          # جواب callback ممکنه تایم‌اوت بشه ولی پیام ربات می‌رسه
+                                break
+                        if bm.id in clicked:
+                            break
+                    if pressed:
+                        break
+                if pressed:
+                    await asyncio.sleep(2)
+                elif todo_join:
+                    sent = await c.send_message(peer, TEXT)   # دکمه‌ای برای زدن نبود: دوباره درخواست
+                    sent_ts = sent.date.timestamp()
     except Exception as e:
         return {"idx": idx, "error": type(e).__name__}
     return {"idx": idx, "found": [] if revoked else list(dict.fromkeys(found)), "seen": seen, "fetched": list(fetched.values()),
-            "revoked": revoked, "sent_ts": sent_ts, "mid": max([sent.id, *seen]) if seen else sent.id}
+            "revoked": revoked, "sent_ts": sent_ts, "joins": joins_done, "clicks": len(clicked), "mid": max([sent.id, *seen]) if seen else sent.id}
 
 
 async def run_all(todo):
@@ -217,7 +290,7 @@ def read_out():
 
 
 def prune_iwana(state, now=None):
-    """کانفیگی که ۲۳ ساعت از اضافه‌شدنش گذشته پاک می‌شود. ساعت هر خط اولین باری که دیده می‌شود شروع می‌شود."""
+    """کانفیگی که ۱۸ ساعت از اضافه‌شدنش گذشته پاک می‌شود. ساعت هر خط اولین باری که دیده می‌شود شروع می‌شود."""
     now = now or time.time()
     added = state.get("added") or {}
     lines, keep, fresh, removed = read_out(), [], {}, 0
@@ -233,7 +306,7 @@ def prune_iwana(state, now=None):
     state["added"] = fresh
     if removed:
         OUTFILE.write_text(("\n".join(keep) + "\n") if keep else "", encoding="utf-8")
-        print(f"{removed} کانفیگ قدیمی‌تر از ۲۳ ساعت پاک شد")
+        print(f"{removed} کانفیگ قدیمی‌تر از ۱۸ ساعت پاک شد")
     return changed
 
 
@@ -333,7 +406,7 @@ def main():
     state.setdefault("added", {})
     state.setdefault("pending", {})
 
-    changed = prune_iwana(state)                  # ۲۳ ساعت
+    changed = prune_iwana(state)                  # ۱۸ ساعت
     changed |= check_pending(state, accs)         # پیام حذف ربات (تا ۳۰ دقیقه بعد از درخواست)
     if PAUSED:
         print("گرفتن کانفیگ از ربات متوقف است (Secret: BOT_PAUSE)؛ فقط پاک‌سازی و پایش حذف انجام شد")
@@ -373,6 +446,10 @@ def main():
             schemes = sorted(set().union(*[v["schemes"] for v in seen.values()]))
             print(f"حساب {n}: {len(seen)} پیام، {sum(v['btn'] for v in seen.values())} با دکمه، "
                   f"{sum(v['media'] for v in seen.values())} با فایل/عکس، نوع لینک‌ها: {schemes or 'هیچ'}")
+        if res.get("joins"):
+            print(f"حساب {n}: {res['joins']} کانال/گروه به‌خواست ربات جوین شد")
+        if res.get("clicks"):
+            print(f"حساب {n}: دکمه‌ی تایید عضویت ربات زده شد")
         for k, r in enumerate(res["fetched"], 1):
             print(f"حساب {n}، اشتراک {k}: {r}")
         good = [x for x in res["found"] if not is_junk(x)]
@@ -399,7 +476,7 @@ def main():
     merged = merged[:CAP]
     OUTFILE.write_text("\n".join(merged) + "\n", encoding="utf-8")
     now = time.time()
-    for l in merged:                              # ساعت ۲۳ساعته از اولین باری که اضافه می‌شود؛ تکراری‌ها ساعت قبلی‌شان را نگه می‌دارند
+    for l in merged:                              # ساعت ۱۸ساعته از اولین باری که اضافه می‌شود؛ تکراری‌ها ساعت قبلی‌شان را نگه می‌دارند
         if l not in old_set:
             state["added"][lh(l)] = now
     for k, good in acc_found.items():             # پایش پیام «حذف» ربات تا ۳۰ دقیقه بعد از درخواست
