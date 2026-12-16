@@ -1,3 +1,4 @@
+tg://proxy?server=78.46.123.229&port=8443&secret=ee900efe4d2b119bb67c33f771d88968907777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=kazempollazm.cactostel.site&port=443&secret=ddc9f5894548801fde6a4088a10cb73525 ir
 https://t.me/webproxy?server=proxy.mutevpn.shop&secret=dd299f454ae18e70e6c726283da5118d6d ru
 tg://proxy?server=176.97.209.21&port=8443&secret=ee5a0549830cc470ce5dd45b3d1e288ea87777772e636c6f7564666c6172652e636f6d ir
