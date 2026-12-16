@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.49&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=silverslate.dornavolt.com&port=8443&secret=ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d ru
