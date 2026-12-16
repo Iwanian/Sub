@@ -1,3 +1,5 @@
+tg://proxy?server=silverslate.dornavolt.com&port=8443&secret=ee1824afb26d32c106f78924c784be840d73696c766572736c6174652e646f726e61766f6c742e636f6d ru
+tg://proxy?server=juniper.dornavolt.com&port=8443&secret=ee1824afb26d32c106f78924c784be840d6a756e697065722e646f726e61766f6c742e636f6d ru
 tg://proxy?server=85.133.199.20&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.153&port=8443&secret=ee1c08bf8b17c0cc07d1aaa68ca01b78297570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=web.mangoseason7.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
