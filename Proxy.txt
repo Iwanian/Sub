@@ -1,3 +1,5 @@
+tg://proxy?server=wintER.heronglade.space&port=443&secret=ee0fd5544857ba417360eaa1abb679372f77696e7465722e6865726f6e676c6164652e7370616365 ru
+tg://proxy?server=riDgejade.velvetwindow.cc&port=8443&secret=ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363 ru
 https://t.me/webproxy?server=web.pelnaro.ir&secret=98c1169099b58491771848be38f571f3 ir
 tg://proxy?server=176.97.209.7&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
