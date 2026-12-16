@@ -1,3 +1,4 @@
+tg://proxy?server=www.digikala.com.forwarding-co.site&port=9009&secret=ee1603010200010001fc030386e24c3add7777772e646967696b616c612e636f6d ir
 tg://proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65 ru
 tg://proxy?server=78.46.123.229&port=8443&secret=ee900efe4d2b119bb67c33f771d88968907777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=kazempollazm.cactostel.site&port=443&secret=ddc9f5894548801fde6a4088a10cb73525 ir
