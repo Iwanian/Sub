@@ -1,3 +1,4 @@
+https://t.me/webproxy?server=web.pelnaro.ir&secret=98c1169099b58491771848be38f571f3 ir
 tg://proxy?server=176.97.209.7&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
