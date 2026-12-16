@@ -1,3 +1,4 @@
+tg://proxy?server=kako3yd.cactostel.site&port=443&secret=dd499ad120c0ea710d3792dbcde033fc61 ir
 tg://proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=155.103.68.174&port=8444&secret=eed7233ecb083a42bc47b46297664a9644646c2e676f6f676c652e636f6d ir
 tg://proxy?server=103.83.87.161&port=2053&secret=eec12fff63f29c7c844e8145609e8ebb2f7777772e676f6f676c652e636f6d ir
