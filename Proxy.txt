@@ -1,3 +1,4 @@
+tg://proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=2.31.32.131&port=8880&secret=ee8330d5b94c4102f702bb0a3bf74004547777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=2.31.23.222&port=8880&secret=eed0996cfdaf033a396db11fccbd8167567777772e636c6f7564666c6172652e636f6d ir
