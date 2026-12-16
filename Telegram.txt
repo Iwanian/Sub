@@ -1,3 +1,6 @@
+vless://870b0f3f-fb1b-400c-98e9-49a5ea0e9188@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp#%40TiTANiCVPN%E4%B8%A8%DA%86%D9%86%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85
+trojan://G0qdIpSMbEuknfkNxW7VujZ229kvyuRs@46.203.233.127:8447?mode=gun&security=tls&alpn=h2&insecure=0&fp=firefox&type=grpc&serviceName=grpc&allowInsecure=0&sni=dl3560.static.tv-av.fun#%40TiTANiCVPN%E4%B8%A8%DA%86%D9%86%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85
+vmess://eyJhZGQiOiI4MC4xNzQuMTIwLjE3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQFRpVEFOaUNWUE7kuKjahtmG2YQg2KrZhNqv2LHYp9mFIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0%3D@15.237.40.53:443#%40TiTANiCVPN%E4%B8%A8%DA%86%D9%86%D9%84%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85
 vless://29fe80d6-93ea-4bf4-aa0b-ecb9711e3abc@2.2.2.2:2035?type=tcp&security=none&encryption=none#%25%40llfreak
 vless://29fe80d6-93ea-4bf4-aa0b-ecb9711e3abc@myfs2.mobile-shahab.ir:80?type=tcp&security=none&headerType=http&host=tgju.org&encryption=mlkem768x25519plus.native.0rtt.TSxNeAIBUtHg5fuB8XuQ0cKRPItSD7t6r1AQ7XxaWXA#%40llfreak
