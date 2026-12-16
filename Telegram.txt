@@ -1,3 +1,4 @@
+vless://1af79977-bb84-47ad-beee-bbde57d61b6d@system2.dearhossein-taktaz.ir:7070?encryption=none&type=tcp#@𝐆𝐇𝐎𝐅𝐋𝐒𝐇𝐂𝐀𝐍
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@3.121.212.214:443?type=tcp#npv_vpn11-%204
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.169.157.160:443?type=tcp#npv_vpn11%20-%205
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.8.101.50:443?type=tcp#npv_vpn11-%206
