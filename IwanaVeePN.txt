@@ -35,15 +35,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "parisian-1-fr.nexorcdn.com",
-          "port": 50409,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "merlot-fr.nexorcdn.com",
+          "port": 26763,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "parisian-1-fr.nexorcdn.com",
+            "serverName": "merlot-fr.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -148,9 +148,9 @@
         "protocol": "http",
         "settings": {
           "address": "camembert-7-fr.nexorcdn.com",
-          "port": 53478,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "port": 27882,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
@@ -259,15 +259,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "maasdam-8-nl.nexorcdn.com",
-          "port": 17896,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "maasdam-6-nl.nexorcdn.com",
+          "port": 11452,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "maasdam-8-nl.nexorcdn.com",
+            "serverName": "maasdam-6-nl.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -372,9 +372,9 @@
         "protocol": "http",
         "settings": {
           "address": "maasdam-4-nl.nexorcdn.com",
-          "port": 35202,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "port": 52194,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
@@ -483,15 +483,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "brolen-ru.nexorcdn.com",
-          "port": 50551,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "chalo-ru.nexorcdn.com",
+          "port": 22480,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "brolen-ru.nexorcdn.com",
+            "serverName": "chalo-ru.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -595,15 +595,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "chalo-ru.nexorcdn.com",
-          "port": 54020,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "brolen-ru.nexorcdn.com",
+          "port": 50551,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "chalo-ru.nexorcdn.com",
+            "serverName": "brolen-ru.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -707,15 +707,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "naga-sg.nexorcdn.com",
-          "port": 39232,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "octopus-5-sg.nexorcdn.com",
+          "port": 40327,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "naga-sg.nexorcdn.com",
+            "serverName": "octopus-5-sg.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -819,15 +819,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "singha-sg.nexorcdn.com",
-          "port": 11468,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "naga-sg.nexorcdn.com",
+          "port": 40588,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "singha-sg.nexorcdn.com",
+            "serverName": "naga-sg.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -931,15 +931,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "erith-5-uk.nexorcdn.com",
-          "port": 57458,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "erith-2-uk.nexorcdn.com",
+          "port": 48484,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "erith-5-uk.nexorcdn.com",
+            "serverName": "erith-2-uk.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -1043,15 +1043,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "erith-2-uk.nexorcdn.com",
-          "port": 35000,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "erith-6-uk.nexorcdn.com",
+          "port": 57548,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "erith-2-uk.nexorcdn.com",
+            "serverName": "erith-6-uk.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -1155,15 +1155,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "mackerel-7-us.nexorcdn.com",
-          "port": 32224,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "trout-east-5-us.nexorcdn.com",
+          "port": 30746,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "mackerel-7-us.nexorcdn.com",
+            "serverName": "trout-east-5-us.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -1267,15 +1267,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "prime-us.nexorcdn.com",
-          "port": 15884,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "trout-east-6-us.nexorcdn.com",
+          "port": 14386,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "prime-us.nexorcdn.com",
+            "serverName": "trout-east-6-us.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -1379,15 +1379,15 @@
         "tag": "veepn-out",
         "protocol": "http",
         "settings": {
-          "address": "trout-west-7-us.nexorcdn.com",
-          "port": 49912,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "address": "trout-west-6-us.nexorcdn.com",
+          "port": 13506,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
           "tlsSettings": {
-            "serverName": "trout-west-7-us.nexorcdn.com",
+            "serverName": "trout-west-6-us.nexorcdn.com",
             "alpn": [
               "http/1.1"
             ],
@@ -1492,9 +1492,9 @@
         "protocol": "http",
         "settings": {
           "address": "trout-west-3-us.nexorcdn.com",
-          "port": 37092,
-          "user": "87050d0598ab70719981e3f3167cbaf4",
-          "pass": "zuLFYTQq-1jW4Y1h"
+          "port": 19164,
+          "user": "11e2610f3ff8f8c4a1806bfcff6f40b6",
+          "pass": "FLzxU0MNx521gvcR"
         },
         "streamSettings": {
           "security": "tls",
