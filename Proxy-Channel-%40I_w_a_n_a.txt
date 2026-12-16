@@ -1,3 +1,7 @@
+tg://proxy?server=web.mangoseason7.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.22&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.200.212&port=2095&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=333333333333333333333333333.com&port=47381&secret=e7efc030e66ba2424ef4a5ab07f15e04 ir
 tg://proxy?server=wintER.heronglade.space&port=443&secret=ee0fd5544857ba417360eaa1abb679372f77696e7465722e6865726f6e676c6164652e7370616365 ru
 tg://proxy?server=riDgejade.velvetwindow.cc&port=8443&secret=ee0fd5544857ba417360eaa1abb679372f72696467656a6164652e76656c76657477696e646f772e6363 ru
 https://t.me/webproxy?server=web.pelnaro.ir&secret=98c1169099b58491771848be38f571f3 ir
