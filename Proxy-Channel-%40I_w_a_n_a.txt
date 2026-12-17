@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=lAKe.heronglade.space&port=443&secret=eeaf7f6f53296502f28927ec2998b1e6936c616b652e6865726f6e676c6164652e7370616365 ru
 tg://proxy?server=crestmIsT.velvetwindow.cc&port=8443&secret=eeaf7f6f53296502f28927ec2998b1e69363726573746d6973742e76656c76657477696e646f772e6363 ru
 tg://proxy?server=46.224.167.164&port=8880&secret=ee8661ac232043cdfc6455beac7cd16125736e6170702e6972 ir
