@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.113.249&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.90&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
