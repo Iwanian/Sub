@@ -1,3 +1,4 @@
+tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451 ru
 tg://proxy?server=87.248.144.212&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665 ru
 tg://proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
