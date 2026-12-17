@@ -1,3 +1,4 @@
+tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70 ru
 tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451 ru
 tg://proxy?server=87.248.144.212&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ir
