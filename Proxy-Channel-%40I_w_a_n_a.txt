@@ -1,3 +1,4 @@
+tg://proxy?server=176.117.107.225&port=443&secret=e53b8bc81db8eaa8b526ac32abf22fb8 ir
 tg://proxy?server=87.248.144.40&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=yataa.goalir.co.uk&port=2096&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQD ir
 tg://proxy?server=176.97.209.211&port=2096&secret=MgsJwbYeid6Gsh7Nshs5Ndvs2Habsh5Nsbshs99BSHSHSBHSHSBBSHSBSBBSBSHG4466990001111111 ir
