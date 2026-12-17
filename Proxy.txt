@@ -1,3 +1,4 @@
+tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b ru
 tg://proxy?server=media.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b ru
 tg://proxy?server=176.117.107.225&port=8443&secret=e53b8bc81db8eaa8b526ac32abf22fb8 ir
