@@ -1,3 +1,5 @@
+tg://proxy?server=yataa.goalir.co.uk&port=2096&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQD ir
+tg://proxy?server=176.97.209.211&port=2096&secret=MgsJwbYeid6Gsh7Nshs5Ndvs2Habsh5Nsbshs99BSHSHSBHSHSBBSHSBSBBSBSHG4466990001111111 ir
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70 ru
 tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451 ru
