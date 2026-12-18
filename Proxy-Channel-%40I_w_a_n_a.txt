@@ -1,3 +1,4 @@
+tg://proxy?server=176.117.107.115&port=443&secret=ee06ab9fd9eca945e44ca64539da525b057777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=91.99.13.197&port=443&secret=d35d34d74d75d74d35d35d75d35d34d7 ir
 tg://proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
