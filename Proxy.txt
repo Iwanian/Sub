@@ -1,3 +1,5 @@
+tg://proxy?server=river.ostrelcraft.com&port=443&secret=ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d ru
+tg://proxy?server=pinebrook.paperteapot.com&port=8443&secret=ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d ru
 tg://proxy?server=176.117.107.196&port=8443&secret=eeb74e52fdac26b8dc606ccb9fcc369a0d7570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=176.117.107.196&port=443&secret=ee6528b1a30d6bc81e6251f2b43a0a18537570646174652e6d6963726f736f66742e636f6d ir
 https://t.me/webproxy?server=wave.suslik-cloud.com&secret=dd72a2c47b19adfed97c95bc4fdd38b83f ru
