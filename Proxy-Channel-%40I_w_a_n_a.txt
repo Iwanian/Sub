@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=62.60.223.20&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=37.202.232.21&port=8443&secret=dd4265796f6e64746865626f7264657273 ir
 tg://proxy?server=river.ostrelcraft.com&port=443&secret=ee0d26252934bc51c462b3ff58e0fe53ce72697665722e6f737472656c63726166742e636f6d ru
 tg://proxy?server=pinebrook.paperteapot.com&port=8443&secret=ee0d26252934bc51c462b3ff58e0fe53ce70696e6562726f6f6b2e7061706572746561706f742e636f6d ru
