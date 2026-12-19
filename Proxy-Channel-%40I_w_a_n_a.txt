@@ -1,3 +1,5 @@
+tg://proxy?server=oak.ostrelcraft.com&port=8443&secret=ee51e77f76e5b82ebb521c946110cdd0e66f616b2e6f737472656c63726166742e636f6d ru
+tg://proxy?server=91.98.146.96&port=443&secret=d35d34d74d75d74d35d35d75d35d34d7 ir
 tg://proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.10&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=sv2.hajhossein.observer&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
