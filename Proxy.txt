@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=noon.begir.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=handmadeisf.ir&secret=7ddae5ef563e37c0c7e23c0b3300f287 ir
