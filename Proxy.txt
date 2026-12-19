@@ -1,3 +1,14 @@
+tg://proxy?server=sv2.hajhossein.observer&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=sv4.hajhossein.observer&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=cdn.yektanet.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=nisg.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=nick.ciaude.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=daemi.net.masnavi.info&port=443&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d ir
+tg://proxy?server=book.malavanann.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ir
+tg://proxy?server=2.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=room.talebi.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=org.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.204.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.115&port=443&secret=ee06ab9fd9eca945e44ca64539da525b057777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=85.133.219.31&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=91.99.13.197&port=443&secret=d35d34d74d75d74d35d35d75d35d34d7 ir
