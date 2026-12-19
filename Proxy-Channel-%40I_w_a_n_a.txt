@@ -1,3 +1,4 @@
+tg://proxy?server=noon.begir.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=handmadeisf.ir&secret=7ddae5ef563e37c0c7e23c0b3300f287 ir
 tg://proxy?server=176.117.107.219&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
