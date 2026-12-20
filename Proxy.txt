@@ -1,3 +1,5 @@
+tg://proxy?server=91.234.147.33&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=87.248.144.218&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=gold.lavazemi4.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=ai.golgoli1.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
