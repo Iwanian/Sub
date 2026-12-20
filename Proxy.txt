@@ -366,4 +366,3 @@ tg://proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.65&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.90&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=178.105.83.137&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
-tg://proxy?server=46.225.234.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
