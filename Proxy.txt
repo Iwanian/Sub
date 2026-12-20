@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=proxy.nizya.club&port=443&secret=7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi ru
 tg://proxy?server=95.216.206.208&port=8080&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
