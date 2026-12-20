@@ -294,7 +294,6 @@ tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA
 tg://proxy?server=87.248.149.90&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=gishniz.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=hapoo.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=look.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.23&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=run.golgoli2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
