@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.199.87&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=159.69.222.153&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=176.117.107.152&port=443&secret=ee9a205e18fce3b5211ff3e467fe0a53ac7777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=germany.meloteam.kindof0721.loc.cc&port=2083&secret=ee104462821249bd7ac519130220c25d097777772e636c6f7564666c6172652e636f6d ir
@@ -300,7 +302,6 @@ tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702e
 tg://proxy?server=89.38.98.25&port=443&secret=ddced2208ce52ba1345a02de78709105ee ir
 tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=PQRSTW.XYZ&port=47381&secret=5-_AMOZrokJO9KWrB_FeBA ir
 tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70 ru
 tg://proxy?server=167.233.143.155&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
 tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
