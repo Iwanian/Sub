@@ -1,3 +1,5 @@
+tg://proxy?server=proxy.nizya.club&port=443&secret=7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi ru
+tg://proxy?server=95.216.206.208&port=8080&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=37.27.156.119&port=2053&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
@@ -298,7 +300,6 @@ tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=run.golgoli2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=iro.varfootball2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.238.23.22&port=9443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
-tg://proxy?server=31.56.235.67&port=2053&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970 ru
 tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466 ru
