@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=37.27.156.119&port=2053&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=recordzan.herfeibash.info.&port=7799&secret=dd10400103324995b07c030386e886e7f1 ir
