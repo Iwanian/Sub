@@ -1,3 +1,4 @@
+trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?mode=auto&pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&insecure=0&host=bcg6lo3o7fnb.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=0&sni=office.net#%40NUFiLTER%F0%9F%87%BA%F0%9F%87%B8%281-3%29
 ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0%3D@3.72.36.76:443#hamarah%20aval
 ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206SVVlcGpwN3c3RGJYZ1h6M2Q1ZFBkTDVsVWJqcnNRMndXMWlzUU8yRmttYz06NzhXaDhWRi85YjNiMWJ0Umwvb09ZaWk0Y1RHcDdZOE9NWjR0YnhUVmQ4OD0@185.226.93.161:8443#%40KHADEMBVPNBOT
 vless://4456db90-4a2a-4065-bb8f-76b17b9d6c59@185.226.93.161:443?security=reality&encryption=none&pbk=mbc1oIzhMQNbF-qhzI2-k6hYazW2-NIz9IpxK1LMeBs&headerType=none&fp=chrome&spx=%2F482751fe8bdd0d5&type=tcp&sni=www.cloudflare.com&sid=993cbfd915013bd4#KHADEMBVPNBOT%40
