@@ -1,3 +1,4 @@
+tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=gold.lavazemi4.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=ai.golgoli1.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=craft.malavanann.co.uk&port=2083&secret=79e344818749bd7ac519130220c25d09 ir
