@@ -1,3 +1,4 @@
+tg://proxy?server=65.109.147.39&port=443&secret=a7f3c9e2b8d64105f0a2c7e9d3b68154 ir
 tg://proxy?server=85.133.199.87&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=159.69.222.153&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
@@ -299,11 +300,9 @@ tg://proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=hash.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=kima.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65 ru
 tg://proxy?server=max.kimt.click&port=443&secret=ee1b153cf06dbd43c6085c359a6702eb936d61782e6b696d742e636c69636b ru
-tg://proxy?server=89.38.98.25&port=443&secret=ddced2208ce52ba1345a02de78709105ee ir
 tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=www.prxtg.top&port=443&secret=ee4274afdce63c4c3a2b341bad09220a047777772e70727874672e746f70 ru
-tg://proxy?server=167.233.143.155&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
 tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
