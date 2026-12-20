@@ -1,3 +1,4 @@
+tg://proxy?server=Berke.Wikimoon.sale&port=443&secret=7jK5IN_7UWQwKOL2uHjU6sFkbXl3ZWIuY2xvdWRmcm9udC5uZXQ ir
 tg://proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376 ir
 tg://proxy?server=85.133.199.192&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=65.109.147.39&port=443&secret=a7f3c9e2b8d64105f0a2c7e9d3b68154 ir
