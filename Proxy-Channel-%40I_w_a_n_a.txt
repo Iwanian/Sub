@@ -1,3 +1,10 @@
+tg://proxy?server=gold.lavazemi4.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=ai.golgoli1.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=craft.malavanann.co.uk&port=2083&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=run.golgoli2.co.uk&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.219.21&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.219.20&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.219.45&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=206.1.103.225&port=443&secret=ee0965fd0bb1f12f592af8b82c5d4fd2d07777772e676f6f676c652e636f6d ir
 tg://proxy?server=91.107.182.187&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
