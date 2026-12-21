@@ -283,10 +283,7 @@ tg://proxy?server=128.140.55.155&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.34&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.33&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=138.201.174.184&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=cloveR.silkgalaxy.click&port=443&secret=ee3c8522eb08f052da4a79f17354743409636c6f7665722e73696c6b67616c6178792e636c69636b ru
-tg://proxy?server=thiSTle.paperteapot.com&port=8443&secret=ee3c8522eb08f052da4a79f1735474340974686973746c652e7061706572746561706f742e636f6d ru
 tg://proxy?server=188.245.30.108&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=111.235.151.215&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
 tg://proxy?server=85.133.211.5&port=443&secret=79e7010200010007f0030386e24c3add ir
 tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=gishniz.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
