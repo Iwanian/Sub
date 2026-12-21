@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=45.135.194.214&port=443&secret=eeab91e0766378b843e825f46016e339b07777772e676f6f676c652e636f6d ir
 https://t.me/webproxy?server=pixelnest.club&secret=ddac508ddd29269bc99cf3931b6978eadd ir
 tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
