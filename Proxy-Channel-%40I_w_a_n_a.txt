@@ -278,8 +278,6 @@ tg://proxy?server=159.69.186.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.217&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?port=433&secret=ee47f0308b86b26b2538c80c2a0c149342616a61782e676f6f676c65617069732e636f6d&server=65.109.245.242 ir
 tg://proxy?server=159.69.187.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=cotton.brenktech.com&port=8443&secret=ee5f9acd8b0cc448c42829dff982efd49c636f74746f6e2e6272656e6b746563682e636f6d ru
-tg://proxy?server=ridgethunder.brenktech.com&port=8443&secret=ee5f9acd8b0cc448c42829dff982efd49c72696467657468756e6465722e6272656e6b746563682e636f6d ru
 https://t.me/webproxy?server=mci.azadchecan.ir&secret=a7f29c61e4b83d0529c71fa68b3d0e42 ir
 tg://proxy?server=85.133.219.34&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.33&port=8443&secret=104462821249bd7ac519130220c25d09 ir
