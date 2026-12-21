@@ -1,3 +1,4 @@
+tg://proxy?server=45.135.194.214&port=443&secret=eeab91e0766378b843e825f46016e339b07777772e676f6f676c652e636f6d ir
 https://t.me/webproxy?server=pixelnest.club&secret=ddac508ddd29269bc99cf3931b6978eadd ir
 tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=proxy.nizya.club&port=443&secret=7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi ru
