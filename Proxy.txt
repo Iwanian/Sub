@@ -260,7 +260,6 @@ tg://proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D ir
 tg://proxy?server=91.107.155.20&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=roy.gamerha.co.uk&port=23&secret=7tDW4RG62lUR_M6VhN6tvu9hY20ub3Jn ir
 tg://proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.224.2&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
