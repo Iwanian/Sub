@@ -1,3 +1,6 @@
+tg://proxy?server=87.248.144.81&port=2083&secret=eeNEgYdJvXrFGRMCIMJdC ir
+tg://proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add ir
+tg://proxy?server=AZADI.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c ru
 tg://proxy?server=217.198.190.109&port=8880&secret=NICETOMEETYOUAAAAAAAAA== ir
