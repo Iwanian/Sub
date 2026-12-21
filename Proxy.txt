@@ -261,7 +261,6 @@ tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.219.11&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 https://t.me/webproxy?server=mci.azadchecan.ir&secret=a7f29c61e4b83d0529c71fa68b3d0e42 ir
 tg://proxy?server=85.133.219.33&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=85.133.211.5&port=443&secret=79e7010200010007f0030386e24c3add ir
 tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=gishniz.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=hapoo.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
