@@ -1,3 +1,4 @@
+https://t.me/webproxy?server=pixelnest.club&secret=ddac508ddd29269bc99cf3931b6978eadd ir
 tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=proxy.nizya.club&port=443&secret=7gXPjhZPkm9KZkskBNJ2odZwcm94eS5uaXp5YS5jbHVi ru
 tg://proxy?server=95.216.206.208&port=8080&secret=NICETOMEETYOUAAAAAAAAA== ir
@@ -287,7 +288,6 @@ tg://proxy?server=49.12.208.190&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=188.245.30.108&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=178.105.176.86&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=111.235.151.215&port=8880&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
-tg://proxy?server=2.31.219.172&port=443&secret=eecBAgABAAfwAwOG4kw63QRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAA ir
 tg://proxy?server=85.133.211.5&port=443&secret=79e7010200010007f0030386e24c3add ir
 tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=gishniz.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
