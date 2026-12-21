@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.199.193&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=45.135.194.214&port=443&secret=eeab91e0766378b843e825f46016e339b07777772e676f6f676c652e636f6d ir
@@ -268,14 +269,7 @@ tg://proxy?server=yek.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdC
 tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=159.69.184.184&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=2.27.12.116&port=443&secret=7hkTDGlc9pnZP1ox7POA1EJtdC5za290b2Jhei5ydQ ir
-tg://proxy?server=you.mf.7f.li.6.5nb.ir.&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=webo-cloud.reglator-co.space.&port=1919&secret=ec742282124f04d318551341ead76457 ir
 tg://proxy?server=85.133.219.11&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=62.60.184.24&port=8880&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=62.60.184.14&port=8880&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=159.69.186.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=87.248.144.217&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 https://t.me/webproxy?server=mci.azadchecan.ir&secret=a7f29c61e4b83d0529c71fa68b3d0e42 ir
 tg://proxy?server=85.133.219.33&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=138.201.174.184&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
