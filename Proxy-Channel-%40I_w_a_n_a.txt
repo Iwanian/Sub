@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.86&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=5.222.100.216&port=8880&secret=dddf67cd5dcd0fe874ab6e4f60fef5282f ir
 tg://proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7 ir
@@ -250,11 +251,7 @@ tg://proxy?server=5.222.240.106&port=8443&secret=dd104462821249bd7ac519130220c25
 tg://proxy?server=176.117.107.102&port=443&secret=ee860fed1d378ae7e84b01e22692c09d617777772e676f6f676c652e636f6d ir
 tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65 ru
 tg://proxy?server=f4ysah85l.mrgeost.ir&port=443&secret=ee3c7bc8e8cec18947c7690693d7309ffb7777772e6d6963726f736f66742e636f6d ir
-tg://proxy?server=forums.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=repo.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.204.8&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=146.103.43.30&port=8443&secret=ee3bacb290147085c626fe034e1efcd49d7777772e676f6f676c652e636f6d ir
-tg://proxy?server=82.148.226.155&port=37896&secret=eef9ebd2453dc940ca601fa668c3e3c82a7777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=85.133.219.15&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=138.124.61.187&port=2053&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.204.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
