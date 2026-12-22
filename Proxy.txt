@@ -1,3 +1,5 @@
+tg://proxy?server=91.234.147.35&port=2020&secret=00000000000000000000000000000000 ir
+tg://proxy?server=messi.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=46.225.136.9&port=8880&secret=3gqHVVg5Q5fhJJNnkGFngjRuY2RuLnlla3RhbmV0LmNvbWZhcmFrYXYuY29tdmFuLm5hanZhLmNvbQAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=194.60.228.20&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09 ir
