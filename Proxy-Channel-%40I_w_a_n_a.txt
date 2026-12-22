@@ -235,7 +235,6 @@ tg://proxy?server=87.248.144.49&port=2096&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=silver.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c73696c7665722e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=star.valencaroast.com&port=8443&secret=ee83ea5cdece6c69c66f88fe2e71bd0b2c737461722e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=synoraquick.club&port=443&secret=ee6011c5240954b4a9f613a7f1493b8cbc7777772e6f76682e636f6d ir
-tg://proxy?server=w2b.silkgalaxy.click&port=8443&secret=ee40f777d1f3aefb14e1af4f7b464571467732622e73696c6b67616c6178792e636c69636b ru
 tg://proxy?server=85.133.200.46&port=8880&secret=dd1603010200010001fc030386e24c3add ir
 tg://proxy?server=85.133.219.35&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
