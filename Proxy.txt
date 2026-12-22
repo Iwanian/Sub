@@ -1,3 +1,4 @@
+tg://proxy?server=0o03.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=cover.hono.mrdatac.ir.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D ir
 tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.97.209.69&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
