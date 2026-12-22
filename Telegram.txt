@@ -104,5 +104,3 @@ vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:6110?secur
 vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:20812?path=%2F&security=tls&encryption=none&insecure=0&host=cdn.shop.mygharehshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=cdn.shop.mygharehshop.ir#%40Qara_atayi
 vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:12572?security=none&encryption=none&headerType=none&type=tcp#%40Qara_atayi
 ss://YWVzLTI1Ni1nY206NmRvdXcyaXc4cWc2dXBucA@img.tworiverssoftware.com:1590#%40SIL3NTVPN%20-%20%F0%9F%87%A9%F0%9F%87%AA
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZclpKWS1qczFqYkdhaVREN0hqTUZrTmUtQ3hFTmJGWg==@45.83.84.66:1080#%D9%85%D9%86%D8%A8%D8%B9%20%DA%A9%D8%A7%D9%86%D9%81%DB%8C%D9%86%DA%AF%20%D9%87%D8%A7%DB%8C%20%D9%85%D8%AA%D8%B5%D9%84%F0%9F%91%87%F0%9F%8F%BB%E2%9A%A1%0A%F0%9D%97%9D%F0%9D%97%BC%F0%9D%97%B6%F0%9D%97%BB%E2%9E%A0%40vasl_vpn_raigan
-ss://YWVzLTI1Ni1nY206bjZud3dlcHozb3Z6dnd1aw@img.tworiverssoftware.com:1590#
