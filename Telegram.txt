@@ -1,3 +1,4 @@
+vless://e8ded7a6-7d8f-47ab-87b6-5f153dd84b38@107.161.174.84:8080?security=none&encryption=mlkem768x25519plus.native.0rtt.GXm2hmwl_DzB8P_rQu7KCwfKIs-i_Oslg5X__qwahGA&host=tgju.org&headerType=http&type=tcp#%F0%9F%87%B9%F0%9F%87%B7%40Fortex_vip_vpn%20%DA%AF%DB%8C%DA%AF%DB%8C7%20%D8%A8%D8%A7%20%D8%AA%D8%B3%D8%AA
 vless://fd589754-fd05-455c-8efd-3a979d46255f@185.14.160.242:47885?encryption=none&security=reality&sni=fulcrum.partners.nvidia.com&fp=chrome&pbk=5iovHg9ez84Oe9iNbQtrLQRdmOl0iKAiQAvfH-kFYyM&sid=c40c&spx=%2F804ab6cf2902644&type=tcp&headerType=none#🇩🇪All⁷
 ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=@3.8.118.106:443#🇩🇪All⁶
 ss://aes-256-gcm:ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=@149.40.57.134:19999#🇩🇪All⁵
