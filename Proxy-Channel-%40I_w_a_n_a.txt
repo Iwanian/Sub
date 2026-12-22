@@ -1,3 +1,4 @@
+tg://proxy?server=176.97.209.69&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d ir
 tg://proxy?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70 ru
