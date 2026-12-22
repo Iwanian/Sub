@@ -206,8 +206,6 @@ tg://proxy?server=176.97.209.7&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVr
 tg://proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=2.31.32.131&port=8880&secret=ee8330d5b94c4102f702bb0a3bf74004547777772e636c6f7564666c6172652e636f6d ir
-tg://proxy?server=2.31.23.222&port=8880&secret=eed0996cfdaf033a396db11fccbd8167567777772e636c6f7564666c6172652e636f6d ir
-tg://proxy?server=karen.mrdatac.ir&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=5.222.124.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
