@@ -1,3 +1,5 @@
+tg://proxy?server=194.60.228.20&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=0o03.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=cover.hono.mrdatac.ir.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D ir
 tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
@@ -207,7 +209,6 @@ tg://proxy?server=2.31.23.222&port=8880&secret=eed0996cfdaf033a396db11fccbd81675
 tg://proxy?server=karen.mrdatac.ir&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=5.222.124.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65 ru
-tg://proxy?server=okala.mrdatac.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
