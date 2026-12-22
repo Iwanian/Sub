@@ -205,7 +205,6 @@ https://t.me/webproxy?server=web.pelnaro.ir&secret=98c1169099b58491771848be38f57
 tg://proxy?server=176.97.209.7&port=8880&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=OVH.goalir.co.uk&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
-tg://proxy?server=2.31.32.131&port=8880&secret=ee8330d5b94c4102f702bb0a3bf74004547777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=5.222.124.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
@@ -252,7 +251,6 @@ tg://proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.23&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
-tg://proxy?server=85.133.200.121&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.24&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
