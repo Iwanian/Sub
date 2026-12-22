@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.196&port=443&secret=eec685c8b37d4baae6043f745b3582801a7570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=terial.nofex-co.info&port=8770&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=rain.lavazemi2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
