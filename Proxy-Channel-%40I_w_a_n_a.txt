@@ -1,3 +1,5 @@
+tg://proxy?server=cover.hono.mrdatac.ir.&port=443&secret=FpABAiIBhwH8AwOG42xL3Q%3D%3D ir
+tg://proxy?server=silver.ciaude.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.97.209.69&port=8880&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=cdn.donttouchmeon.com&port=2053&secret=ee73e27ec7015b3362e0912f9fdf25db4463646e2e646f6e74746f7563686d656f6e2e636f6d ir
 tg://proxy?server=www.mangom-kangom.info.&port=443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
@@ -205,7 +207,6 @@ tg://proxy?server=karen.mrdatac.ir&port=443&secret=iORid5lJ237IiBMGYMQMdw== ir
 tg://proxy?server=5.222.124.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=666.loplopp.online&port=443&secret=ee0e4390d36e8978a06b22860bce0bd06f3636362e6c6f706c6f70702e6f6e6c696e65 ru
 tg://proxy?server=okala.mrdatac.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw== ir
-tg://proxy?server=www.bookmarksman.ir&port=44300&secret=iORid5lJ237IiBMGYMQMdw%3D%3D ir
 tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
