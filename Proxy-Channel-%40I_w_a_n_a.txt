@@ -1,3 +1,4 @@
+tg://proxy?server=46.225.136.9&port=8880&secret=3gqHVVg5Q5fhJJNnkGFngjRuY2RuLnlla3RhbmV0LmNvbWZhcmFrYXYuY29tdmFuLm5hanZhLmNvbQAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=194.60.228.20&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=194.60.228.55&port=2096&secret=dd79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=0o03.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
