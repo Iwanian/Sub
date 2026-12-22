@@ -106,4 +106,3 @@ vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.92.58.34:52014?security=reality
 vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:6110?security=none&encryption=none&headerType=none&type=tcp#%40Qara_atayi
 vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:20812?path=%2F&security=tls&encryption=none&insecure=0&host=cdn.shop.mygharehshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=cdn.shop.mygharehshop.ir#%40Qara_atayi
 vless://b82ddf9d-9e7d-4121-83bf-d493118e9beb@cdn.shop.mygharehshop.ir:12572?security=none&encryption=none&headerType=none&type=tcp#%40Qara_atayi
-ss://YWVzLTI1Ni1nY206NmRvdXcyaXc4cWc2dXBucA@img.tworiverssoftware.com:1590#%40SIL3NTVPN%20-%20%F0%9F%87%A9%F0%9F%87%AA
