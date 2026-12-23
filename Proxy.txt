@@ -1,3 +1,4 @@
+tg://proxy?server=FOR-IRAN.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=you.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=host.mamadkhatar.com&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=point.mamadkhatar.com&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
