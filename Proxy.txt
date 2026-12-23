@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.199.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=146.103.123.62&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
+tg://proxy?server=206.1.103.139&port=443&secret=ee60a6b0af9e7a45fe22cd2f34b7ecc05a7777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=comahditstco.goalir.co.uk&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.205&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -219,8 +222,6 @@ tg://proxy?server=85.133.204.10&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=176.117.107.42&port=443&secret=4b88bb813c7c72a455fbb7c12acc2cef ir
 tg://proxy?server=kako3yd.cactostel.site&port=443&secret=dd499ad120c0ea710d3792dbcde033fc61 ir
 tg://proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=155.103.68.174&port=8444&secret=eed7233ecb083a42bc47b46297664a9644646c2e676f6f676c652e636f6d ir
-tg://proxy?server=103.83.87.161&port=2053&secret=eec12fff63f29c7c844e8145609e8ebb2f7777772e676f6f676c652e636f6d ir
 tg://proxy?server=hh999o.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.48&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
@@ -235,7 +236,6 @@ tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
-tg://proxy?server=85.133.200.46&port=8880&secret=dd1603010200010001fc030386e24c3add ir
 tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=94.184.39.111.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=62.60.184.220&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
