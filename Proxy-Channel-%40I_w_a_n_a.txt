@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.224.8&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=nbfactt.cv&port=8443&secret=eedf100ca8030c4d106c05af1fff4f26b87777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=repo.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
