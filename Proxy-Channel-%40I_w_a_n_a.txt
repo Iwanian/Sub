@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.223.50&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
+tg://proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=baypath.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b3626179706174682e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=mistridge.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=kurd.patrapramclick.xyz.ci&port=8443&secret=eea5d3358fe1565bb2e80c6d6a5197e5447777772e676f6f676c652e636f6d ir
