@@ -1,3 +1,8 @@
+tg://proxy?server=85.133.224.8&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=nbfactt.cv&port=8443&secret=eedf100ca8030c4d106c05af1fff4f26b87777772e636c6f7564666c6172652e636f6d ir
+tg://proxy?server=repo.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.190.11&port=2020&secret=00000000000000000000000000000000 ir
+tg://proxy?server=87.248.144.219&port=8880&secret=dd1603010200010001fc030386e24c3add ir
 tg://proxy?server=85.133.199.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=146.103.123.62&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=206.1.103.139&port=443&secret=ee60a6b0af9e7a45fe22cd2f34b7ecc05a7777772e636c6f7564666c6172652e636f6d ir
