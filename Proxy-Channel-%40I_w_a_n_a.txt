@@ -1,3 +1,4 @@
+tg://proxy?server=media.davay.click&port=443&secret=ee06dfdbdf271bab18c6b606484c237384796b696d612e64617661792e636c69636b ru
 tg://proxy?server=62.60.184.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.208&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.209&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
