@@ -1,3 +1,4 @@
+https://t.me/webproxy?server=perspectiveboard.sbs&secret=dd4566a1bdd10d991083ecefb33b56ced4 ru
 tg://proxy?server=85.133.214.78&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.214.92&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=45.38.143.252&port=443&secret=ee0c5db744fe31684a568848a3cb798a077777772e676f6f676c652e636f6d ir
