@@ -1,3 +1,9 @@
+tg://proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.205&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=shsh.anotelinopalk.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.13&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.219&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
+tg://proxy?server=87.248.144.154&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=85.133.200.161&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=FOR-IRAN.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=you.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
