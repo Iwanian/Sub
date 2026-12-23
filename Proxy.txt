@@ -209,15 +209,12 @@ tg://proxy?server=kazempollazm.cactostel.site&port=443&secret=ddc9f5894548801fde
 https://t.me/webproxy?server=proxy.mutevpn.shop&secret=dd299f454ae18e70e6c726283da5118d6d ru
 tg://proxy?server=176.97.209.21&port=8443&secret=ee5a0549830cc470ce5dd45b3d1e288ea87777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=62.60.184.116&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=hey.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=glwniexq.mrgeost.ir&port=443&secret=ee5abc769226486a0e23cb1c183f399bba7777772e6d6963726f736f66742e636f6d ir
 tg://proxy?server=85.133.219.49&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=5.222.124.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.13&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=87.248.144.157&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=top.fastprx.top&port=443&secret=ee2eaa3efe26957df17447871a78aa19b0786170692e6f7a6f6e2e7275 ru
 tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.200.46&port=8880&secret=dd1603010200010001fc030386e24c3add ir
@@ -247,8 +244,6 @@ tg://proxy?server=62.238.23.22&port=9443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVr
 tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970 ru
 tg://proxy?server=matrixxx.wtf&port=443&secret=ee9250b2b65b8921d01a306376fc2dd2ca6d617472697878782e777466 ru
-tg://proxy?server=85.133.196.18&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=85.133.196.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.13&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
