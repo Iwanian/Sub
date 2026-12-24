@@ -261,7 +261,6 @@ tg://proxy?server=hapoo.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.23&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=run.golgoli2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=iro.varfootball2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.238.23.22&port=9443&secret=TcdgNgKloiUytfrFmgMCIMJdjjRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=web.eldoradou.living&port=443&secret=10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=matrixxx.vip&port=443&secret=eed0c83b444210a4302be4b1fe17714d4e6d617472697878782e766970 ru
