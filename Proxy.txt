@@ -1,3 +1,4 @@
+tg://proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275 ru
 tg://proxy?server=85.133.214.95&port=56497&secret=2db729f057f7c95491929d1a29b9134b ir
 tg://proxy?server=85.133.214.95&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=62.60.184.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -238,7 +239,6 @@ tg://proxy?server=85.133.204.19&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=85.133.204.11&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=85.133.204.10&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=hh999o.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.48&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
@@ -284,8 +284,6 @@ tg://proxy?server=62.60.184.24&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
-tg://proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=85.133.196.35&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.184.19&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.25&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.17&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
