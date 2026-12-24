@@ -1,3 +1,4 @@
+vless://e28875ea-6880-4f14-9700-1c0c16abf17c@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=%2F&security=none&type=ws#%40I_w_a_n_a
 vless://978b11cd-f7e7-49b7-85df-a2f825a7356a@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=%2F&security=none&type=ws#%40I_w_a_n_a
 vless://427138ed-5ce9-4b96-8dd6-4ed9fddefb42@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=%2F&security=none&type=ws#%40I_w_a_n_a
 vless://388dce80-9136-4e7f-4582-e6b91a264b40@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=%2F&security=none&type=ws#%40I_w_a_n_a
