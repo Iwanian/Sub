@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.199.197&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=204.168.142.52&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=bearencrypt.co&port=443&secret=5e8a1c3d7f2b9a4c6d0e1f8b3a7c2d9e ir
 tg://proxy?server=45.135.194.222&port=443&secret=dd4d88dcbd3b8c11d7169624e804a0c128 ir
@@ -230,7 +231,6 @@ tg://proxy?server=176.117.107.225&port=8443&secret=e53b8bc81db8eaa8b526ac32abf22
 tg://proxy?server=jhndoes.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=176.117.107.225&port=443&secret=e53b8bc81db8eaa8b526ac32abf22fb8 ir
 tg://proxy?server=87.248.144.40&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
-tg://proxy?server=yataa.goalir.co.uk&port=2096&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQD ir
 tg://proxy?server=176.97.209.211&port=2096&secret=MgsJwbYeid6Gsh7Nshs5Ndvs2Habsh5Nsbshs99BSHSHSBHSHSBBSHSBSBBSBSHG4466990001111111 ir
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451 ru
