@@ -282,7 +282,6 @@ tg://proxy?server=62.60.184.23&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.212&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=62.60.184.24&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
-tg://proxy?server=85.133.199.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=168.119.142.41&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
