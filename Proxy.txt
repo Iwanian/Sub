@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=plus.maheno.my&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.167&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=65.21.7.22&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
