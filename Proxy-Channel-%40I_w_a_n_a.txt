@@ -1,3 +1,6 @@
+tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275 ru
+tg://proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275 ru
+tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275 ru
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.197&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=204.168.142.52&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
