@@ -1,3 +1,5 @@
+tg://proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70 ru
+tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.145&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
@@ -237,7 +239,6 @@ tg://proxy?server=176.117.107.196&port=8443&secret=eeb74e52fdac26b8dc606ccb9fcc3
 tg://proxy?server=176.117.107.196&port=443&secret=ee6528b1a30d6bc81e6251f2b43a0a18537570646174652e6d6963726f736f66742e636f6d ir
 https://t.me/webproxy?server=wave.suslik-cloud.com&secret=dd72a2c47b19adfed97c95bc4fdd38b83f ru
 tg://proxy?server=5.222.113.249&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=62.60.184.90&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=media.mkim.click&port=443&secret=ee2dfa3526fc70b7abd7a09eade6ccea1f61732e6d6b696d2e636c69636b ru
