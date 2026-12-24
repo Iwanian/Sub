@@ -1,3 +1,5 @@
+tg://proxy?server=94.183.203.127&port=443&secret=8ab657a7dc20c566dec2da8c37fca122 ru
+tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=dota2top.shop&port=443&secret=eeec15a78c3842e866c302c8526175a68c7975672d6c696e6b2e7275 ru
 tg://proxy?server=85.133.214.95&port=56497&secret=2db729f057f7c95491929d1a29b9134b ir
@@ -228,7 +230,6 @@ tg://proxy?server=87.248.144.40&port=2096&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=yataa.goalir.co.uk&port=2096&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQD ir
 tg://proxy?server=176.97.209.211&port=2096&secret=MgsJwbYeid6Gsh7Nshs5Ndvs2Habsh5Nsbshs99BSHSHSBHSHSBBSHSBSBBSBSHG4466990001111111 ir
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=tg1.chadvpn.shop&port=853&secret=ee9640d98ca01722207589559f2a82a4967467312e6368616476706e2e73686f70 ru
 tg://proxy?server=tg.veter-vpn.click&port=443&secret=83e8079788d28caf7f76b88e295ba451 ru
 tg://proxy?server=87.248.144.212&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=ru-download.antenna-mzt.live&port=443&secret=eef97c7439529552d91724a5156037228c72752d646f776e6c6f61642e616e74656e6e612d6d7a742e6c697665 ru
