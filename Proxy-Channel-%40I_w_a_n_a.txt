@@ -259,7 +259,6 @@ tg://proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=37.202.232.21&port=8443&secret=dd4265796f6e64746865626f7264657273 ir
-https://t.me/webproxy?server=wave.suslik-cloud.com&secret=dd72a2c47b19adfed97c95bc4fdd38b83f ru
 tg://proxy?server=5.222.113.249&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
