@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.119&port=2053&secret=dda5d6cec52ecff9ad69999c4337513095 ir
 tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275 ru
 tg://proxy?server=85.133.199.198&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.94&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
