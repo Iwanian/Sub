@@ -1,3 +1,4 @@
+tg://proxy?server=cloudflare.again_to_fight.everyone.i_am.the_internet.meyntbal.my&port=5777&secret=10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=85.133.199.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70 ru
 tg://proxy?server=185.19.40.108&port=4455&secret=dd104462821249bd7ac519130220c25d09 ir
