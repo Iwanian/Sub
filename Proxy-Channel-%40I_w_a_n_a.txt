@@ -1,3 +1,4 @@
+tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70 ru
 tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=stUdio.harborkiln.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee5962617972696467652e76616c656e6361726f6173742e636f6d ru
