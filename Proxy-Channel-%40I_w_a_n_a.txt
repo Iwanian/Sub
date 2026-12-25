@@ -1,3 +1,5 @@
+tg://proxy?server=stUdio.harborkiln.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee5962617972696467652e76616c656e6361726f6173742e636f6d ru
+tg://proxy?server=Cafe.orchardloaf.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee596d69737472696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=galleRY.harborkiln.com&port=8443&secret=eef50bcd871b08afe3a84c40f1c66492cf62617972696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=BreAd.orchardloaf.com&port=8443&secret=eef50bcd871b08afe3a84c40f1c66492cf6d69737472696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=cloudflare.again_to_fight.everyone.i_am.the_internet.meyntbal.my&port=5777&secret=10400103324995b07c030386e886e7f1 ir
