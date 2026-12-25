@@ -1,3 +1,4 @@
+tg://proxy?server=jtproxy.life&port=443&secret=7vAFDTBEG6tB9grK53nfDEB2ZHNpbmEucnU ir
 tg://proxy?server=62.60.184.221&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.48&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.217&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
