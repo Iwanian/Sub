@@ -1,3 +1,5 @@
+tg://proxy?server=5.222.148.172&port=52267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
+tg://proxy?server=77.42.47.223&port=53287&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=62.60.184.119&port=2053&secret=dda5d6cec52ecff9ad69999c4337513095 ir
 tg://proxy?server=max.fastprx.top&port=443&secret=eecfa453767a4b15622b61914eced57051706574726f766963682e7275 ru
 tg://proxy?server=85.133.199.198&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
