@@ -1,3 +1,5 @@
+tg://proxy?server=tvoi.click&port=443&secret=eea83df4f3734cf67efb5ede2d0810360274766f692e636c69636b ru
+tg://proxy?server=vseti.lol&port=443&secret=ee2a2fde6145109dee685fb20442f2012376736574692e6c6f6c ru
 tg://proxy?server=62.60.184.235&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.192&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=176.117.107.119&port=8443&secret=ee3d659889da534e659fdbb449563d3b197570646174652e6d6963726f736f66742e636f6d ir
