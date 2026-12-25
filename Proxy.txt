@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.140&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=irogallery.golgoli1.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=78.47.246.253&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
