@@ -1,3 +1,6 @@
+tg://proxy?server=ghasam-be-shab.hosiyaman.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add ir
+tg://proxy?server=silnet.varfootball.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=5.75.228.88&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70 ru
 tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
