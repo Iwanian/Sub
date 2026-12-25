@@ -1,3 +1,4 @@
+tg://proxy?server=5.75.228.88&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70 ru
 tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
@@ -237,7 +238,6 @@ tg://proxy?server=194.60.228.11&port=2053&secret=dd79e344818749bd7ac519130220c25
 tg://proxy?server=176.117.107.182&port=443&secret=cea50946e4a9ab5f299b55ccd74b16a9 ir
 tg://proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=87.248.144.216&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=37.202.232.21&port=8443&secret=dd4265796f6e64746865626f7264657273 ir
