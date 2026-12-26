@@ -1,3 +1,10 @@
+tg://proxy?server=85.133.194.92&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.194.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=lshl15.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=lldh56.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=176.117.107.98&port=8443&secret=eee4f7fba02ae1466bbdde0419562ce1837570646174652e6d6963726f736f66742e636f6d ir
+tg://proxy?server=194.60.228.92&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.210&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=167.233.107.139&port=8443&secret=3TSAhEzjBBE2DlAAAAAAAAA ir
