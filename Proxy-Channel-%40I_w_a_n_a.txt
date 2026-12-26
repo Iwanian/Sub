@@ -1,3 +1,5 @@
+tg://proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70 ru
+tg://proxy?server=xxxxxxxxxxxxxx.top&port=443&secret=ee7878787878787878b66e57cc03438ef678787878787878787878787878782e746f70 ru
 tg://proxy?server=85.133.219.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.121&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.99&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
