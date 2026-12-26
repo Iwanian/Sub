@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.192&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=65.109.98.231&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=85.133.200.46&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=178.105.210.70&port=8443&secret=104462821249bd7ac519130220c25d09 ir
@@ -287,7 +288,6 @@ tg://proxy?server=static.b-telega.shop&port=443&secret=ee9a3f90be73d8392fd072f98
 tg://proxy?server=85.133.199.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.63&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.199.132&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=176.117.107.227&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.219.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.219&port=8443&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=one.horizon555.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
