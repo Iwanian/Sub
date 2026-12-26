@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+https://t.me/webproxy?server=8xzw38efum8s.e30ehba.workers.dev&secret=ee2165720829fbbb1b64b1b6b0af4832 ir
 tg://proxy?server=85.133.194.92&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.194.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=lshl15.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
