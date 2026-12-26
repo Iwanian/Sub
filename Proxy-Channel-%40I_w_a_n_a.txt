@@ -316,8 +316,6 @@ tg://proxy?server=85.133.204.10&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.48&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=62.60.184.63&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.196.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=85.133.196.50&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=media.rabotaet.online&port=443&secret=ee12e7e5f961f258b04af168a1cba6318a6b696d612e7261626f746165742e6f6e6c696e65 ru
 tg://proxy?server=62.60.184.116&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
