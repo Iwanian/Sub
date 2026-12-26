@@ -1,3 +1,5 @@
+tg://proxy?server=62.60.190.18&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.226&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=habil.pesarelak.ir%2F2mnxx4x3lqnbzayu&secret=cOfvwDDma6JCTvSlqwfxXgQ ir
 tg://proxy?server=62.60.184.104&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=zzzzzzzzzzzzzzzz.top&port=443&secret=ee7a7a7a7a7a7a7a7a32dee75c442b80cb7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a2e746f70 ru
