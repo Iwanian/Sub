@@ -298,7 +298,6 @@ tg://proxy?server=85.133.199.192&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=65.109.147.39&port=443&secret=a7f3c9e2b8d64105f0a2c7e9d3b68154 ir
 tg://proxy?server=85.133.199.87&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=159.69.222.153&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
-tg://proxy?server=176.97.209.175&port=8443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c77 ir
 tg://proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
@@ -348,7 +347,6 @@ tg://proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65 ru
-tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=ving.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 https://t.me/webproxy?server=mci.azadchecan.ir&secret=a7f29c61e4b83d0529c71fa68b3d0e42 ir
