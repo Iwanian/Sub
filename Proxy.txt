@@ -1,3 +1,9 @@
+tg://proxy?server=185.201.223.12&port=443&secret=dd91bca4be2237eadfed758b4d75ac3343 ir
+tg://proxy?server=noron.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=46.62.255.20&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=pofak.mikhay.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.40&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=194.60.228.122&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.223.75&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=5.222.120.189&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=37.49.229.43&port=8443&secret=dd71889eb517157210d61df330a5f11d95 ir
