@@ -1,3 +1,4 @@
+tg://proxy?server=178.105.181.15&port=7713&secret=EAOncep6yQu6AFnyfAyF6g ir
 tg://proxy?server=62.60.184.148&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.194.4&port=2020&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=185.201.223.37&port=56479&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
