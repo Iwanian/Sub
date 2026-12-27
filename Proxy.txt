@@ -1,3 +1,6 @@
+tg://proxy?server=62.60.184.179&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.197&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.196&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.224.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.161&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.162&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -292,7 +295,6 @@ tg://proxy?server=176.117.107.152&port=443&secret=ee9a205e18fce3b5211ff3e467fe0a
 tg://proxy?server=germany.meloteam.kindof0721.loc.cc&port=2083&secret=ee104462821249bd7ac519130220c25d097777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=meloteam.kindof0721.loc.cc&port=2084&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c77 ir
-tg://proxy?server=176.65.128.63&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
