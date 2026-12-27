@@ -1,3 +1,4 @@
+tg://proxy?server=185.201.223.37&port=56479&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=45.135.193.168&port=56479&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 https://t.me/webproxy?server=webproxy.depolover.co.uk&secret=02ca79d52d949a2d687c0e9834cfa360 ir
 tg://proxy?server=62.60.184.232&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
