@@ -307,7 +307,6 @@ tg://proxy?server=85.133.199.134&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G5
 tg://proxy?server=Berke.Wikimoon.sale&port=443&secret=7jK5IN_7UWQwKOL2uHjU6sFkbXl3ZWIuY2xvdWRmcm9udC5uZXQ ir
 tg://proxy?server=91.107.130.215&port=443&secret=eee3392db8a0fd2fe0b5ffac1bcfc15ca06662692d70616e656c2e636c6f636c6f75642e6376 ir
 tg://proxy?server=85.133.199.192&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=94.184.39.133&port=443&secret=dd88e462779949db7ec888130660c40c77 ir
 tg://proxy?server=85.133.219.36&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.163&port=8080&secret=NICETOMEETYOUAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
