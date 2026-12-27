@@ -1,3 +1,8 @@
+tg://proxy?server=62.60.184.161&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.162&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.163&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.164&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.165&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.232&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.231&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -335,7 +340,6 @@ tg://proxy?server=62.60.184.116&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=pr.6ml.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=87.248.144.70&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=3etare.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
-tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=94.184.39.111.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=62.60.184.220&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
