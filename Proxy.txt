@@ -316,7 +316,6 @@ tg://proxy?server=85.133.219.42&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.196&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
-tg://proxy?server=85.133.199.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.133&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.199.194&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.86&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -327,7 +326,6 @@ tg://proxy?server=85.133.219.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.25&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=37.202.232.21&port=8443&secret=dd4265796f6e64746865626f7264657273 ir
 tg://proxy?server=62.60.223.15&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=api.com.mur-mur.cv&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=im.dumaniltd.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.55&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
