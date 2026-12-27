@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.122&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=proxy.gocdn-prime.ir&port=41816&secret=82f1ed94476a3948772eae5db8ea9646 ir
 https://t.me/webproxy?server=ir.criteriohumanorh.com&secret=dd3748fc2eb27a7c86a9c8a3abbc41160f ir
 tg://proxy?server=185.201.223.12&port=443&secret=dd91bca4be2237eadfed758b4d75ac3343 ir
