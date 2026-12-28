@@ -1,3 +1,6 @@
+tg://proxy?server=62.60.184.19&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.49&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.27&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=5.57.37.133&port=9443&secret=dd437456702e7b3b25ca7db1f851428d81 ir
 tg://proxy?server=5.222.247.234&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.109&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
