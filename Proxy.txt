@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.123&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=91.107.157.236&port=443&secret=eea7F9c2D8e4B1f6A0d3E8b5C9a2F7D1e67777772e7370656564746573742e6e6574 ir
 tg://proxy?server=5.222.248.173&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=api.my-miner.info.&port=8443&secret=104462821249bd7ac519130220c8dd09 ir
