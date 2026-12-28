@@ -304,7 +304,6 @@ https://t.me/webproxy?server=webproxy.nizya.club&secret=dd05cf8e164f926f4a664b24
 tg://proxy?server=85.133.199.193&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=45.135.194.214&port=443&secret=eeab91e0766378b843e825f46016e339b07777772e676f6f676c652e636f6d ir
 tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
