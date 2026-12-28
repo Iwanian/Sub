@@ -1,3 +1,4 @@
+tg://proxy?server=178.83.46.46&port=8443&secret=ee92498d87ef8e2b053b01e8d43b4363827777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=87.248.144.89&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.90&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664 ru
