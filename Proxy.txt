@@ -1,3 +1,11 @@
+tg://proxy?server=85.133.199.199&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.135&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.201&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.200&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.138&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.91&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.199.92&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.219&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65 ru
 tg://proxy?server=207.89.20.5&port=443&secret=4da47f00c2291d55696fa3ae954ffd78 ir
 tg://proxy?server=49.12.9.83&port=443&secret=104462821249bd7ac519130220c25d09 ir
