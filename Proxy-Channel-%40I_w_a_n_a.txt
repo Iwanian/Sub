@@ -1,3 +1,5 @@
+tg://proxy?server=87.248.144.89&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.144.90&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=vseti.cfd&port=443&secret=ee477ff2073ee3ff9f8e40b7719a21dfb076736574692e636664 ru
 tg://proxy?server=45.67.139.12&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=87.248.144.93&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -324,7 +326,6 @@ tg://proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7 ir
 tg://proxy?server=62.60.223.65&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.70&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=5.222.59.135&port=443&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.60&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
