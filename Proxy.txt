@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.248.173&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=api.my-miner.info.&port=8443&secret=104462821249bd7ac519130220c8dd09 ir
 tg://proxy?server=51.21.193.139&port=443&secret=db5484280ce0cee1c5b64f6430e0cbbe ir
 tg://proxy?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
@@ -364,7 +365,6 @@ tg://proxy?server=62.60.184.230&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.60&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.137&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65 ru
-https://t.me/webproxy?server=mci.azadchecan.ir&secret=a7f29c61e4b83d0529c71fa68b3d0e42 ir
 tg://proxy?server=server63.esantion.info&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.219.23&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
