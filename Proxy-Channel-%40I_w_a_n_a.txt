@@ -1,3 +1,4 @@
+tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.25&server=62.60.190.25&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
 tg://proxy?server=87.248.144.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=95.217.1.204&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d ru
 tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.27&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
