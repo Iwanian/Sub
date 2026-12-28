@@ -1,3 +1,6 @@
+tg://proxy?server=51.21.193.139&port=443&secret=db5484280ce0cee1c5b64f6430e0cbbe ir
+tg://proxy?server=87.248.144.213&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
+tg://proxy?server=87.248.144.152&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=85.133.219.142&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.20&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=nfe77a9.lumenpost.top&port=443&secret=ee6c242ba3274ba3f2d0734adc9f84b07c6d2e6c756d656e706f73742e746f70 ru
