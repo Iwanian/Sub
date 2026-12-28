@@ -1,3 +1,4 @@
+tg://proxy?server=16.192.61.209&port=443&secret=dd7b7adc2b58a6fc76a4496e60592d376a ir
 tg://proxy?server=95-217-1-204.nip.io&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d ru
 tg://proxy?server=157.90.57.54&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=j4y7nf.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ir
