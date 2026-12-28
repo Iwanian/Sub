@@ -1,3 +1,10 @@
+tg://proxy?server=kitty.murka.fun&port=443&secret=eed80703ad02e82988a4b6b4d437fe2c9c76616c656e6b692e6b656d65726f766f2e6f6e6c696e65 ru
+tg://proxy?server=207.89.20.5&port=443&secret=4da47f00c2291d55696fa3ae954ffd78 ir
+tg://proxy?server=49.12.9.83&port=443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=noone.lavazemi1.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=new2.lambforkebeb.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=21.hide.newflamingodomain.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.14&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.25&server=62.60.190.25&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
 tg://proxy?server=87.248.144.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=95.217.1.204&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d ru
