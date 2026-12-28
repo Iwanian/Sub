@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.91&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=95.217.1.204&port=443&secret=ddbb534a4866e44d0e7cbb1b1d9cf0165a7777772e636c6f7564666c6172652e636f6d ru
 tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=62.60.190.27&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
 tg://proxy?server=178.83.46.46&port=8443&secret=ee92498d87ef8e2b053b01e8d43b4363827777772e636c6f7564666c6172652e636f6d ir
@@ -318,7 +319,6 @@ tg://proxy?server=176.117.107.196&port=443&secret=eec685c8b37d4baae6043f745b3582
 tg://proxy?server=terial.nofex-co.info&port=8770&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=rain.lavazemi2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=45.135.194.205&port=443&secret=ee4347de800ff0b23f8e88f2336f331d187777772e676f6f676c652e636f6d ir
-tg://proxy?server=87.248.144.81&port=2083&secret=eeNEgYdJvXrFGRMCIMJdC ir
 tg://proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add ir
 tg://proxy?server=AZADI.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=116.203.65.155&port=8880&secret=NICETOMEETYOUAAAAAAAAA== ir
