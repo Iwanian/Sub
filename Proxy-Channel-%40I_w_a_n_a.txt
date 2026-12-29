@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.199.19&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=172.65.113.247&port=25565&secret=ee79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.184.230&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=185.181.113.105&port=443&secret=eec48423169b8048b61fa7499b6a87557f7777772e676f6f676c652e636f6d ir
 https://t.me/webproxy?server=webgames.pelnaro.ir&secret=bb272c688610c6d72d94aff4549d4ee5 ir
 tg://proxy?server=85.133.219.143&port=8443&secret=104462821249bd7ac519130220c25d09 ir
