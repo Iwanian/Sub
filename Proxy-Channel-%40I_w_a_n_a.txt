@@ -1,3 +1,5 @@
+tg://proxy?server=176.117.107.165&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=65.108.217.201&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=157.228.143.221&port=443&secret=ee3065720ee365debf6e5c03df3dbf89d77777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=blue.golgoli2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ir
