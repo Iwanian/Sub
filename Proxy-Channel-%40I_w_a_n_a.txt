@@ -1,3 +1,4 @@
+tg://proxy?server=5.222.130.240&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=win.golgoli1.co.uk&port=2053&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ir
 tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.240&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
 tg://proxy?server=orbikad2.co.uk&port=4443&secret=ee79e7010200010007f0030386e24c3add626973636f7474692e79656b74616e65742e636f6d ru
