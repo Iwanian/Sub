@@ -363,7 +363,6 @@ tg://proxy?server=87.248.144.141&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=rain.lavazemi2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add ir
 tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c ru
-tg://proxy?server=217.198.190.109&port=8880&secret=NICETOMEETYOUAAAAAAAAA== ir
 tg://proxy?server=62.60.184.86&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.45&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=faq.slamawna.info&port=444&secret=dd41b712fe12019c64e281bcb6aeccded7 ir
@@ -390,7 +389,6 @@ tg://proxy?server=85.133.219.41&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.12&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.196&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.199.133&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
-tg://proxy?server=85.133.199.194&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.86&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.32&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
