@@ -1,3 +1,6 @@
+tg://proxy?server=167.233.214.29&port=42456&secret=bb272c688610c6d72d94aff4549d4ee5 ir
+https://t.me/webproxy?server=web.chanchoalhombro.cl&secret=ddd0c1c158978eccf44adf545e238f31d8 ir
+tg://proxy?port=8880&port=2020&secret=EERighJJvXrFGRMCIMJdCQAAAA&server=85.133.194.244&server=62.60.190.26&secret=EERighJJvXrFGRMCIMJdCQAAAA ir
 tg://proxy?server=91.107.180.53&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
 tg://proxy?server=45.67.139.27&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=catalOg.tamarwood.com&port=8443&secret=ee57a44892b9e8b3f0b1d9b39fadc78ea9616c646572706174682e6272656e6b746563682e636f6d ir
