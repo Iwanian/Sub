@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.114&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=star.talebi.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=5.222.130.240&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=win.golgoli1.co.uk&port=2053&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ir
