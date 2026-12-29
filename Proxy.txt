@@ -1,3 +1,4 @@
+tg://proxy?server=157.228.143.221&port=443&secret=ee3065720ee365debf6e5c03df3dbf89d77777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=blue.golgoli2.co.uk&port=2096&secret=ee1603010200010001fc030386e24c3add7777772e7961686f6f2e636f6d ir
 tg://proxy?server=167.233.214.29&port=42456&secret=bb272c688610c6d72d94aff4549d4ee5 ir
 https://t.me/webproxy?server=web.chanchoalhombro.cl&secret=ddd0c1c158978eccf44adf545e238f31d8 ir
