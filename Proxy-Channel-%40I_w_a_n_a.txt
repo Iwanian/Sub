@@ -1,3 +1,5 @@
+tg://proxy?server=49.12.98.66&port=2053&secret=3QJJLTKSNmTgIzaNh0Zz44U ir
+tg://proxy?server=85.133.219.124&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.144&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=212.108.98.9&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=5.222.157.81&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
