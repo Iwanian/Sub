@@ -1,3 +1,5 @@
+tg://proxy?server=puot.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
+tg://proxy?server=dokhtar.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=co.vpscode.ir&secret=dd77fa50776689a04d7b83a2fdddc7b144 ir
 tg://proxy?server=87.248.144.249&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.196.165&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
