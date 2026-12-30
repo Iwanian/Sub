@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=46.225.38.242&port=56255&secret=1d14a58aae61a5d554ad18a6debb7211 ir
 tg://proxy?server=23.88.33.224&port=2053&secret=02492d32923664e023368d874673e385 ir
 https://t.me/webproxy?server=noor.premiersport.ir&secret=02492d32923664e023368d874673e385 ir
