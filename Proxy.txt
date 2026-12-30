@@ -1,3 +1,12 @@
+tg://proxy?server=62.60.184.17&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=flux.lavazemi5.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.149.90&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.199.194&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=forums.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=bad.nisti.co.uk&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=ir.mediaad.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.16&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=87.248.149.45&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=fandogh.co.uk&port=4455&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=213.207.241.23&port=8443&secret=EERighJJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.219.115&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
