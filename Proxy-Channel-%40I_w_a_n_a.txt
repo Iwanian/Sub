@@ -1,3 +1,6 @@
+tg://proxy?server=87.248.144.82&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=sefid.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=mashti.just-money.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=65.108.82.205&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.199.21&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
