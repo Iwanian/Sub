@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.219.45&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.204.44&port=56255&secret=HRSliq5hpdVUrRim3rtyEQ ir
 tg://proxy?server=176.117.107.165&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=winter.lavazem2.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
