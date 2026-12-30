@@ -353,8 +353,6 @@ tg://proxy?server=45.38.143.252&port=443&secret=ee0c5db744fe31684a568848a3cb798a
 tg://proxy?port=19228&secret=eeb3fa59187e42f0e9ac6d36b02d51f8b67777772e636c6f7564666c6172652e636f6d&server=94.184.19.98 ir
 tg://proxy?server=62.60.223.50&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=87.248.144.153&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
-tg://proxy?server=baypath.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b3626179706174682e76616c656e6361726f6173742e636f6d ru
-tg://proxy?server=mistridge.valencaroast.com&port=8443&secret=ee65a5f91b1f1764efca6f3eac760863b36d69737472696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=kurd.patrapramclick.xyz.ci&port=8443&secret=eea5d3358fe1565bb2e80c6d6a5197e5447777772e676f6f676c652e636f6d ir
 tg://proxy?server=ad1.arixo.shop&port=443&secret=eee09f46368021f91b92ad3dea14c7ac896164312e617269786f2e73686f70 ru
 tg://proxy?server=85.133.199.90&port=8443&secret=EERighJJvXrFGRMCIMJdCQAAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
