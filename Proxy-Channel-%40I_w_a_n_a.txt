@@ -1,3 +1,17 @@
+tg://proxy?server=am-pm.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=team-daemi.iaubpanel.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=point-to-point.dablecheckz.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=sshkey.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=ferdosi.ferdosisets.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=gradute.ferdosisets.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=man-to-man.dablecheckz.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=shahrieh.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=really.azadaiu.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=whatsyourname.laniva.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=mizan.ricebr.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=resume.ricebr.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=tigo8.hasanto.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=85.133.219.146&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=13.140.195.239&port=443&secret=ee9e4b7a2c1d8f6035a7c2e914b6d083fa7777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=62.60.184.106&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.42&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ir
