@@ -1,3 +1,4 @@
+tg://proxy?server=87.248.144.249&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.196.165&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.38&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=web.delestershop12.ir.&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
@@ -368,11 +369,6 @@ tg://proxy?server=62.60.184.208&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.209&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.203&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.202&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=pishi.nanaz.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=edge.turboass.live&port=443&secret=7lERb0AYorPfyb2ihsUq_p9lZGdlLnR1cmJvYXNzLmxpdmU ir
-tg://proxy?server=jadid.zhigool.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=62.60.184.11&port=8880&secret=104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=85.133.199.194&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.212&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.27&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=194.29.79.63&port=8880&secret=00000000000000000000000000000000 ir
