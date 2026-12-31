@@ -1,3 +1,5 @@
+tg://proxy?server=185.19.33.63&port=8443&secret=ee54979f17b221fdc24c9c18fd31594bd97777772e6d6963726f736f66742e636f6d ir
+tg://proxy?server=89.167.109.111&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=for.you.goooalir.co.uk&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=89.167.105.137&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=5.222.103.106&port=8443&secret=1603010200010001fc030386e24c3add ir
