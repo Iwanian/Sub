@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.200.203&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.70&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.193&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 https://t.me/webproxy?server=web.jumbleconnect.ru&secret=89a5ca0dd451fbe51762d7cdcc13a5be ir
 tg://proxy?server=178.105.164.0&port=8443&secret=FgMBAgABAAH8AwOG4kw63Q ir
