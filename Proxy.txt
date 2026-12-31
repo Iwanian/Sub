@@ -1,3 +1,5 @@
+https://t.me/webproxy?server=cdn2.628394157.xyz&secret=dd218605974cc3d978b02be214b3bd689a ru
+https://t.me/webproxy?server=cdn1.628394157.xyz&secret=dd955a409c38f065b073c1974a1e60204a ru
 tg://proxy?server=00569.ir.meli-n13.info&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 https://t.me/webproxy?server=lale.golebanafshe.co.uk&secret=dd4209f1175ead7519cd6128668cceadd2 ir
 https://t.me/webproxy?server=gol.goledavoodi.co.uk&secret=ddf2e066a2ae3359c9e42bea7e771c1ada ir
