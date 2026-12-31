@@ -1,3 +1,9 @@
+tg://proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=sevenonline.mobovin.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=kenna4pq.mrgeost.ir&port=443&secret=7tFhOm2J6dRqH9_0wBts7413d3cubWljcm9zb2Z0LmNvbQ ir
+tg://proxy?server=91.107.177.92&port=58222&secret=2db729f057f7c95491929d1a29b9134b ir
+tg://proxy?server=13.140.197.208&port=443&secret=7tDAjpA6_zZd-sk6jzrWyph3d3cuZ29vZ2xlLmNvbQ ir
+tg://proxy?server=85.133.199.130&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.190&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.200.193&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.200.196&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -397,7 +403,6 @@ tg://proxy?server=91.107.178.117&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=91.107.191.94&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=62.60.184.157&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=dena.irankhodro.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
