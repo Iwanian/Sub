@@ -1,3 +1,4 @@
+tg://proxy?server=vpn.noeye.top&port=443&secret=ee87933ee6d9a2dbe7f673a4152db26a04706574726f766963682e7275 ru
 tg://proxy?server=62.60.184.241&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.238&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
