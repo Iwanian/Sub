@@ -395,9 +395,6 @@ tg://proxy?server=62.60.184.148&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=dena.irankhodro.co.uk&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=form.quickdl.info&port=22&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
 tg://proxy?server=194.120.230.120&port=443&secret=3XnnAQIAAQAH8AMDhuJMOt0 ir
-tg://proxy?server=cdnbarrel.org&port=443&secret=ee7e417407b715ff26d9fafff34e31a33b686f66662e7275 ru
-tg://proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe059c5686f66662e7275 ru
-tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275 ru
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
@@ -412,7 +409,6 @@ tg://proxy?server=85.133.219.17&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=repo.larilarilaylay.ir&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=146.103.123.62&port=8443&secret=YyEEgYdJXfrFmgMCIMJdjjRueWVrdGFuZXQA ir
 tg://proxy?server=comahditstco.goalir.co.uk&port=56497&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
-tg://proxy?server=62.60.184.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.154&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=you.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
