@@ -1,3 +1,17 @@
+tg://proxy?server=85.133.200.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=188.212.98.8&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=new.vafadari.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.194.7&port=6443&secret=eeNEgYdJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
+tg://proxy?server=78.46.200.15&port=8443&secret=fgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNngfgScoaLSXQYtLCM8VHoNng%3D%3D ir
+tg://proxy?server=188.212.98.26&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=b.sub-ploter.co.uk&port=22&secret=ee1603010200010001fc030386e24c3add6d656469612e737465616d706f77657265642e636f6d ir
+tg://proxy?server=87.248.129.9&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
+tg://proxy?server=85.133.200.80&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.85&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.194.8&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQRueWVrdGFuZXQuY29tZmFyYWthdi5jb212YW4ubmFqdmEuY29tAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
+tg://proxy?server=185.115.161.248&port=9443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.194.108&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.41&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=87.248.129.216&port=443&secret=7hYDAQIAAQAB_AMDhuJMOt1iaXNjb3R0aS55ZWt0YW5ldC5jb20%3D ir
 tg://proxy?server=85.133.200.200&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.200.170&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
