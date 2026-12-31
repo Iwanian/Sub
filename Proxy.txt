@@ -1,3 +1,5 @@
+tg://proxy?server=hash.anotelinopalk.co.uk&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.199.88&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=91.107.252.52&port=8443&secret=ee03e9ce7385f9fa01dabdcb7badd38299727562696b612e6972 ir
 tg://proxy?server=laNternloaf.com&port=8443&secret=eea35d56150622d57095c7860a198535726c616e7465726e6c6f61662e636f6d ru
 tg://proxy?server=quinceBarn.com&port=8443&secret=eea35d56150622d57095c7860a198535727175696e63656261726e2e636f6d ru
