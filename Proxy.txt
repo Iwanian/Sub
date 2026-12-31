@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.200.205&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=premium.speed-benz.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=are.ajjab.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=tech.gooodrat.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
