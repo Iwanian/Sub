@@ -1,3 +1,6 @@
+tg://proxy?server=62.60.184.134&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.177&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=d.vpscode.ir&port=53263&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 tg://proxy?server=62.60.223.170&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.199.192&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.153&port=8880&secret=dd79e344818749bd7ac519130220c25d09 ir
@@ -381,9 +384,6 @@ tg://proxy?server=objectpeak.org&port=443&secret=ee15d9244d7aa802e81b1736133fe05
 tg://proxy?server=edgespindle.org&port=443&secret=eebec6acb2a5464709485d7cbeedd8612b686f66662e7275 ru
 tg://proxy?server=62.60.223.125&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.197&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=204.168.142.52&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=bearencrypt.co&port=443&secret=5e8a1c3d7f2b9a4c6d0e1f8b3a7c2d9e ir
-tg://proxy?server=45.135.194.222&port=443&secret=dd4d88dcbd3b8c11d7169624e804a0c128 ir
 tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=62.60.184.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
