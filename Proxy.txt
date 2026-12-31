@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.219.148&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=3.125.160.55&port=443&secret=e8da6fda391b335dff2083634c9e7db5 ir
 tg://proxy?server=85.133.200.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=188.212.98.8&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=new.vafadari.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
