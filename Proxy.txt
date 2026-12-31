@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.200.81&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=proxy.masihpanel.cv&port=8443&secret=eec1e627d6c0cdf3ac2276d71fb184cb677777772e77696b6970656469612e6f7267 ir
+tg://proxy?server=u00h770i1g.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.148&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=3.125.160.55&port=443&secret=e8da6fda391b335dff2083634c9e7db5 ir
 tg://proxy?server=85.133.200.204&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
