@@ -1,3 +1,6 @@
+tg://proxy?server=teledomen.lol&port=443&secret=ee47865459ee8e60d17b7374b5c7b53d0874656c65646f6d656e2e6c6f6c ru
+https://t.me/webproxy?server=rko2019.nordpixel.xyz&secret=dda05b647bdd72998f30a8404846844b9a ru
+tg://proxy?server=felan-by.lolauth.info&port=8443&secret=1603010200010001fc030386e24c3add ir
 tg://proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=sevenonline.mobovin.ir&port=8443&secret=1603010200010001fc030386e24c3add ir
 tg://proxy?server=kenna4pq.mrgeost.ir&port=443&secret=7tFhOm2J6dRqH9_0wBts7413d3cubWljcm9zb2Z0LmNvbQ ir
