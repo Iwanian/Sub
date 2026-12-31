@@ -1,3 +1,10 @@
+tg://proxy?server=85.133.200.201&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=89.167.108.111&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.200.167&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.166&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=server3.Server-space52.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=194.60.228.51&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.200.150&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.135&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.175&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.200.191&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -475,7 +482,6 @@ tg://proxy?server=valenki.kemerovo.online&port=443&secret=eed80703ad02e82988a4b6
 tg://proxy?server=tehran.bingi.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.11&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.23&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=62.60.184.24&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=jadid.zhigool.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
