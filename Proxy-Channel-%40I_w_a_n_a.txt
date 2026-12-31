@@ -1,3 +1,6 @@
+tg://proxy?server=62.60.184.238&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.199&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.185&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=diamond.pelnaro.ir&port=8443&secret=7pXmyqu9uLPurt15z6uz3qN3d3cueWFob28uY29t ir
 tg://proxy?server=62.60.184.154&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=roz.goleroz.co.uk&secret=ddcd8daab91cd9cd4d5a65e12a96a864f6 ir
