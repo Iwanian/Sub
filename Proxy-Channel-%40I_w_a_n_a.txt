@@ -1,3 +1,4 @@
+tg://proxy?server=85.133.200.132&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=31.15.17.200&port=443&secret=eeb0a5f3e383cd2ceec0f0241fa9b7b1387777772e636c6f7564666c6172652e636f6d ir
 tg://proxy?server=proxy.masihpanel.cv&port=8443&secret=ee029424cf7853259db16c010c717eb3237777772e77696b6970656469612e6f7267 ir
 tg://proxy?server=116.202.5.128&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
