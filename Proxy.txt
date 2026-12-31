@@ -395,7 +395,6 @@ tg://proxy?server=85.133.199.14&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.151&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=62.60.184.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.214&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=62.60.184.210&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.223.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.105&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=87.248.144.253&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
