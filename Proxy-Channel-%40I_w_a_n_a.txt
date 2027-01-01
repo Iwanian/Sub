@@ -1,3 +1,7 @@
+tg://proxy?server=49.12.248.245&port=8880&secret=b09d7789c6c32e166a49b051657b3b26 ir
+tg://proxy?server=162.55.163.172&port=8882&secret=8106eaf379fc93972919cdc5e2920aa1 ir
+tg://proxy?server=80.224.179.92&port=8880&secret=624f19adea3a1e4afefb007ffad2fd2a ir
+tg://proxy?server=49.13.196.120&port=8880&secret=3e9b15874073cf2e47cddf5b44004791 ir
 tg://proxy?server=85.133.196.150&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=giyanakam.naaab.lol&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.175&port=8880&secret=104462821249bd7ac519130220c25d09 ir
