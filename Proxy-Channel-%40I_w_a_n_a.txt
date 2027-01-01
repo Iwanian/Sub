@@ -1,3 +1,6 @@
+tg://proxy?server=orcharDloaf.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b356f7263686172646c6f61662e636f6d ru
+tg://proxy?server=HarboRkiln.com&port=8443&secret=ee818f400a1c2baf3ebc491c4a8fdd0b35686172626f726b696c6e2e636f6d ru
+tg://proxy?server=62.60.223.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.90&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.91&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=eyiran33.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
