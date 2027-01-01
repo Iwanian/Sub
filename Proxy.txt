@@ -1,3 +1,8 @@
+tg://proxy?server=laNternloaf.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea816c616e7465726e6c6f61662e636f6d ru
+tg://proxy?server=quincebArN.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea817175696e63656261726e2e636f6d ru
+tg://proxy?server=85.133.165.139&port=443&secret=eedaf42a6b3a713550962f50c821501e907777772e636c6f7564666c6172652e636f6d ir
+tg://proxy?server=213.207.241.28&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=87.248.144.80&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=oRderS.cedarbakes.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb66f616b2e74617276656e6c6f6769632e636f6d ir
 tg://proxy?server=5.222.51.192&port=56497&secret=2db729f057f7c95491929d1a29b9134b ir
 tg://proxy?server=paStry.lanternloaf.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d ru
@@ -484,8 +489,6 @@ tg://proxy?server=5.75.228.88&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=boost.fastprx.top&port=443&secret=ee5099fb539ecaf232c0f374bfcefd0265626f6f73742e666173747072782e746f70 ru
 tg://proxy?server=62.60.223.80&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.85&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
-tg://proxy?server=stUdio.harborkiln.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee5962617972696467652e76616c656e6361726f6173742e636f6d ru
-tg://proxy?server=Cafe.orchardloaf.com&port=8443&secret=ee40f7bd6cd4fa5e3658f1b056776bee596d69737472696467652e76616c656e6361726f6173742e636f6d ru
 tg://proxy?server=k7.prxtg.top&port=8443&secret=eeeda93dfc1ee9042481314271b1b3f53f6b372e70727874672e746f70 ru
 tg://proxy?server=62.60.184.145&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.159&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
