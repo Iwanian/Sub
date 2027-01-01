@@ -272,5 +272,3 @@ vless://ed589d46-2ae9-46cc-bd70-7f75bb503fd7@16.171.24.24:8443?security=reality&
 ss://YWVzLTI1Ni1nY206dTVja2NlOWg0dzNheHM2aQ@16.171.24.24:8388#Leo-SS-8388
 vless://ffb268f3-bd98-40e9-9776-62b3c49c3fe7@16.171.24.24:8443?security=reality&encryption=none&pbk=XDgQGGM2tse2ypP8IUg1CnEhLM5Gns5lscGdqTCcPC8&headerType=&fp=chrome&spx=%2Fd2113c9c74aa6e8&type=tcp&sni=www.microsoft.com&sid=548ae194#Leo-Reality-8443-o60ezgc73u%7C%F0%9F%93%8A5.00GB
 vless://e48d1002-d135-414d-b707-dc374037c531@jedehhhhhhhh.captain-na.com:25544?security=reality&encryption=none&pbk=j4Bl0kO4A5kLGFR5LznPSvWQjjJZ47UEGIWOZfuwIlI&host=technolife.com&headerType=http&fp=chrome&spx=%2F&type=tcp&sni=www.google.com&sid=19312731e63e2dce#%F0%9F%98%88-4tso0awt
-ss://YWVzLTI1Ni1nY206ZG1vcWN2d2tyM2Vvbmp0Yw@16.171.24.24:8388#Leo-SS-8388
-vless://bb3b45bd-41be-4751-8487-bf97a701bcb9@16.171.24.24:8443?security=reality&encryption=none&pbk=XDgQGGM2tse2ypP8IUg1CnEhLM5Gns5lscGdqTCcPC8&headerType=&fp=chrome&spx=%2F3645a49905abb34&type=tcp&sni=www.microsoft.com&sid=548ae194#Leo-Reality-8443-g5j22wqmvj%7C%F0%9F%93%8A5.00GB
