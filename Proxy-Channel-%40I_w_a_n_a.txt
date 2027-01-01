@@ -1,3 +1,11 @@
+tg://proxy?server=212.108.98.4&port=8443&secret=dd1603010200010001fc030386e24c3add ir
+tg://proxy?server=box.lavazemi5.co.uk&port=443&secret=ee1603010200010001fc030386e24c3add626973636f7474692e79656b74616e65742e636f6d ir
+tg://proxy?server=hash.torob.ir.solzairanbad.ir&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=nakoshimon-jomong.lolauth.info&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=85.133.200.12&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.223.105&port=8443&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=151.115.61.136&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e ir
+tg://proxy?server=46.62.239.13&port=8080&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.233&port=443&secret=dd1603010200010001fc030386e24c3add ir
 tg://proxy?server=167.233.188.95&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=176.117.107.47&port=80&secret=ee1087896b06e7d23d84a8038dc98395247777772e636c6f7564666c6172652e636f6d ir
