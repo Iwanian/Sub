@@ -1,3 +1,5 @@
+tg://proxy?server=85.133.219.90&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.91&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=eyiran33.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=85.133.199.87&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=95.182.95.215&port=8888&secret=ee27d2561ff582c0524532b0ec1fe4491b7777772e636c6f7564666c6172652e636f6d ir
