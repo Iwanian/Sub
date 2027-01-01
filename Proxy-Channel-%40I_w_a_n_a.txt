@@ -1,3 +1,8 @@
+tg://proxy?server=85.133.200.219&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.228&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.229&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.200.171&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+https://t.me/webproxy?server=yas.goleyasaman.co.uk&secret=ddb3cffe2f7cd93b6b4014e6049c387666 ir
 tg://proxy?server=ferecans.jadidmadid.info&port=7799&secret=dd10400103324995b07c030386e886e7f1 ir
 tg://proxy?server=85.133.219.147&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.50&port=2083&secret=79e344818749bd7ac519130220c25d09 ir
