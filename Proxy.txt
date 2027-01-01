@@ -1,3 +1,4 @@
+tg://proxy?server=91.107.145.198&port=59222&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 https://t.me/webproxy?server=ruzkf6eluods.pszzysetuuis.workers.dev&secret=5bfb1d6b4c1856dac0004803c0b1cc8e ir
 tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ir
 tg://proxy?server=85.133.200.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
