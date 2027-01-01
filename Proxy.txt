@@ -1,3 +1,4 @@
+tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ir
 tg://proxy?server=85.133.200.206&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.199.95&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=176.117.107.129&port=2053&secret=3QJJLTKSNmTgIzaNh0Zz44U ir
