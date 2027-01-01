@@ -1,3 +1,4 @@
+tg://proxy?server=oRderS.cedarbakes.com&port=8443&secret=ee434e6da30e1ad637836222a73ceddeb66f616b2e74617276656e6c6f6769632e636f6d ir
 tg://proxy?server=5.222.51.192&port=56497&secret=2db729f057f7c95491929d1a29b9134b ir
 tg://proxy?server=paStry.lanternloaf.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d ru
 tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af6a616d732e7175696e63656261726e2e636f6d ru
