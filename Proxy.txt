@@ -1,3 +1,5 @@
+tg://proxy?server=paStry.lanternloaf.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af7061737472792e6c616e7465726e6c6f61662e636f6d ru
+tg://proxy?server=jaMS.quincebarn.com&port=8443&secret=eeb9ea184af929f57b56893a0155cbc9af6a616d732e7175696e63656261726e2e636f6d ru
 tg://proxy?server=91.107.145.198&port=59222&secret=Lbcp8Ff3yVSRkp0aKbkTSw ir
 https://t.me/webproxy?server=ruzkf6eluods.pszzysetuuis.workers.dev&secret=5bfb1d6b4c1856dac0004803c0b1cc8e ir
 tg://proxy?server=web.mtp-roto.info&port=8443&secret=EERighJJvXrFGRMCIMjdCQ ir
