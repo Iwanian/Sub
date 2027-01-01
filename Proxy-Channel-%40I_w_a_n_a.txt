@@ -1,3 +1,6 @@
+tg://proxy?server=85.133.219.33&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=jhndoes.co.uk&port=8443&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=62.60.223.65&port=8080&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=212.108.98.10&port=443&secret=FgMBAgABAAH8AwOG4kw63Q ir
 tg://proxy?server=web.esantion.info&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA== ir
 tg://proxy?server=messi2.nisti.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
