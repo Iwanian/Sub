@@ -660,7 +660,6 @@ tg://proxy?server=comoir.goalir.co.uk&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAA
 tg://proxy?server=85.133.196.11&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.155&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=jackal.keremlino.lifestyle&port=443&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
-tg://proxy?server=194.60.228.4&port=2096&secret=ee79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=46.224.184.128&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.140&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
