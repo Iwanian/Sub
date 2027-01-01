@@ -1,3 +1,5 @@
+https://t.me/webproxy?server=asl.pesarelak.ir%2Fwt7isvvxsylzcbzj&secret=cOfvwDDma6JCTvSlqwfxXgQ ir
+tg://proxy?server=87.248.144.254&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=76.ir.fulle7.info&port=8443&secret=EERighJJvXrFGRMCIMJdCQ%3D%3D ir
 tg://proxy?server=85.133.200.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=good.cipservice.co.uk&port=2083&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
