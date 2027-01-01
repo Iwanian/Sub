@@ -1,3 +1,6 @@
+tg://proxy?server=65.109.189.206&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
+tg://proxy?server=65.109.176.240&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
+tg://proxy?server=85.133.199.87&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=laNternloaf.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea816c616e7465726e6c6f61662e636f6d ru
 tg://proxy?server=quincebArN.com&port=8443&secret=eefa785f3928589264d2ec1f93576cea817175696e63656261726e2e636f6d ru
 tg://proxy?server=85.133.165.139&port=443&secret=eedaf42a6b3a713550962f50c821501e907777772e636c6f7564666c6172652e636f6d ir
