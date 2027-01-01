@@ -1,3 +1,11 @@
+tg://proxy?server=new.nikkhah.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=banoo.khooorshid.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=plus.khorshid.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=perfect.lavazem3.co.uk&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
+tg://proxy?server=87.248.144.249&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.61&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=85.133.219.60&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.173&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=94.184.39.1122.suser.ir&port=2020&secret=00000000000000000000000000000000 ir
 tg://proxy?server=62.60.184.143&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=87.236.166.235&port=443&secret=7a531a2e65d2f62059a8f2bd90b480c5 ir
