@@ -808,7 +808,6 @@ tg://proxy?server=85.133.224.10&port=8443&secret=104462821249bd7ac519130220c25d0
 tg://proxy?server=85.133.196.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.150&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-https://t.me/webproxy?server=8xzw38efum8s.e30ehba.workers.dev&secret=ee2165720829fbbb1b64b1b6b0af4832 ir
 tg://proxy?server=194.60.228.92&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
