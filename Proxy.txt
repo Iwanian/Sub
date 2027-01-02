@@ -1,3 +1,8 @@
+tg://proxy?server=Jams.quincebarn.com&port=8443&secret=eed0cc2f37c330e86da77b5e4b7476e4a66a616d732e7175696e63656261726e2e636f6d ru
+tg://proxy?server=85.133.194.84&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=85.133.194.85&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=85.133.194.86&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=85.133.194.87&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
 tg://proxy?server=62.60.190.253&port=2020&secret=00000000000000000000000000000000 ir
 tg://proxy?server=62.60.184.124&port=2096&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.190&port=8880&secret=104462821249bd7ac519130220c25d09 ir
