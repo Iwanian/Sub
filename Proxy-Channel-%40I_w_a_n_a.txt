@@ -808,11 +808,6 @@ tg://proxy?server=85.133.196.145&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=85.133.196.150&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.184.222&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=8xzw38efum8s.e30ehba.workers.dev&secret=ee2165720829fbbb1b64b1b6b0af4832 ir
-tg://proxy?server=85.133.194.92&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.194.94&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=lshl15.masi.ir.he6fhd.ru&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=lldh56.ir.ir.ir.meli-n12.info&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
-tg://proxy?server=176.117.107.98&port=8443&secret=eee4f7fba02ae1466bbdde0419562ce1837570646174652e6d6963726f736f66742e636f6d ir
 tg://proxy?server=194.60.228.92&port=8880&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
@@ -823,7 +818,6 @@ tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc
 tg://proxy?server=www.jodaeimanam.ir.&port=8443&secret=3RYDAQIAAQAB_AMDhuJMOt0AAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=87.248.144.158&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=87.248.144.159&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
-tg://proxy?server=49.12.218.62&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.219&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.76&port=8880&secret=104462821249bd7ac519130220c25d09 ir
@@ -832,7 +826,6 @@ tg://proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70 ru
 tg://proxy?server=comoir.goalir.co.uk&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.219.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=46.224.184.128&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.219.140&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=irogallery.golgoli1.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
