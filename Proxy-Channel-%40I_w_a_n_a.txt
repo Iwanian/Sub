@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.184.178&port=2053&secret=ee519a0b8596431ff9b74886dd6bec9c3e79656b74616e65742e636f6d ir
 tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=sedge.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275 ir
 tg://proxy?server=85.133.194.84&port=2020&secret=00000000000000000000000000000000 ir
@@ -812,7 +813,6 @@ tg://proxy?server=194.60.228.92&port=8880&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=62.60.184.234&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.196.25&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.145&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
-tg://proxy?server=62.60.184.203&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.199.95&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65 ru
 tg://proxy?server=www.jodaeimanam.ir.&port=8443&secret=3RYDAQIAAQAB_AMDhuJMOt0AAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
@@ -875,7 +875,6 @@ tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501
 tg://proxy?server=62.60.184.76&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=Berke.Wikimoon.sale&port=443&secret=7jK5IN_7UWQwKOL2uHjU6sFkbXl3ZWIuY2xvdWRmcm9udC5uZXQ ir
 tg://proxy?server=85.133.199.131&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=62.60.184.63&port=2053&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=mio.mozitop.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=62.60.223.40&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c ru
