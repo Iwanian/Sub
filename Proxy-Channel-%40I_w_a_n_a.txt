@@ -1,3 +1,7 @@
+tg://proxy?server=62.60.190.104&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D%0A%0Ahttps://t.me/proxy?server=62.60.190.103&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D%0A%0Ahttps://t.me/proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D%0A%0Ahttps://t.me/proxy?server=62.60.190.102&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=62.60.190.254&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=62.60.190.250&port=8443&secret=1603010200010001fc030386e24c3add ir
+tg://proxy?server=62.60.190.252&port=8443&secret=1603010200010001fc030386e24c3add ir
 tg://proxy?server=62.60.190.253&port=8443&secret=1603010200010001fc030386e24c3add ir
 tg://proxy?server=5.222.245.207&port=8443&secret=dd104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.218&port=8880&secret=104462821249bd7ac519130220c25d09 ir
@@ -798,12 +802,9 @@ tg://proxy?server=62.60.184.145&port=2053&secret=79e344818749bd7ac519130220c25d0
 tg://proxy?server=62.60.184.203&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.199.95&port=8443&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=bogatyr.kemerovo.online&port=443&secret=ee111122223333848e2acc2b5f07f9e7e6626f67617479722e6b656d65726f766f2e6f6e6c696e65 ru
-tg://proxy?server=dah.torob.ir.solzairanbad.ir&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=www.jodaeimanam.ir.&port=8443&secret=3RYDAQIAAQAB_AMDhuJMOt0AAq5W5G55ZWt0YW5ldC5jb21mYXJheqF2LmNvbXZhbi5uYWp2YS5jb20AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=87.248.144.158&port=8880&secret=3XnjRIGHSb16xRkTAiDCXQk ir
 tg://proxy?server=87.248.144.159&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
-tg://proxy?server=87.248.144.167&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
-tg://proxy?server=87.248.144.157&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=49.12.218.62&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.219&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
