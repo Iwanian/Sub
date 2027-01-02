@@ -1,3 +1,7 @@
+tg://proxy?server=62.60.184.134&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09 ir
+tg://socks?server=37.202.246.102&port=58200&user=crmetel&pass=crmetel ir
 tg://proxy?server=62.60.184.143&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.139&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 https://t.me/webproxy?server=yas.goleyasaman.co.uk&secret=ddb3cffe2f7cd93b6b4014e6049c387666 ir
