@@ -754,7 +754,6 @@ tg://proxy?server=87.248.144.157&port=8880&secret=3RYDAQIAAQAB_AMDhuJMOt0 ir
 tg://proxy?server=49.12.218.62&port=8443&secret=NICETOMEETYOUAAAAAAAAA ir
 tg://proxy?server=62.60.184.218&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.219&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=hey.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.76&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=api.mangoseason5.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
