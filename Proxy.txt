@@ -1,3 +1,13 @@
+tg://proxy?server=Hel-hi.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d ru
+tg://proxy?server=Speed-speed.co.uk.&port=443&secret=eef0eeb0bd9adc4fd4a93994ee3b2a216b63646e2e79656b74616e65742e636f6d ru
+tg://proxy?server=13.62.47.226&port=8447&secret=ee970f9a9889f1992ae75f98157abf65816164646f6e732e6d6f7a696c6c612e6f7267 ir
+tg://proxy?server=13.62.47.226&port=8446&secret=eed0b6c6b3278d4cb0a7447a1d64a34d806164646f6e732e6d6f7a696c6c612e6f7267 ir
+tg://proxy?server=13.62.47.226&port=8445&secret=ee0999cf0ec57890cf9603271eb76a767b6164646f6e732e6d6f7a696c6c612e6f7267 ir
+tg://proxy?server=13.62.47.226&port=8444&secret=ee208d6dff2ff650b5ec6b35db23ff8a736164646f6e732e6d6f7a696c6c612e6f7267 ir
+tg://proxy?server=62.60.190.105&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=62.60.190.105&port=2020&secret=00000000000000000000000000000000 ir
+tg://proxy?server=62.60.190.254.suser.ir&port=2020&secret=AAAAAAAAAAAAAAAAAAAAAA%3D%3D ir
+tg://proxy?server=62.60.184.156&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.134&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=85.133.200.172&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.176&port=8880&secret=104462821249bd7ac519130220c25d09 ir
