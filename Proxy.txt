@@ -828,7 +828,6 @@ tg://proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70 ru
 tg://proxy?server=comoir.goalir.co.uk&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.219.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.219.140&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=irogallery.golgoli1.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.87&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=new2.lambforkebeb.co.uk&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
