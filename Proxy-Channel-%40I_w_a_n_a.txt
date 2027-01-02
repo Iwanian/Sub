@@ -1,3 +1,6 @@
+tg://proxy?server=cafE.orchardloaf.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff6686636166652e6f7263686172646c6f61662e636f6d ru
+tg://proxy?server=GallEry.harborkiln.com&port=8443&secret=eeff932a6d4b88f2c8ade50f9004ff668667616c6c6572792e686172626f726b696c6e2e636f6d ru
+tg://proxy?server=213.207.241.2&port=8443&secret=1603010200010001fc030386e24c3add ir
 tg://proxy?server=62.60.184.226&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=62.60.184.175&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.124&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
