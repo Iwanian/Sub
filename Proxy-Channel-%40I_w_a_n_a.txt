@@ -1,3 +1,7 @@
+tg://proxy?server=62.60.184.192&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.194&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.195&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
+tg://proxy?server=62.60.184.101&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=termsnal.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=zeblkhan.ir&port=8443&secret=79e344818749bd7ac519130220c25d09 ir
 tg://proxy?server=3etare.co.uk&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
