@@ -719,11 +719,7 @@ tg://proxy?server=62.60.184.219&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=hey.foltmeingop.co.uk&port=8880&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
 tg://proxy?server=62.60.184.76&port=8880&secret=104462821249bd7ac519130220c25d09 ir
 tg://proxy?server=api.mangoseason5.co.uk&port=2053&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.219.130&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.120&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=hapoo.nanaz.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=gishniz.shambelile.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=85.133.219.110&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=mobile.prxtg.top&port=443&secret=ee8ae40a2aa7554a058f3340b6449e4e666d6f62696c652e70727874672e746f70 ru
 tg://proxy?server=comoir.goalir.co.uk&port=53267&secret=Lbcp8Ff3yVSRkp0aKbkTSwAAAAAAAAAAAAAAAAAAAA ir
 tg://proxy?server=85.133.219.10&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
@@ -803,7 +799,6 @@ tg://proxy?server=62.60.184.23&port=8880&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=my.1py.ir&port=443&secret=ddf0eeb0bd9adc4fd4a93994ee3b2a216b ru
 tg://proxy?server=bimeh.my-moon.co.uk.&port=8443&secret=eeNEgYdJvXrFGRMCIMJdCQ ru
 tg://proxy?server=jadid.zhigool.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
-tg://proxy?server=all.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=proxy.foriran.co.uk&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=85.133.219.34&port=8443&secret=EERighJJvXrFGRMCIMJdCQ ir
 tg://proxy?server=87.248.144.191&port=2096&secret=eeNEgYdJvXrFGRMCIMJdCQ ir
