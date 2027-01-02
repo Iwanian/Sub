@@ -1,3 +1,4 @@
+tg://proxy?server=62.60.223.55&port=8080&secret=EERighJJvXrFGRMCIMJdCQ ru
 tg://proxy?server=sedge.paperteapot.com&port=443&secret=ee8e1c710afb4e07e6d6baed0c8c2881a1706574726f766963682e7275 ir
 tg://proxy?server=85.133.194.84&port=2020&secret=00000000000000000000000000000000 ir
 tg://proxy?server=orders.cedarbakes.com&port=8443&secret=ee3b38e3283f0d588bb963852e642fd0ac6f616b2e74617276656e6c6f6769632e636f6d ir
